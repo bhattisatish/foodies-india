@@ -87,16 +87,22 @@ def api_fetch(key: str) -> None:
             if not token:
                 break
         print(f"{len(ids)} uploads on channel (API)", flush=True)
-        new = [v for v in ids if not (RAW / f"{v}.json").exists()]
+        skip_file = ROOT / "data" / "raw" / "skipped_ids.json"  # Shorts/streams already seen
+        skipped = set(json.loads(skip_file.read_text())) if skip_file.exists() else set()
+        new = [v for v in ids if not (RAW / f"{v}.json").exists() and v not in skipped]
         print(f"{len(new)} new", flush=True)
         for i in range(0, len(new), 50):
             r = c.get(f"{YT_API}/videos", params={
-                "part": "snippet,contentDetails,statistics", "id": ",".join(new[i:i + 50]), "key": key})
+                "part": "snippet,contentDetails,statistics,liveStreamingDetails", "id": ",".join(new[i:i + 50]), "key": key})
             r.raise_for_status()
             for v in r.json()["items"]:
                 sn, st = v["snippet"], v.get("statistics", {})
-                if sn.get("liveBroadcastContent") not in (None, "none"):
-                    continue  # upcoming/live streams
+                dur = iso_duration(v["contentDetails"].get("duration", ""))
+                text = f"{sn['title']} {sn.get('description', '')}".lower()
+                if sn.get("liveBroadcastContent") not in (None, "none") or "liveStreamingDetails" in v or dur <= 180 \
+                        or "#shorts" in text:
+                    skipped.add(v["id"])  # live/upcoming streams and Shorts (not on the channel's Videos tab)
+                    continue
                 rec = {
                     "id": v["id"], "title": sn["title"], "description": sn.get("description", ""),
                     "upload_date": sn["publishedAt"][:10].replace("-", ""), "timestamp": None,
@@ -111,7 +117,8 @@ def api_fetch(key: str) -> None:
                     "fetched_via": "youtube-data-api",
                 }
                 (RAW / f"{v['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
-        (ROOT / "data" / "raw" / "video_ids.json").write_text(json.dumps(ids))
+        skip_file.write_text(json.dumps(sorted(skipped)))
+        print(f"{len(skipped)} Shorts/streams skipped in total", flush=True)
 
 
 def main() -> None:
