@@ -162,7 +162,18 @@ def main() -> None:
     (ROOT / "data" / "site_data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
     tpl = (ROOT / "site" / "template.html").read_text()
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    (ROOT / "site" / "index.html").write_text(tpl.replace("/*__DATA__*/null", blob))
+    page = tpl.replace("/*__DATA__*/null", blob)
+    # standalone document for static hosting (GitHub Pages, file://)
+    head = (
+        '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+        '<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
+        'body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n'
+    )
+    i = page.index("<div class=\"wrap\">")
+    (ROOT / "site" / "index.html").write_text(head + page[:i] + "</head>\n<body>\n" + page[i:] + "\n</body>\n</html>\n")
+    # fragment for hosts that supply their own document skeleton (claude.ai artifact)
+    (ROOT / "data" / "artifact.html").write_text(page)
     st = {}
     for r in out:
         st[r["status"]] = st.get(r["status"], 0) + 1
