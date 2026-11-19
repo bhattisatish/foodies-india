@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Chris Lewis India Eats</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: a working index. Sticky filter bar, then one column of expandable eatery rows
+   (or a dish table). Rating "stamps" in turmeric are the one loud element. */
+:root {
+  --leaf: #2d6a3e;          /* curry-leaf green: accent, links, focus */
+  --leaf-soft: #e3eee4;
+  --turmeric: #c98a12;      /* rating stamps */
+  --turmeric-soft: #fbf0d6;
+  --chilli: #b5352a;        /* closed */
+  --amber: #a86b00;         /* temporarily closed */
+  --bg: #f4f6f2;            /* green-biased neutral */
+  --surface: #ffffff;
+  --ink: #18211b;
+  --ink-2: #4d5a51;
+  --ink-3: #7b877f;
+  --line: #dbe2dc;
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 36px;
+  --r: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --leaf: #82c493; --leaf-soft: #1f3226;
+    --turmeric: #e9b44c; --turmeric-soft: #3a2e14;
+    --chilli: #f08a7e; --amber: #e6b04f;
+    --bg: #111612; --surface: #18201a; --ink: #e7ede8; --ink-2: #aab7ad; --ink-3: #7d8a81; --line: #2a352d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --leaf: #82c493; --leaf-soft: #1f3226;
+  --turmeric: #e9b44c; --turmeric-soft: #3a2e14;
+  --chilli: #f08a7e; --amber: #e6b04f;
+  --bg: #111612; --surface: #18201a; --ink: #e7ede8; --ink-2: #aab7ad; --ink-3: #7d8a81; --line: #2a352d;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font: 15px/1.5 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 1120px; margin: 0 auto; }
+a { color: var(--leaf); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; border-radius: 4px; }
+.num { font-family: var(--f-data); font-variant-numeric: tabular-nums; }
+
+header.top { padding-block: var(--s6) var(--s5); display: grid; gap: var(--s3); }
+.chnav { font-size: 13px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.chnav a { text-decoration: none; }
+.chnav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.vword { color: var(--turmeric); font-weight: 600; }
+.vq { color: var(--ink-2); font-size: 13px; margin-top: 3px; font-style: italic; }
+.vq a { font-style: normal; font-family: var(--f-data); font-size: 12px; }
+.vpill { font: 600 11.5px var(--f-body); color: var(--turmeric); background: var(--turmeric-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.stamp.word b { font: 700 10px/1.05 var(--f-body); letter-spacing: 0; padding: 0 3px; overflow-wrap: anywhere; }
+.eyebrow { font: 600 12px/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+h1 { font: 800 clamp(30px, 5vw, 48px)/1.02 var(--f-display); letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--leaf); }
+.lede { margin: 0; max-width: 64ch; color: var(--ink-2); }
+.stats { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); color: var(--ink-2); font-size: 14px; }
+.stats b { font: 600 15px var(--f-data); color: var(--ink); font-variant-numeric: tabular-nums; }
+
+.bar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  padding-block: var(--s3); border-bottom: 1px solid var(--line); display: grid; gap: var(--s3);
+}
+.row { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+.search { flex: 1 1 280px; position: relative; }
+.search input {
+  width: 100%; font: 500 16px var(--f-body); padding: 11px 14px 11px 38px; border-radius: var(--r);
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--ink-3); }
+.tabs { display: inline-flex; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--surface); }
+.tabs button { font: 600 14px var(--f-body); border: 0; background: none; color: var(--ink-2); padding: 10px 16px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--leaf); color: var(--bg); }
+select, .chk, .range {
+  font: 500 13px var(--f-body); color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 8px; padding: 7px 10px; display: inline-flex; align-items: center; gap: 6px;
+}
+select { padding-right: 6px; max-width: 200px; }
+.chk { cursor: pointer; user-select: none; }
+.chk input { accent-color: var(--leaf); margin: 0; }
+.range input { accent-color: var(--turmeric); width: 90px; }
+.pills { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.pill-btn { font: 500 13px var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.pill-btn[aria-pressed="true"] { border-color: var(--leaf); color: var(--leaf); background: var(--leaf-soft); }
+.count { color: var(--ink-3); font-size: 13px; margin-left: auto; }
+.reset { font: 500 13px var(--f-body); background: none; border: 0; color: var(--leaf); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
+main { padding-block: var(--s4) var(--s6); }
+.list { display: grid; gap: var(--s2); }
+.eat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.eat > summary {
+  list-style: none; cursor: pointer; display: grid; gap: var(--s3); align-items: center;
+  grid-template-columns: 64px minmax(0, 1fr) auto; padding: var(--s3) var(--s4);
+}
+.eat > summary::-webkit-details-marker { display: none; }
+.eat[open] > summary { border-bottom: 1px solid var(--line); }
+.stamp {
+  width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--turmeric); color: var(--turmeric);
+  background: var(--turmeric-soft); display: grid; place-items: center; text-align: center; line-height: 1;
+  transform: rotate(-6deg);
+}
+.stamp b { font: 600 17px var(--f-data); display: block; }
+.stamp small { font: 500 9px var(--f-body); letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.stamp.none { border-style: dashed; border-color: var(--line); color: var(--ink-3); background: transparent; transform: none; }
+.eat h2 { font: 700 19px/1.2 var(--f-display); margin: 0; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--ink-2); font-size: 13px; margin-top: 3px; }
+.meta .sep { color: var(--ink-3); }
+.topdish { color: var(--ink-2); font-size: 13px; margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side { display: grid; justify-items: end; gap: 6px; }
+.status { font: 600 12px var(--f-body); padding: 3px 9px; border-radius: 999px; white-space: nowrap; border: 1px solid currentColor; }
+.st-OPERATIONAL { color: var(--leaf); background: var(--leaf-soft); }
+.st-CLOSED_PERMANENTLY { color: var(--chilli); }
+.st-CLOSED_TEMPORARILY { color: var(--amber); }
+.st-UNKNOWN { color: var(--ink-3); border-style: dashed; }
+.date { font: 500 12px var(--f-data); color: var(--ink-3); white-space: nowrap; }
+.date.flag { color: var(--amber); }
+
+.body { padding: var(--s4); display: grid; gap: var(--s5); grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+@media (max-width: 760px) { .body { grid-template-columns: 1fr; } .eat > summary { grid-template-columns: 56px minmax(0, 1fr); } .side { grid-column: 2; justify-items: start; grid-auto-flow: column; justify-content: start; } .stamp { width: 50px; height: 50px; } }
+h3 { font: 600 12px var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 var(--s2); }
+.dishes { width: 100%; border-collapse: collapse; }
+.dishes td { padding: 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.dishes tr:first-child td { border-top: 0; }
+.dishes .dn { font-weight: 600; padding-right: var(--s3); }
+.dishes .dr { width: 92px; text-align: right; }
+.dishes .note { color: var(--ink-2); font-size: 13px; font-weight: 400; margin-top: 2px; }
+.price { font: 500 12.5px var(--f-data); color: var(--ink-2); margin-top: 2px; }
+.score { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; }
+.score b { font: 600 14px var(--f-data); color: var(--ink); }
+.score i { display: block; width: 36px; height: 6px; border-radius: 3px; background: var(--line); position: relative; overflow: hidden; }
+.score i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--turmeric); }
+.summary { color: var(--ink-2); font-size: 14px; max-width: 65ch; white-space: pre-line; }
+.summary.clip { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.caveat { margin: 0 0 var(--s2); font-size: 13px; color: var(--amber); }
+.more { font: 500 13px var(--f-body); background: none; border: 0; color: var(--leaf); padding: 0; cursor: pointer; }
+.facts { display: grid; gap: 10px; font-size: 14px; }
+.facts dt { font: 600 11px var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.facts dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; }
+.links a { font: 600 13px var(--f-body); text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+.links a.yt { background: var(--leaf); color: var(--bg); border-color: var(--leaf); }
+.vid { font-size: 14px; }
+.vid b { font-weight: 600; }
+
+.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+table.grid { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 14px; }
+.grid th { font: 600 12px var(--f-body); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none; }
+.grid th[aria-sort="ascending"]::after { content: " ↑"; color: var(--leaf); }
+.grid th[aria-sort="descending"]::after { content: " ↓"; color: var(--leaf); }
+.grid td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.grid tr:last-child td { border-bottom: 0; }
+.grid .r { text-align: right; }
+.grid button.lnk { font: inherit; background: none; border: 0; padding: 0; color: var(--leaf); cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 2px; }
+.loadmore { display: flex; justify-content: center; padding-top: var(--s4); }
+.loadmore button { font: 600 14px var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: var(--r); padding: 10px 20px; cursor: pointer; }
+.empty { text-align: center; color: var(--ink-2); padding: var(--s6) var(--s4); }
+footer { color: var(--ink-3); font-size: 13px; padding-block: var(--s5) var(--s6); border-top: 1px solid var(--line); max-width: 72ch; }
+mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <nav class="chnav" aria-label="Channels"><a href="../index.html">Food Lovers TV</a> · <a href="../markwiens/index.html">Mark Wiens</a> · <a href="../dailymax/index.html">Daily Max</a> · <a href="../chrislewis/index.html" aria-current="page">Chris Lewis</a></nav>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="bar" role="search">
+    <div class="row">
+      <label class="search"><span class="eyebrow" style="position:absolute;left:-9999px">Search</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search eatery, dish, city, area…" autocomplete="off">
+      </label>
+      <div class="tabs" role="group" aria-label="View">
+        <button id="tab-eat" aria-pressed="true">Eateries</button>
+        <button id="tab-dish" aria-pressed="false">Dishes</button>
+      </div>
+    </div>
+    <div class="row">
+      <div class="pills" role="group" aria-label="Status" id="status-pills"></div>
+      <select id="state" aria-label="State"><option value="">All states</option></select>
+      <select id="city" aria-label="City"><option value="">All cities</option></select>
+      <select id="year" aria-label="Year"><option value="">All years</option></select>
+      <label class="range">Min rating <input id="minr" type="range" min="0" max="10" step="0.5" value="0"><span class="num" id="minr-v">any</span></label>
+      <label class="chk"><input id="rated" type="checkbox" checked> <span id="rated-l">Has ratings</span></label>
+      <select id="sort" aria-label="Sort"></select>
+      <button class="reset" id="reset">Reset</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+
+  <main>
+    <div id="out"></div>
+    <div class="loadmore" id="more-wrap" hidden><button id="more">Show more</button></div>
+  </main>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const DATA = {"generated":"2026-11-20","slug":"chrislewis","mode":"verdict","levels":{"5":"Highlight","4":"Loved it","3":"Good","2":"Mixed","1":"Not for me"},"channel":"https://www.youtube.com/@chrismixxlewis","channel_name":"Chris Lewis","host":"Chris Lewis","country":"India","n_videos_scanned":159,"restaurants":[{"id":"-5d2CZKUHKA-0","v":"-5d2CZKUHKA","name":"Afghani Burger Shop","gname":null,"address":null,"phone":null,"city":"Delhi","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.570648,"lng":77.2424441,"maps":"https://goo.gl/maps/uorfzR2pG3X9PYEV7","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"-PSYowCzK1w-0","v":"-PSYowCzK1w","name":"A 432","gname":null,"address":"A 432, Satanam Marg, Rajgarh, Colony Jheel Khurenja,","phone":null,"city":null,"state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":null,"lng":null,"maps":null,"gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"A-yqTzW7xUk-0","v":"A-yqTzW7xUk","name":"A1 Biryani","gname":null,"address":null,"phone":null,"city":"Chennai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":13.093293,"lng":80.2249712,"maps":"https://maps.app.goo.gl/5BDaRkMdrCp8grde8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"A-yqTzW7xUk-1","v":"A-yqTzW7xUk","name":"PhD Chicken 65","gname":null,"address":null,"phone":null,"city":"Chennai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":13.1080493,"lng":80.2371808,"maps":"https://maps.app.goo.gl/gxr9Ka2mt7iPYP8QA","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"F7Q-_QB_r74-0","v":"F7Q-_QB_r74","name":"Brown Sugar","gname":null,"address":null,"phone":null,"city":null,"state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.5508576,"lng":77.2339994,"maps":"https://goo.gl/maps/sm6tU3nppVK23Ghj8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"GzRDEf37iX0-0","v":"GzRDEf37iX0","name":"Street pizza","gname":null,"address":null,"phone":null,"city":"Delhi","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.6993533,"lng":77.1180954,"maps":"https://goo.gl/maps/icQHWvnWvw9D4kkP8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-0","v":"U_wX7ythGtI","name":"A1 Bakery","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.0546378,"lng":72.8263111,"maps":"https://maps.app.goo.gl/iqESNMivUszYd1KJ9","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-1","v":"U_wX7ythGtI","name":"Catherine's Poha","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.055562,"lng":72.834763,"maps":"https://maps.app.goo.gl/7sBMxRMWYtDoe9Rp8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-2","v":"U_wX7ythGtI","name":"Sugarcane","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.100458,"lng":72.8440832,"maps":"https://maps.app.goo.gl/w1E3WMrcqJYrxdFD7","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-3","v":"U_wX7ythGtI","name":"Chaan Chadvar Misal","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.0996637,"lng":72.8484907,"maps":"https://maps.app.goo.gl/P2Sgn1hkT3rjLyaW8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-4","v":"U_wX7ythGtI","name":"Sabudana Khichdi","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.1214172,"lng":72.8501049,"maps":"https://maps.app.goo.gl/KwwuXzisVxRa19d2A","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-5","v":"U_wX7ythGtI","name":"Chutney Vada Pav","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.0825701,"lng":72.8378595,"maps":"https://maps.app.goo.gl/2E28wPgMEMpAAbp37","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"U_wX7ythGtI-6","v":"U_wX7ythGtI","name":"Sandwizza","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.0806187,"lng":72.8401942,"maps":"https://maps.app.goo.gl/ZgdNjKLNkxtfCgLv6","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"_t8dozku6SI-0","v":"_t8dozku6SI","name":"Andhikkadai","gname":null,"address":null,"phone":null,"city":"Chennai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":12.9824897,"lng":80.2246514,"maps":"https://maps.app.goo.gl/cGsKi15h8njKQkd79","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"_t8dozku6SI-1","v":"_t8dozku6SI","name":"Street Atho","gname":null,"address":null,"phone":null,"city":"Chennai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":13.092421,"lng":80.290951,"maps":"https://maps.app.goo.gl/zEZsUDZ1P7cYXxZPA","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"_t8dozku6SI-2","v":"_t8dozku6SI","name":"Nashville Burger","gname":null,"address":null,"phone":null,"city":"Chennai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":13.0925019,"lng":80.2907249,"maps":"https://maps.app.goo.gl/5UXx2wTVcJfApqPu6","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"cWS7s6pbVlw-0","v":"cWS7s6pbVlw","name":"Restaurant address","gname":null,"address":null,"phone":null,"city":"Delhi","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":null,"lng":null,"maps":"https://g.page/OmShaktiNagarchowk","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[{"n":"The food itself was really good. I haven't ever eaten chole bhature before so I can't really compare it to other places, but the rickshaw driver agreed with me that it was about an","r":8.0,"t":". Not bad!"}],"best":8.0,"avg":8.0},{"id":"nrRch2tHtYw-0","v":"nrRch2tHtYw","name":"Restaurant","gname":null,"address":null,"phone":null,"city":"Jaipur","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":26.9094826,"lng":75.7526518,"maps":"https://maps.app.goo.gl/LPg2s8kCTAXfxy9N9","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"p6oRhUbPcxo-0","v":"p6oRhUbPcxo","name":"Mast Chamchamit","gname":null,"address":null,"phone":null,"city":"Mumbai","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":19.0124642,"lng":72.8261238,"maps":"https://maps.app.goo.gl/W6ZufCT35YUkPeKL8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"r0SQeBD6oYQ-0","v":"r0SQeBD6oYQ","name":"Sharma Kachori Wala","gname":null,"address":null,"phone":null,"city":"Delhi","state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.6819332,"lng":77.1991802,"maps":"https://goo.gl/maps/bbv2ftPnBgx7rS42A","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"ueOOdEqF46A-0","v":"ueOOdEqF46A","name":"Milan Dhaba","gname":null,"address":null,"phone":null,"city":null,"state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.6339971,"lng":77.0767906,"maps":"https://maps.app.goo.gl/kMVHkRcaa7owjzMj7","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"ueOOdEqF46A-1","v":"ueOOdEqF46A","name":"Burger Shop","gname":null,"address":null,"phone":null,"city":null,"state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.6653706,"lng":77.1431306,"maps":"https://maps.app.goo.gl/igRf13sPj3humDKb6","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"ueOOdEqF46A-2","v":"ueOOdEqF46A","name":"KC Momos","gname":null,"address":null,"phone":null,"city":null,"state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":28.5852321,"lng":77.0705875,"maps":"https://maps.app.goo.gl/cfxQirCjeVWHjfrw6","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"unuEoVIfdTk-0","v":"unuEoVIfdTk","name":null,"gname":null,"address":null,"phone":null,"city":null,"state":null,"area":null,"verdict":null,"q":null,"ts":null,"lat":null,"lng":null,"maps":"https://goo.gl/maps/r3NxHZu8BkGRMyVi8","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null},{"id":"w2_LOfIjByU-0","v":"w2_LOfIjByU","name":"Uncle’s Watch Shop","gname":null,"address":null,"phone":null,"city":null,"state":"Delhi","area":null,"verdict":null,"q":null,"ts":null,"lat":null,"lng":null,"maps":"https://maps.app.goo.gl/hW1VmEAuoBKhWxnh6","gmaps":null,"status":"UNKNOWN","status_src":null,"grating":null,"gcount":null,"gtype":null,"osm":null,"cuisine":null,"dishes":[],"best":null,"avg":null}],"videos":{"_t8dozku6SI":{"t":"I flew back to Chennai to EAT!! 🇮🇳","d":"2025-08-18","views":1065183,"dur":4038,"s":null,"src":null,"rerun":null,"filmed":null,"note":null},"U_wX7ythGtI":{"t":"Full Day of Eating Mumbai's BEST Foods 🇮🇳","d":"2025-06-05","views":1385102,"dur":3170,"s":null,"src":null,"rerun":null,"filmed":null,"note":null},"p6oRhUbPcxo":{"t":"Indian Man won't stop buying me food in Mumbai 🇮🇳","d":"2025-06-02","views":533856,"dur":1563,"s":null,"src":null,"rerun":null,"filmed":null,"note":null},"A-yqTzW7xUk":{"t":"Full Day of Overeating in Chennai India!! Chennai Chicken Biryani🇮🇳","d":"2024-07-30","views":2765636,"dur":5042,"s":null,"src":null,"rerun":null,"filmed":null,"note":null},"nrRch2tHtYw":{"t":"I flew to Jaipur to eat India's Spiciest Curry 🌶️ 🥵 (RIP Bathroom) 🇮🇳","d":"2024-06-12","views":202174,"dur":641,"s":null,"src":null,"rerun":null,"filmed":null,"note":null},"w2_LOfIjByU":{"t":"I Bought Cool Tech in India's Largest IT Market 🇮🇳","d":"2024-05-24","views":551053,"dur":1719,"s":null,"src":null,"rerun":null,"filmed":null,"note":null},"ueOOdEqF46A":{"t":"I spoke fluent Hindi and got Unlimited Free Food in India 🇮🇳","d":"2024-05-17","views":1211492,"dur":1510,"s":"The majority of videos on Youtube show India as a dirty country full of scammers. But at the core of India culture is the Sanskrit phrase, \"Athithi dewa bhawa\" - Guest is God. Today was a very special day I I captured a full day of eating, in which friendly Indians either would not let me pay, or fought to pay for me. Hope you enjoy.","src":null,"rerun":null,"filmed":null,"note":null},"unuEoVIfdTk":{"t":"Indian Barber enjoys giving foreigner PUNISHING Massage 🇮🇳","d":"2022-12-26","views":496367,"dur":1635,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 After having breakfast with the nice uncles at Brown Sugar Cafe, I walked another 40 minutes back up to Lajpat Nagar to get a haircut. My Afghani buddy Nisar from the night market had recommended a haircut shop just down the street, and his hair looked pretty good, so I decided to try my luck.\n\nI walked down the street to the pharmacy he had pointed out, and just across the street was a barber shop called \"Salmani Qasim\". I walked up the small stairs and was greeted by two nice barbers. The rest is history.\n\nThe total for each service was:\n₹200 for haircut ($2.42 USD)\n₹50 for hair wash ($0.61 USD)\n₹100 for shave ($1.21 USD)\n₹200 for massage ($2.42 USD)\n₹150 for subscribing ($1.82) - yes he actually took it, haha.\n--Total: ₹700 INR ~ $8.50 USD\n\nJust to be clear, the man Najboor Ullah who cut my hair only wanted to take ₹400 (~$4.84 USD) from me at the end. I then offered to pay the full amount of ₹550 for all his services he gave me. His brother Sarfaraz then proceeded to ask for the subscribe money I joked about, and didn't want to give the ₹50 in change. Doesn't really matter to me as it was a fun experience, but I just wanted to make this clear here in the description for anyone who is confused.","src":null,"rerun":null,"filmed":null,"note":null},"F7Q-_QB_r74":{"t":"Kind Indian uncle shares his breakfast with me 🇮🇳","d":"2022-12-22","views":391033,"dur":1279,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 Good morning from Lajpat Nagar! Having slept after a long evening out in Rohini trying pizza and chatting with the locals over chai, I woke up and checked out of my somewhat dirty hotel fairly early (8am, early for Delhi) so that I could make the 40 minute walk from Lajpat Nagar to Greater Kailash and try some food.\n\nI had heard good reviews about the momos at a small cafe called Brown Sugar, and after my dry experience at Dolma Aunty Momos, I had to come try these. I walked up to the small shop and saw a bunch of uncles sitting outside chatting. I said hello and they were super friendly right from the start, giving me recommendations on the food to try. They recommended me to try chai and steamed soya momos. When uncles give you food recommendations, you agree to it, cause they're usually not wrong!\n\nWe started chatting and they were extremely happy I spoke Hindi. They offered me to join them for breakfast, giving me a slice of toast with ginger chai. They really made me feel at home despite being all the way around the world in India by myself. Truly incredible hospitality and people.\n\nAfter a few minutes my plate of momos came out piping hot. Right from the first glance I could tell these momos were a whole different level compared to Dolma Auntie Momos. For one, you could see how much softer and juicier the wrappers were. They weren't falling apart and dry-looking like Dolma's. Each momo is much bigger too and made with a lot more care.\n\nThe sauce they give you here is also super delicious. It's a sour and spicy chili sauce that pairs perfectly with the salty pork filling, really good. And this giant plate is only 170 INR, or just over $2 USD. Can't beat it. The uncles also recommended I try tandoori momos, which they say are the best there. I'll be trying them next trip for sure.\n\nIn my humble opinion, if you're already down in Lajpat Nagar, skip the hype at Dolma Auntie Momos and take a rickshaw down to Brown Sugar. You won't regret it.","src":null,"rerun":null,"filmed":null,"note":null},"GzRDEf37iX0":{"t":"Delhi Police Inspector saves me from rickshaw scam 🇮🇳","d":"2022-12-16","views":1692152,"dur":1394,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 After a morning of relaxing and catching up on some much-needed rest, I decided to venture out to the farther stretches of Delhi, to a place called Rohini, specifically Rohini East. There are some schools and institutions in the area, which means delicious, cheap eats! I had heard a lot of good reviews about the street food in the area, particularly the street pizza and street Indian-style Chinese stir-fried foods, so I had to take the hour long metro ride out here to try it for myself.\n\nAfter arriving at my metro stop, I got off and walked outside to where all the rickshaws were waiting. I planned on grabbing a rickshaw to nearby Vision Institute, which is where I needed to go for the good eats. While trying to explain where I needed to go, a nice man noticed I was the only foreigner in the area, and on top of that, I was alone bargaining for a rickshaw. Being that Delhi is notorious for rickshaw overcharging, he jumped in to help me bargain for the rickshaw. For a 2km, the rickshaw drivers wanted ₹100, or roughly $1.21. I actually don't think this was too much given that petrol and other expenses are quite high nowadays, but Jaydee assured me it was too high, and told me I had to pay ₹60-₹70, which is actually roughly the official fare if you look up Delhi rickshaw prices by meter. He seemed to know what he was talking about as he's the son of a police inspector in Delhi as he told me. He helped me bargain for the rickshaw and I was off!\n\nThe rickshaw driver himself was very nice as well. We talked about his family and job on the way, and he was also happy I spoke Hindi. In the end I gave him ₹200 since he was such a nice man. These men have hard jobs being outside in the pollution all day and having to push through traffic.\n\nAfter arriving at the location I requested, I had to take a short walk over to Croma Mall where I had scouted out a street Pizza. I walked up and said hi, and the owner selling was extremely happy and friendly. I decided on trying his \"Shahi Nazrana\" pizza which was full of delicious toppings, and for just over $1 for a small size, I couldn't beat it!","src":null,"rerun":null,"filmed":null,"note":null},"-5d2CZKUHKA":{"t":"Afghani refugees give me free food in Delhi 🇮🇳","d":"2022-12-13","views":423256,"dur":1832,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 After a day exploring Lajpat Nagar, I decided to head back to a street/market in the area I had been to on my last trip in Delhi, but never really explored properly. This place just next to Kisturba Niketan complex is home to a large Afghani community, mostly refugees, who have set up a range of businesses, street carts, and shops in the area.\n\nI decided this time to go and try the food, and the first thing that caught my eye was a small cart with \"Special Afghani Burger written on it\". I walked up the and the man was super friendly. He immediately smiled and was happy to tell me about his shop and life.\n\nI opted to go for his mutton burger, which was ₹100, or roughly $1.21 USD. The burger has a bunch of unique toppings, including salad, egg, mutton pieces, and even french fries! It's all topped off with a unique sour and spicy sauce and wrapped in a shawarma/pita bread style Afghani bread rapper. Really good.\n\nAfter the burger I checked out some of the other carts next to the burger place selling random goods such as nuts, raisins, and saffron, all from Afghanistan. I decided to buy some of the stuff in support.\n\nOf course, camera credit to the best Afghani cameraman Mr. Nisar :)","src":null,"rerun":null,"filmed":null,"note":null},"-PSYowCzK1w":{"t":"Speaking fluent Hindi to get unlimited free food in India 🇮🇳","d":"2022-12-01","views":1629393,"dur":1875,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 What do you do when you wake up and need to check out of your hotel by 12pm? You leave your stuff in the room, run, hop on the metro and head out across the Yamuna river to East Delhi, to try a small but famous stall in Geeta colony, known as Kadhi Chawal.\n\nI had learned about this small stall online from Foodie Saand, an Indian food vlogger's videos before coming to India, and I knew I had to try it. It's a bit far out from the city, about an hour an a half by metro plus rickshaw, but it was worth it.\n\nI arrived shortly before 10am, and the locals told me that the shop would open by 10am. However, do to a festival, they opened about an hour later at 11am. I walked up and said hello to the people around the stall, and they were quite surprised to see a foreigner, and also a foreigner speaking Hindi. After talking a bit, I ordered a half plate of Kadhi Chawal (Curry Rice), which was listed to be 60 rupees ($0.74). I took my plate and in Delhi style, threw it on the table and stood to try it.\n\nThe food itself is incredible. The kadhi is super flavorful, creamy, and soaks into every nook and cranny of the rice. There are also super yummy pakode made from palak and basil. And the best part is no matter the customer, for 60 rupees, you're allowed to refill as much kadhi and pakoda as you want!\n\nThe owner also gave me a \"small\" bowl of rajma chawal to try, which is essentially kidney bean stew with rice. I actually preferred the rajma chawal to the kadhi chawal, believe it or not. It was really good.\n\nAt the end, I tried to pay but the owner wouldn't let me pay. We then got a picture together. He was a really nice guy.\n\nIf you come to Delhi you definitely gotta try this place. It's worth the journey.\n\nSpecial thanks to @FoodieSaand for his always detailed videos that helped me find this place.","src":null,"rerun":null,"filmed":null,"note":null},"r0SQeBD6oYQ":{"t":"Trying $0.40 Aloo Kachori while exploring Kamla Nagar 🇮🇳","d":"2022-11-24","views":403032,"dur":1057,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 Welcome back to north Delhi! After enjoying a rather heavy breakfast of chole bhature with my rickshaw driver, in the last video I was off in search of a drink to quench my thirst. I wandered back to the stall that sold us the chole bhature and asked if there were any drink stalls nearby. Although I wasn't really looking to drink a heavy lassi, I asked for a lassi shop and the man selling told me they had lassi there. I had to oblige.\n\nThe lassi was really good and big for 80 INR (~$0.98 USD). It was a Punjabi style lassi with nice curds from the milk on top.\n\nAfter finishing my lassi it happened to be the time school was starting in the morning I suppose. At that time, I was looking at my phone for directions to another food, when some Indian middle school students came over to ask for the time. I had seen them eyeing my phone for some reason, and they came over to chat and then asked to see my phone. I politely declined, although I don't think there was any ill-intent. I think they were just curious what a new iPhone looked like.\n\nAfter chatting it was time for another delicious Indian snack. It just so happens that just a few hundred meters down the road from the chole bhature place is a famous small snack stall selling aloo (potato) kachori called Sharma Kachori Wala.\n\nRight as I started walking in the direction of the stall, I could immediately tell which one it was. It was surrounded by people eating. It was so crowded in fact that I thought there was a line, but the friendly locals confirmed to me it was just a walk up and grab.\n\nOne plate of aloo kachori comes with an aloo mixture, and 5 pieces of kachori, which is a crunchy fried snack, all for only 35 INR (~$0.43 USD). After figuring out how to film with one hand due to no seating, I gave it a try. The aloo mixture was much spicier than I was expecting, but it was absolutely delicious. The flaky, crunchy kachori was an incredible combination, although I found it difficult to scoop up the aloo mixture with such a crunchy, non-malleable tool. I think I did okay though for my first time.\n\nAfter finishing my aloo kachori, I was really full from all the food and drinks, so I decided to walk around a bit more and try to build up an appetite. Unfortunately I didn't really get hungry, but instead got extremely thirsty. I stumbled upon a mall-area with places selling lots of clothes, and there happened to be a drink places selling drinks. I decided to try a drink called Nimbu Lemon, which is basically a spiced lemonade with various types of masala in it. It was really good and the mother-son owner duo were very nice. One cup was 30 INR (~$0.37 USD).","src":null,"rerun":null,"filmed":null,"note":null},"cWS7s6pbVlw":{"t":"Trying Indian breakfast for the first time!! $1.10 Paneer Chole Bhature in North Delhi 🇮🇳","d":"2022-11-21","views":1992199,"dur":934,"s":"Support the channel and buy my ultimate Desi Delhi food guide here: https://maxmcfarlin.gumroad.com/l/24hourdelhieats 🇮🇳 First morning in India, you're feeling hungry, so what do you do? You have to eat one of the most traditional breakfasts in northern India, of course! Chole bhature. You see shops selling this popular breakfast food everywhere you go in India, but for some reason in my time traveling here I never got to trying it. That was about to change today.\n\nAfter some research, I decided to take a rickshaw over to Kamla Nagar to try a famous shop called Om Di Hatti. From nearby my hotel in Paharganj, it was about a 5-6km ride. A rickshaw on Uber would have cost ₹150, or roughly $1.83. With a fair price in mind, I walked out to the main road and flagged down a rickshaw. After a bit of bargaining, I was able to get it for ₹250, roughly $3.05. These are hard working men driving amidst pollution and living far from their families. I'll take it.\n\nAfter getting on the rickshaw, I realized the driver didn't speak much English so I decided to switch to Hindi, which the driver was super impressed and happy with. I chatted with him and got to know he was originally from Bengal, and had been living in Delhi for 22 years, far from his family. I felt like he was a nice man so I decided to invite him for breakfast with me. He agreed.\n\nAfter arriving at the shop, I ordered two plates of chole bhature. The owners were serious but friendly, and the cooks were extremely happy and smiling when I spoke Hindi. Each plate was ₹90, or roughly $1.10. This is considered slightly expensive in India as far as I know.\n\nThey serve the chole bhature on these nice-looking paper style plates and a paper-style bowl. One plate comes with a hefty serving of chole + aloo (chickpeas +), potato 2 giant bhature (the fluffy bread), mixed salad, and achar, which is pickled vegetables.\n\nDelhi in particular doesn't have much seating. I think this restaurant does have some places to sit and eat, but the rickshaw driver invited me over to sit on his rickshaw and eat so I obliged. He also was kind enough to help me hold the camera and film myself eating. This is something needed in India since food is eaten primarily with hands and there aren't places to set the camera down. He was a big help!\n\nOverall it was a great start to the day. Hope you enjoy.","src":"description","rerun":null,"filmed":null,"note":null}}};
+const R = DATA.restaurants, V = DATA.videos;
+const VERDICT = DATA.mode === "verdict";
+const LV = DATA.levels || {};
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmtR = (r) => r == null ? "–" : VERDICT ? (LV[r] || r) : (Number.isInteger(r) ? r : r.toFixed(1).replace(/\.0$/, ""));
+const tsLink = (vid, ts) => {
+  if (!ts) return "";
+  const p = String(ts).split(":").map(Number); const sec = p.reduce((a, x) => a * 60 + x, 0);
+  return ` <a href="${ytUrl(vid)}&t=${sec}s" target="_blank" rel="noopener">${esc(ts)}</a>`;
+};
+const fmtDate = (d) => d ? new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";
+const fmtViews = (n) => n == null ? "" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M views" : n >= 1e3 ? Math.round(n / 1e3) + "K views" : n + " views";
+const STATUS = {
+  OPERATIONAL: "Open", CLOSED_TEMPORARILY: "Temporarily closed", CLOSED_PERMANENTLY: "Closed", UNKNOWN: "Status unknown",
+};
+const ago = (d) => {
+  if (!d) return "";
+  const days = (Date.now() - new Date(d + "T00:00:00")) / 864e5;
+  if (days < 45) return Math.max(1, Math.round(days)) + " days ago";
+  if (days < 365) return Math.round(days / 30.4) + " mo ago";
+  const y = days / 365.25; return (y < 2 ? y.toFixed(1).replace(/\.0$/, "") : Math.floor(y)) + " yrs ago";
+};
+const filmedNote = (v) => v.filmed ? `filmed ${v.filmed}` : v.rerun ? "rerun" : "";
+const ytUrl = (id) => "https://www.youtube.com/watch?v=" + id;
+
+// search index
+for (const r of R) {
+  const v = V[r.v] || {};
+  r._date = v.d || "";
+  r._year = r._date.slice(0, 4);
+  r._views = v.views || 0;
+  r._hay = [r.name, r.gname, r.city, r.state, r.address, v.t, r.cuisine, ...r.dishes.map((d) => d.n + " " + (d.t || ""))]
+    .join(" \n ").toLowerCase();
+}
+const DISHES = R.flatMap((r) => r.dishes.map((d, i) => ({ ...d, r_: r, i })));
+
+const state = { view: "eat", q: "", status: new Set(), st: "", city: "", year: "", minr: 0, rated: true, sort: "date", dsort: ["r", -1], limit: 40 };
+const SORTS = {
+  eat: [["date", "Newest episode"], ["old", "Oldest episode"], ["best", "Highest-rated dish"], ["avg", "Best average rating"], ["dishes", "Most dishes rated"], ["views", "Most viewed episode"], ["grating", "Google rating"], ["name", "Name A–Z"]],
+};
+
+function initCopy() {
+  const host = DATA.host, name = DATA.channel_name;
+  if (VERDICT) {
+    $("#eyebrow").textContent = `Unofficial index of ${name} videos${DATA.country ? " · " + DATA.country : ""}`;
+    $("#h1").innerHTML = `Every ${DATA.country === "India" ? "Indian " : ""}eatery ${esc(host)} visited, <em>searchable</em>.`;
+    $("#lede").textContent = `Eateries from ${name}'s YouTube videos${DATA.country ? " filmed in " + DATA.country : ""}, with the dishes, the prices mentioned and ${host}'s verdict in his own words. Every quote links to that moment in the video. Open status comes from Google Places.`;
+    $("#minr").max = 5; $("#minr").step = 1;
+    document.querySelector('label.range').firstChild.textContent = "Min verdict ";
+    $("#rated-l").textContent = "Has dishes";
+  } else {
+    $("#eyebrow").textContent = "Unofficial index of Food Lovers TV reviews";
+    $("#h1").innerHTML = "Every eatery Kripal rated, <em>searchable</em>.";
+    $("#lede").textContent = "Each eatery reviewed on the Food Lovers TV YouTube channel, with the dishes rated out of 10 and the prices quoted in the video. Every entry links to its episode. Open status comes from Google Places and OpenStreetMap.";
+  }
+}
+
+function initControls() {
+  const counts = {};
+  for (const r of R) counts[r.status] = (counts[r.status] || 0) + 1;
+  $("#status-pills").innerHTML = Object.keys(STATUS).filter((k) => counts[k])
+    .map((k) => `<button class="pill-btn" data-st="${k}" aria-pressed="false">${STATUS[k]} <span class="num">${counts[k]}</span></button>`).join("");
+  const stCount = {};
+  for (const r of R) if (r.state) stCount[r.state] = (stCount[r.state] || 0) + 1;
+  $("#state").innerHTML += Object.entries(stCount).sort((a, b) => b[1] - a[1])
+    .map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join("");
+  fillCities();
+  const cities = Object.keys(R.reduce((m, r) => (r.city && (m[r.city] = 1), m), {}));
+  const years = [...new Set(R.map((r) => r._year).filter(Boolean))].sort().reverse();
+  $("#year").innerHTML += years.map((y) => `<option>${y}</option>`).join("");
+  $("#sort").innerHTML = SORTS.eat.map(([k, l]) => `<option value="${k}">${l}</option>`).join("");
+
+  const nd = DISHES.length, open = counts.OPERATIONAL || 0, closed = (counts.CLOSED_PERMANENTLY || 0);
+  $("#stats").innerHTML = [
+    [R.length, "eateries"], [nd, VERDICT ? "dishes" : "rated dishes"], [cities.length, "cities"], [Object.keys(stCount).length, "states"], [Object.keys(V).length, "episodes"],
+    [open, "open now"], [closed, "closed for good"],
+    [`${R.reduce((m, r) => r._year && r._year < m ? r._year : m, "9999")}–${R.reduce((m, r) => r._year > m ? r._year : m, "")}`, "reviews published"],
+  ].map(([n, l]) => `<span><b>${typeof n === "number" ? n.toLocaleString("en-IN") : n}</b> ${l}</span>`).join("");
+  $("#foot").innerHTML = VERDICT
+    ? `Eateries, dishes and prices come from the <a href="${DATA.channel}" target="_blank" rel="noopener">${esc(DATA.channel_name)}</a> video descriptions and English captions. Verdicts are a summary of what ${esc(DATA.host)} says on camera (Highlight, Loved it, Good, Mixed, Not for me); read the quote and watch the moment before relying on one. Prices are as mentioned when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. This is an independent fan index, not affiliated with ${esc(DATA.channel_name)}.`
+    : `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap. This is an independent fan index, not affiliated with Food Lovers TV.`;
+}
+
+function fillCities() {
+  const n = {};
+  for (const r of R) if (r.city && (!state.st || r.state === state.st)) n[r.city] = (n[r.city] || 0) + 1;
+  if (state.city && !n[state.city]) state.city = "";
+  $("#city").innerHTML = `<option value="">All cities</option>` + Object.entries(n).sort((a, b) => b[1] - a[1])
+    .map(([c, k]) => `<option value="${esc(c)}"${c === state.city ? " selected" : ""}>${esc(c)} (${k})</option>`).join("");
+}
+
+function filtered() {
+  const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  return R.filter((r) => {
+    if (state.rated && !r.dishes.length) return false;
+    if (state.status.size && !state.status.has(r.status)) return false;
+    if (state.st && r.state !== state.st) return false;
+    if (state.city && r.city !== state.city) return false;
+    if (state.year && r._year !== state.year) return false;
+    if (state.minr && !(r.best >= state.minr)) return false;
+    return terms.every((t) => r._hay.includes(t));
+  });
+}
+const cmp = {
+  date: (a, b) => b._date.localeCompare(a._date),
+  old: (a, b) => a._date.localeCompare(b._date),
+  best: (a, b) => (b.best ?? -1) - (a.best ?? -1) || (b.avg ?? -1) - (a.avg ?? -1),
+  avg: (a, b) => (b.avg ?? -1) - (a.avg ?? -1) || b.dishes.length - a.dishes.length,
+  dishes: (a, b) => b.dishes.length - a.dishes.length,
+  views: (a, b) => b._views - a._views,
+  grating: (a, b) => (b.grating ?? -1) - (a.grating ?? -1) || (b.gcount ?? 0) - (a.gcount ?? 0),
+  name: (a, b) => (a.name || "").localeCompare(b.name || ""),
+};
+
+function hl(text) {
+  const terms = state.q.trim().split(/\s+/).filter((t) => t.length > 1);
+  let s = esc(text);
+  if (!terms.length) return s;
+  const re = new RegExp("(" + terms.map((t) => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
+  return s.replace(re, "<mark>$1</mark>");
+}
+const score = (r) => r == null ? "" : VERDICT ? `<span class="vpill">${esc(fmtR(r))}</span>`
+  : `<span class="score"><i style="--w:${r * 10}%"></i><b>${fmtR(r)}</b></span>`;
+
+function eateryRow(r) {
+  const v = V[r.v] || {};
+  const top = [...r.dishes].sort((a, b) => (b.r ?? 0) - (a.r ?? 0)).slice(0, 3);
+  const stamp = r.best != null
+    ? VERDICT ? `<div class="stamp word" title="Best verdict"><div><b>${esc(fmtR(r.best))}</b></div></div>`
+      : `<div class="stamp" title="Highest-rated dish"><div><b>${fmtR(r.best)}</b><small>/10</small></div></div>`
+    : `<div class="stamp none"><div><small>no<br>rating</small></div></div>`;
+  return `<details class="eat" data-id="${r.id}">
+  <summary>
+    ${stamp}
+    <div>
+      <h2>${hl(r.name || "Unnamed eatery")}</h2>
+      <div class="meta">${r.city ? `<span>${hl(r.city)}${r.state && r.state !== r.city ? `, ${esc(r.state)}` : ""}</span><span class="sep">·</span>` : ""}${r.area ? `<span>${hl(r.area)}</span><span class="sep">·</span>` : ""}<span>${r.dishes.length} dish${r.dishes.length === 1 ? "" : "es"}${VERDICT ? "" : " rated"}</span>${r.avg != null && !VERDICT ? `<span class="sep">·</span><span>avg <span class="num">${fmtR(r.avg)}</span></span>` : ""}${r.grating ? `<span class="sep">·</span><span>Google <span class="num">${r.grating}</span>★ (${r.gcount?.toLocaleString("en-IN")})</span>` : ""}</div>
+      ${top.length ? `<div class="topdish">${top.map((d) => `${hl(d.n)} <span class="${VERDICT ? "vword" : "num"}">${esc(fmtR(d.r))}</span>`).join(" · ")}</div>` : ""}
+    </div>
+    <div class="side"><span class="status st-${r.status}">${STATUS[r.status]}</span><span class="date" title="Published ${fmtDate(r._date)}">${fmtDate(r._date)} · ${ago(r._date)}</span>${filmedNote(v) ? `<span class="date flag">${filmedNote(v)}</span>` : ""}</div>
+  </summary>
+</details>`;
+}
+
+function eateryBody(r) {
+  const v = V[r.v] || {};
+  const dishes = r.dishes.length ? `<table class="dishes"><tbody>${r.dishes.map((d) => `<tr>
+      <td class="dn">${hl(d.n)}${d.p ? `<div class="price">${esc(d.p)}</div>` : ""}${d.t ? `<div class="note">${hl(d.t)}</div>` : ""}${d.q ? `<div class="vq">“${hl(d.q)}”${tsLink(r.v, d.ts)}</div>` : ""}</td>
+      <td class="dr">${score(d.r)}</td></tr>`).join("")}</tbody></table>` : `<p class="note">${VERDICT ? "No dishes were identified for this eatery." : "No ratings were posted for this eatery."}</p>`;
+  const sum = v.s ? `<div><h3>From the episode</h3><div class="summary clip">${hl(v.s)}</div><button class="more" data-more>Read all</button></div>` : "";
+  const statusLine = r.status === "UNKNOWN" ? "Not confirmed" : `${STATUS[r.status]} <span style="color:var(--ink-3)">(${r.status_src === "osm" ? "OpenStreetMap" : "Google Places"})</span>`;
+  return `<div class="body">
+    <div style="display:grid;gap:var(--s5);align-content:start">
+      ${r.verdict ? `<div><h3>${esc(DATA.host)}'s verdict</h3><span class="vpill">${esc(r.verdict)}</span>${r.q ? `<div class="vq">“${hl(r.q)}”${tsLink(r.v, r.ts)}</div>` : ""}</div>` : ""}
+      <div><h3>${VERDICT ? "What was eaten" : "What was rated"}${v.src === "pinned_comment" ? " (from pinned comment)" : ""}</h3>${v.note ? `<p class="caveat">${esc(v.note)}</p>` : ""}${dishes}</div>
+      ${sum}
+    </div>
+    <div style="display:grid;gap:var(--s4);align-content:start">
+      <div class="vid"><h3>Episode</h3><a href="${ytUrl(r.v)}" target="_blank" rel="noopener"><b>${esc(v.t)}</b></a>
+        <div class="meta"><span>Published ${fmtDate(v.d)} (${ago(v.d)})</span>${filmedNote(v) ? `<span class="sep">·</span><span style="color:var(--amber)">Throwback, ${filmedNote(v)}; prices may be older</span>` : ""}${v.views ? `<span class="sep">·</span><span>${fmtViews(v.views)}</span>` : ""}${v.dur ? `<span class="sep">·</span><span class="num">${Math.round(v.dur / 60)} min</span>` : ""}</div></div>
+      ${r.also ? `<div><h3>Also reviewed in</h3><div class="facts">${r.also.map((id) => R.find((x) => x.id === id)).filter(Boolean).sort((a, b) => b._date.localeCompare(a._date)).map((x) => `<div><a href="${ytUrl(x.v)}" target="_blank" rel="noopener">${esc(V[x.v]?.t)}</a><div class="meta"><span>${fmtDate(x._date)}</span>${x.best != null ? `<span class="sep">·</span><span>best dish <span class="num">${fmtR(x.best)}</span></span>` : ""}</div></div>`).join("")}</div></div>` : ""}
+      <dl class="facts">
+        ${r.address ? `<div><dt>Address</dt><dd>${hl(r.address)}</dd></div>` : ""}
+        ${r.phone ? `<div><dt>Phone</dt><dd class="num">${esc(r.phone)}</dd></div>` : ""}
+        <div><dt>Current status</dt><dd>${statusLine}${r.gname ? `<div class="note">Listed on Google as “${esc(r.gname)}”${r.gtype ? `, ${esc(r.gtype)}` : ""}</div>` : ""}</dd></div>
+      </dl>
+      <div class="links">
+        <a class="yt" href="${ytUrl(r.v)}" target="_blank" rel="noopener">Watch on YouTube</a>
+        ${r.maps ? `<a href="${esc(r.maps)}" target="_blank" rel="noopener">Map link from video</a>` : ""}
+        ${r.gmaps ? `<a href="${esc(r.gmaps)}" target="_blank" rel="noopener">Google Maps</a>` : ""}
+        ${r.osm ? `<a href="${esc(r.osm)}" target="_blank" rel="noopener">OpenStreetMap</a>` : (r.lat ? `<a href="https://www.openstreetmap.org/?mlat=${r.lat}&mlon=${r.lng}#map=18/${r.lat}/${r.lng}" target="_blank" rel="noopener">OpenStreetMap</a>` : "")}
+      </div>
+    </div>
+  </div>`;
+}
+
+function dishRows(list) {
+  const [k, dir] = state.dsort;
+  const get = { n: (d) => d.n.toLowerCase(), r: (d) => d.r ?? -1, e: (d) => (d.r_.name || "").toLowerCase(), c: (d) => d.r_.city || "", d: (d) => d.r_._date };
+  list.sort((a, b) => { const x = get[k](a), y = get[k](b); return (x < y ? -1 : x > y ? 1 : 0) * dir || (b.r ?? 0) - (a.r ?? 0); });
+  const th = (key, label, cls = "") => `<th class="${cls}" data-dsort="${key}" aria-sort="${k === key ? (dir > 0 ? "ascending" : "descending") : "none"}">${label}</th>`;
+  return `<div class="tablewrap"><table class="grid"><thead><tr>${th("r", "Rating", "r")}${th("n", "Dish")}<th>Price</th>${th("e", "Eatery")}${th("c", "City")}${th("d", "Episode")}</tr></thead><tbody>
+    ${list.slice(0, state.limit * 3).map((d) => `<tr>
+      <td class="r">${score(d.r)}</td>
+      <td><b>${hl(d.n)}</b>${d.t ? `<div class="note" style="color:var(--ink-2);font-size:13px;max-width:44ch">${hl(d.t.length > 160 ? d.t.slice(0, 160) + "…" : d.t)}</div>` : ""}</td>
+      <td class="num" style="font-size:13px;color:var(--ink-2);max-width:22ch">${esc(d.p || "–")}</td>
+      <td><button class="lnk" data-goto="${d.r_.id}">${hl(d.r_.name || "Unnamed")}</button><div><span class="status st-${d.r_.status}" style="font-size:11px">${STATUS[d.r_.status]}</span></div></td>
+      <td>${esc(d.r_.city || "")}</td>
+      <td style="white-space:nowrap"><a href="${ytUrl(d.r_.v)}" target="_blank" rel="noopener">${fmtDate(d.r_._date)}</a></td>
+    </tr>`).join("")}</tbody></table></div>`;
+}
+
+function render() {
+  const rs = filtered();
+  const out = $("#out");
+  let total, shown;
+  if (state.view === "eat") {
+    rs.sort(cmp[state.sort]);
+    total = rs.length; shown = Math.min(total, state.limit);
+    out.innerHTML = total ? `<div class="list">${rs.slice(0, shown).map(eateryRow).join("")}</div>`
+      : `<div class="empty">No eateries match these filters. <button class="reset" data-reset>Clear filters</button></div>`;
+    $("#count").textContent = `${total.toLocaleString("en-IN")} eater${total === 1 ? "y" : "ies"}`;
+  } else {
+    const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const ds = rs.flatMap((r) => r.dishes.map((d) => ({ ...d, r_: r })))
+      .filter((d) => d.r == null || d.r >= state.minr)
+      .filter((d) => !terms.length || terms.every((t) => (d.n + " " + (d.t || "") + " " + d.r_._hay).toLowerCase().includes(t)));
+    total = ds.length; shown = Math.min(total, state.limit * 3);
+    out.innerHTML = total ? dishRows(ds) : `<div class="empty">No dishes match these filters. <button class="reset" data-reset>Clear filters</button></div>`;
+    $("#count").textContent = `${total.toLocaleString("en-IN")} dish${total === 1 ? "" : "es"}`;
+  }
+  $("#more-wrap").hidden = shown >= total;
+  $("#more").textContent = `Show more (${(total - shown).toLocaleString("en-IN")} left)`;
+}
+
+let t;
+$("#q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; state.limit = 40; render(); }, 120); });
+$("#status-pills").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-st]"); if (!b) return;
+  const k = b.dataset.st; state.status.has(k) ? state.status.delete(k) : state.status.add(k);
+  b.setAttribute("aria-pressed", state.status.has(k)); state.limit = 40; render();
+});
+$("#state").addEventListener("change", (e) => { state.st = e.target.value; fillCities(); state.limit = 40; render(); });
+$("#city").addEventListener("change", (e) => { state.city = e.target.value; state.limit = 40; render(); });
+$("#year").addEventListener("change", (e) => { state.year = e.target.value; state.limit = 40; render(); });
+$("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+$("#rated").addEventListener("change", (e) => { state.rated = e.target.checked; state.limit = 40; render(); });
+$("#minr").addEventListener("input", (e) => { state.minr = +e.target.value; $("#minr-v").textContent = state.minr ? "≥ " + fmtR(state.minr) : "any"; state.limit = 40; render(); });
+$("#more").addEventListener("click", () => { state.limit += 40; render(); });
+function setView(v) {
+  state.view = v; state.limit = 40;
+  $("#tab-eat").setAttribute("aria-pressed", v === "eat"); $("#tab-dish").setAttribute("aria-pressed", v === "dish");
+  $("#sort").hidden = v !== "eat"; render();
+}
+$("#tab-eat").addEventListener("click", () => setView("eat"));
+$("#tab-dish").addEventListener("click", () => setView("dish"));
+function reset() {
+  Object.assign(state, { q: "", status: new Set(), st: "", city: "", year: "", minr: 0, rated: true, limit: 40 });
+  $("#q").value = ""; $("#state").value = ""; fillCities(); $("#year").value = ""; $("#minr").value = 0; $("#minr-v").textContent = "any"; $("#rated").checked = true;
+  document.querySelectorAll("[data-st]").forEach((b) => b.setAttribute("aria-pressed", "false"));
+  render();
+}
+$("#reset").addEventListener("click", reset);
+$("#out").addEventListener("click", (e) => {
+  if (e.target.closest("[data-reset]")) return reset();
+  const m = e.target.closest("[data-more]");
+  if (m) { const s = m.previousElementSibling; s.classList.toggle("clip"); m.textContent = s.classList.contains("clip") ? "Read all" : "Show less"; return; }
+  const th = e.target.closest("[data-dsort]");
+  if (th) { const k = th.dataset.dsort; state.dsort = [k, state.dsort[0] === k ? -state.dsort[1] : (k === "r" || k === "d" ? -1 : 1)]; render(); return; }
+  const g = e.target.closest("[data-goto]");
+  if (g) {
+    const r = R.find((x) => x.id === g.dataset.goto);
+    reset(); state.q = r.name || ""; $("#q").value = state.q; setView("eat");
+    const el = document.querySelector(`[data-id="${r.id}"]`); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); }
+  }
+});
+$("#out").addEventListener("toggle", (e) => {
+  const d = e.target; if (!d.matches?.("details.eat") || !d.open || d.querySelector(".body")) return;
+  d.insertAdjacentHTML("beforeend", eateryBody(R.find((x) => x.id === d.dataset.id)));
+}, true);
+
+initCopy();
+initControls();
+render();
+</script>
+
+</body>
+</html>
