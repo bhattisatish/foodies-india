@@ -64,3 +64,15 @@ confidence; otherwise "Closed" if OSM marks the place disused; otherwise "Status
   ]
 }
 ```
+
+## GitHub (weekly refresh)
+
+`.github/workflows/refresh.yml` runs every Monday 03:30 UTC (and on demand from the Actions tab):
+`refresh.sh` → commit `data/` + `site/` to the default branch → publish `site/` to the `gh-pages` branch.
+Videos the parser is unsure about are listed in the run's summary page.
+
+After pushing the repo:
+1. Add repository secrets `YOUTUBE_API_KEY` (YouTube Data API v3; GitHub runners are often blocked by
+   YouTube when scraping) and `GOOGLE_MAPS_API_KEY` (Places API (New)).
+2. Settings → Pages → Deploy from branch `gh-pages`, folder `/`.
+3. Settings → Actions → General → Workflow permissions: "Read and write".
