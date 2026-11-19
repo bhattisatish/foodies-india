@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Bhartiya Jalpan",
+      "address": "1138, 100 Feet Road, 13th main, HAL 2nd Stage, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038",
+      "phone": "+91 4852 5797",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/yTntaCuwB9quZJEN9",
+      "dishes": [
+        {"name": "Samosa", "rating": 8.5, "price": "Rs. 25 (usd 0.3) per samosa", "notes": "The dark spiced stuffing makes this a chatpata samosa, the pastry is flakey and still retains its crunch despite being cold. The date chutney is warming and spicy."},
+        {"name": "Dahi Bhalla", "rating": 9, "price": "Rs. 90 (usd 1.2)", "notes": "A dumpling (bhalla) made of rice flour and urad dal, topped with spiced yoghurt, this is the perfect takeaway chaat as the bhalla has soaked up the spicing from the yoghurt and the chutneys."},
+        {"name": "Bhartiya Jalpan Shaahi Thaali", "rating": 8, "price": "Rs. 269 (usd 3.6)", "notes": "A tray laden with paneer makhani, aloo mutter, daal, boondi raita, jeera rice, chapatis, a sweet, pickle and papad, this meal option is a sumptuous one. I found the chapatis soft, the paneer soft and creamy, the vegetables cooked the manner they should be and the dal a nourishing accompaniment to the jeera rice."},
+        {"name": "Malai Chamcham", "rating": 9, "price": "Rs. 38 (usd 0.5)", "notes": "The chamcham just dissolves in one’s mouth leaving behind a veil of aromatic sweetness. Highly recommended."},
+        {"name": "Rabri", "rating": 8.5, "price": "Rs. 81 (usd 1.1)", "notes": "Sweetened milk braised slowly over hours and topped with thick cream and nuts, what’s there not to like!"}
+      ]
+    }
+  ]
+}

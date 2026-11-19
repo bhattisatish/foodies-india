@@ -1,0 +1,21 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Rajaganapathy",
+      "address": "Arthanari Street, Arthanari Nagar, Swarnapuri, Salem, Tamil Nadu 636 016",
+      "phone": "+91 88075 11606",
+      "city": "Salem",
+      "maps_link": "https://goo.gl/maps/kMeR3b7ndNKoTPP87",
+      "dishes": [
+        {"name": "Mutton Chukka", "rating": 9, "price": "Rs 200", "notes": "Roasted with a bunch of spices and cooked on the bone with the marrow rendered into the gravy.  The meat definitely has a bite to it."},
+        {"name": "Natti chicken fry", "rating": 7, "price": "Rs 200", "notes": "pieces of shredded country chicken roasted in a dry masala with loads of curry leaves."},
+        {"name": "Mutton boti", "rating": 8, "price": "Rs 150", "notes": "boti cooked to perfection, almost melts in the mouth."},
+        {"name": "Pigeon roast", "rating": 9, "price": "Rs 200", "notes": "Intense, gamey flavours. The curry masala made using hard spices complements the meat. Have to wrestle with tiny bones to get to the meat!"},
+        {"name": "Natti Chicken biryani", "rating": 9, "price": "Rs 200", "notes": "The flavour in this biryani runs deep. the country chicken has a chewy texture but the flavourful rice makes up for this. pairs well with the special, rich chicken gravy."},
+        {"name": "Country chicken pepper chukka", "rating": 7, "price": "Rs 200", "notes": "very distinctive, peppery taste."},
+        {"name": "Chicken chintamani fry", "rating": 5, "price": "Rs 150", "notes": "Simple preparation of chicken tossed with shallots and red chillies. A bit on the salty side."}
+      ]
+    }
+  ]
+}

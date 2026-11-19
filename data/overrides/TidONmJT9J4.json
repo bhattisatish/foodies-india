@@ -1,0 +1,24 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Taj Mahal Veg Restaurant",
+      "address": "Mangalore Railway Station Road, opposite government wenlock, hospital, Hampankatta, Mangaluru 575 001",
+      "phone": "+91 82424 23195",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/24YwTcG8qpEhM15FA",
+      "dishes": [
+        {"name": "Tuppa Dosa", "rating": 10, "price": "Rs 40", "notes": "Crisp yet soft, slightly tart and loaded with the goodness of ghee! Delicious breakfast choice!"},
+        {"name": "Teek Roti", "rating": 7, "price": "Rs 20", "notes": "Subtle chilli hit. Not as spicy as the name suggest."},
+        {"name": "Biscuit Roti", "rating": 8, "price": "Rs 25", "notes": "Deep fried wheat flour roti stuffed with coconut and spices. Best eaten with chutney."},
+        {"name": "Goli Bajji", "rating": 9, "price": "Rs 25", "notes": "Crisp on the outside and airy inside, with a hint of sweetness that complements the chutney."},
+        {"name": "Buns", "rating": 8, "price": "Rs 25", "notes": "Flavoured with ripe banana and fried! Great for a snack!"},
+        {"name": "Godhi Halwa", "rating": 9, "price": "Rs 25 per piece", "notes": "An over 90-year-old dessert made with wheat and pure ghee! Sticky, sweet and seriously addictive!"},
+        {"name": "Baale Halwa", "rating": 9, "price": "Rs 25 per piece", "notes": "Intense caramel flavour and not overly sweet! A halwa you can go back to!"},
+        {"name": "Filter Coffee", "rating": 10, "price": "Rs 27", "notes": "Strong like a filter coffee should be with a nice roast on the beans!"},
+        {"name": "Saathu", "rating": 10, "price": "Rs 280 per kilo", "notes": "Crumbly texture and perfectly sweet! Comfort snack!"},
+        {"name": "Kashi Halwa", "rating": 10, "price": "Rs 30", "notes": "Won’t be able to tell that this dessert is made with a vegetable! Delicious!"}
+      ]
+    }
+  ]
+}

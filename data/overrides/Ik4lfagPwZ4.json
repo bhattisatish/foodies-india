@@ -1,0 +1,50 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Halli Mane Rotties",
+      "address": "Pentland Pet Road, Gandhinagar, Mangaluru 575 003",
+      "phone": "+91 80504 56379",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/MEjL2L9G3xp6WNHA6",
+      "dishes": [
+        {
+          "name": "Akki Roti",
+          "rating": 10,
+          "price": "Rs 30 for 2 Rotis.",
+          "notes": "Light as air! Made with zero oil, this is the healthiest thing you can eat if you love your rice."
+        },
+        {
+          "name": "Ragi Rotti",
+          "rating": 9,
+          "price": "Rs.30 for 2 Rotis.",
+          "notes": "Ragi in its fluffiest avatar. Nonetheless two of these wholesome rotis will fill you up."
+        },
+        {
+          "name": "Chicken Leg Masala",
+          "rating": 10,
+          "price": "Rs 120.",
+          "notes": "The meat is slow cooked in a rich, flavourful gravy. The best chicken leg in all of Mangalore."
+        },
+        {
+          "name": "Veg Curry",
+          "rating": 8,
+          "price": null,
+          "notes": "Packed with veggies, including the delicious, local ‘Mattu’ gulla (eggplant), served with the rottis."
+        },
+        {
+          "name": "Chutney",
+          "rating": 8,
+          "price": null,
+          "notes": "Made with local green chillies. The spice hit is sure to clear up your sinuses."
+        },
+        {
+          "name": "Basil Seed Drink",
+          "rating": 7,
+          "price": "Rs 10.",
+          "notes": "A refreshing accompaniment, to wash down the spicy flavours."
+        }
+      ]
+    }
+  ]
+}

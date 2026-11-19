@@ -1,0 +1,32 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Shadab",
+      "address": "21-1-140-144, Near High Court, High Court Rd, Madina Circle, Charminar, Ghansi Bazaar, Hyderabad, Telangana 500012",
+      "phone": null,
+      "city": "Hyderabad",
+      "maps_link": "https://goo.gl/maps/8FbsPNfmREvaYYLw5",
+      "dishes": [
+        {
+          "name": "Mutton Boti Kebab",
+          "rating": 8,
+          "price": "Rs 260.",
+          "notes": "this chatpata boti kebab has retained its juiciness and a bit of its meaty bite, a tad overdone on the colour though."
+        },
+        {
+          "name": "Chicken Dum Biryani",
+          "rating": 7.5,
+          "price": "Rs 190.",
+          "notes": "the masala threading through the rice is rich and flavourful, thanks to the copious amount of fried onion. the whole spices however is a little harsh and not very rounded in its flavour."
+        },
+        {
+          "name": "Mutton Dum Biryani",
+          "rating": 9,
+          "price": "Rs 190.",
+          "notes": "this biryani packs a punch. the khada masala is much more pronounced in this dish but is well balanced and fully developed in its flavour. the meat is tender and yields with the gentlest of bite."
+        }
+      ]
+    }
+  ]
+}

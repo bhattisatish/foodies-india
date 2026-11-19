@@ -1,0 +1,45 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Giri Manja’s",
+      "address": "Kalikamba Temple Cross Road, Mangaluru 575 001",
+      "phone": "+91 99000 00080",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/7BsHd7psfbHtcnoN6",
+      "dishes": []
+    },
+    {
+      "name": "Hotel Narayana",
+      "address": "Behind Indian Overseas Bank Azizuddin Road Bunder, Mangaluru 575 001",
+      "phone": "+91 94482 55025",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/xLgCJ",
+      "dishes": []
+    },
+    {
+      "name": "Halli Mane Rotties",
+      "address": "Pentland Pet Road, Gandhinagar, Mangaluru 575 003",
+      "phone": "+91 80504 56379",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/MEjL2L9G3xp6WNHA6",
+      "dishes": []
+    },
+    {
+      "name": "Seetharam’s Chat Charmuri Corner",
+      "address": "St Aloysius College Road, Hampankatta, Mangaluru 575 001",
+      "phone": "+91 98444 72759",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/tLwaoLXjEwSysQAa7",
+      "dishes": []
+    },
+    {
+      "name": "The Balli Shop",
+      "address": "Car Street, Bhavathi, Bunder, Mangaluru 575 003",
+      "phone": null,
+      "city": "Mangaluru",
+      "maps_link": "https://maps.google.com/?cid=12606728842418277958",
+      "dishes": []
+    }
+  ]
+}

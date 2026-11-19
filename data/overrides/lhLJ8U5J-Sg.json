@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Vidyarthi Bhavan",
+      "address": "32, Gandhi Bazaar Main Rd, Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004",
+      "phone": "+91 80 2667 7588",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/FE1myFwkzEFkUAJm7",
+      "dishes": [
+        {"name": "Masala Dosa", "rating": null, "price": "Rs. 50 (usd 0.7)", "notes": "The masala dose is now folded twice as opposed to the VB classic one fold, an allowance that the eatery has made for the dose to be rolled into an aluminium foil in order to retain its temperature when savoured at home. The crispy crackle of the dose is now replaced by a whisper of a crunch, but the buttery flavours are still spot on. The dose oozes ghee, and the aloogadde palya is mildly seasoned and creamy. It helps to crispen the dose a bit on the pan just before eating."},
+        {"name": "Idli", "rating": null, "price": "Rs. 26 (usd 0.3)", "notes": "VB’s idlis are the grainy sort, perfect for ladling over chutney and piping hot sambar, before breaking it down to a delicious, spicy mash. If they’re too cold by the time they get to you, steam for a couple of minutes."},
+        {"name": "Uddin Vade", "rating": null, "price": "Rs. 26 (usd 0.3)", "notes": "The vade definitely suffers the most casualty when consumed in a takeaway format. Gone is its crisp crunch, that would yield to a porous bite. The only way to redeem the vada is to dunk it into a bowl of piping hot sambar and savour it with a dollop of spicy chutney."},
+        {"name": "Khara Bath", "rating": null, "price": "Rs. 26 (usd 0.3)", "notes": "The kharabath travels extremely well, given its moist texture. This tasty dish is studded with onions, fried lentils, coconut flakes and curry leaves, making for a playful medley of flavours and textures."},
+        {"name": "Kesari Bath", "rating": null, "price": "Rs. 26 (usd 0.3)", "notes": "End your meal with this luscious semolina preparation, the flavour of the pineapple and cloves is quite pronounced. The dish is mellow in its sweetness, save for the pop of extra sweetness when you bite into a toasted raisin."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Rosmarino",
+      "address": "Unit Nos 21, 22, 23, Carlton Towers, 1, HAL Old Airport Rd, HAL 2nd Stage, Indiranagar, Kodihalli, Bengaluru, Karnataka 560008",
+      "phone": "+91 96060 19838",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/8PKgDUnbfTagrBWMA",
+      "dishes": [
+        {"name": "Gardenia Fresca", "rating": 10, "price": null, "notes": null},
+        {"name": "Burratta", "rating": 9, "price": null, "notes": null},
+        {"name": "Smoked Chicken", "rating": 9, "price": null, "notes": null},
+        {"name": "Gamberetti", "rating": 8.5, "price": null, "notes": "I paid Rs. 750 for the vegetarian pizza and Rs. 850 for the non vegetarian."}
+      ]
+    },
+    {
+      "name": "Eating Love",
+      "address": "1st Floor, 69, 9th Main Rd, above Mitthaicana, 5th Block, Jayanagar, Bengaluru, Karnataka 560041",
+      "phone": "+91 97395 87654",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/qM9CzuKcVnzxvnv58",
+      "dishes": [
+        {"name": "Broccollini", "rating": 8, "price": null, "notes": null},
+        {"name": "Vespa", "rating": 8.5, "price": null, "notes": null},
+        {"name": "Sundried Tomato, Feta & Ghongura", "rating": 7.5, "price": null, "notes": null},
+        {"name": "Pickled beetroot, Kale, Peppers & Chevre", "rating": 8, "price": null, "notes": "I paid Rs. 1730 for the two pizzas."}
+      ]
+    },
+    {
+      "name": "Serious Slice",
+      "address": "HM Geneva House, Vasanth Nagar, Bengaluru, Karnataka 560001",
+      "phone": "+91 99009 41336",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/CMF4EocRot3kxTHC6",
+      "dishes": [
+        {"name": "Farmhouse Burrata", "rating": 8, "price": "Rs. 790", "notes": null},
+        {"name": "Bacon & Honey", "rating": 8.5, "price": "Rs. 820", "notes": null}
+      ]
+    }
+  ]
+}

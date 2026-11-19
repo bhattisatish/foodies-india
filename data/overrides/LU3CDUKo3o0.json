@@ -1,0 +1,62 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Nayaab",
+      "address": "22-8-111 & 112, Nayapul Road, Nayapul, Nassir Complex, Charminar, Chatta Bazar, Hyderabad, Telangana 500002",
+      "phone": "040 2457 7656",
+      "city": "Hyderabad",
+      "maps_link": "https://goo.gl/maps/2sMbSq8kXEiVMwwF6",
+      "dishes": [
+        {
+          "name": "Nihari",
+          "rating": 9,
+          "price": "rs 100.",
+          "notes": "this is a comforting dish perfect to be enjoyed on a nippy evening! you taste the nourishing goodness of the juices from meat bones and the warm spices. the thin veil of fat on top rounds off all flavours. the deep savouriness of fried onion and the fresh hit of coriander adds another layer to the nihari."
+        },
+        {
+          "name": "Malai Paya/ Paya Masala",
+          "rating": 8,
+          "price": "rs 240.",
+          "notes": "definitely an indulgent take on the austere paya! the gravy is enriched with thick cream. the trotter itself is melt-in-the-mouth. Perhaps not for the purist."
+        },
+        {
+          "name": "Bheja Masala",
+          "rating": 9,
+          "price": "rs 160.",
+          "notes": "this bheja preparation is as light as air! it melts away leaving behind the delicious, custardy flavour of the brain. the masala is unctuous, smoky yet delicate in flavour."
+        },
+        {
+          "name": "Bheja Pepper Fry",
+          "rating": 9,
+          "price": "rs 160.",
+          "notes": "the gentle heat of the pepper creeps up the back of your throat. the bheja is cooked beautifully and the masala, heavy on pepper and coriander balances against the intense creamy bite of the brain.."
+        },
+        {
+          "name": "Mutton Talahua",
+          "rating": 8,
+          "price": "rs 220.",
+          "notes": "the masala is reminiscent of an achari masala with its tart edge. it’s perfect to mop up with a piece of roti. the boneless mutton chunks are well cooked and have absorbed that masala."
+        },
+        {
+          "name": "Dal Fry",
+          "rating": 8,
+          "price": "rs 150.",
+          "notes": "this nourishing lentil curry is thick and rich. it is more of a south indian style dal that is slightly tart, tempered with curry leaves and mustard."
+        },
+        {
+          "name": "Mutton Biryani",
+          "rating": 8,
+          "price": "rs 200.",
+          "notes": "every grain of rice is separate and has absorbed the flavour of the meat. the meat itself has its flavour and a bit of its bite intact. one can also taste the robustness of the spices that have gone into this biryani. the salan has a mild pickling flavour note that helps break the rich spice notes of the biryani."
+        },
+        {
+          "name": "Qubani Ka Meetha",
+          "rating": 8,
+          "price": "rs 100.",
+          "notes": "this dessert is a tad syrupy. the malai with its richness helps balance out the overwhelming sweetness. the nuttiness from the apricot kernels pack twice the flavour of almonds and breaks the monotony of flavours."
+        }
+      ]
+    }
+  ]
+}

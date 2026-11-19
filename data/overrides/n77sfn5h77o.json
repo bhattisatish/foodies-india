@@ -1,0 +1,36 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Koshy’s Bakery",
+      "address": "1, Wellington St, Richmond Town, Bengaluru, Karnataka 560025",
+      "phone": "+ 91 80 2221 1516",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/gGpWUkmeegS8HqR58",
+      "dishes": [
+        {"name": "Super Rich Plum Cake", "rating": null, "price": "Rs. 770 per kilo, multiple sizes available", "notes": null}
+      ]
+    },
+    {
+      "name": "Aubree",
+      "address": "41/1, Sri Sai, 2nd Main Rd, Vyalikaval, Bengaluru, Karnataka 560003",
+      "phone": "+ 91 90081 75757",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/hQ6YjgBzABFXoGc19",
+      "dishes": [
+        {"name": "Rich Plum Cake (with rum & wIne)", "rating": null, "price": "Rs. 800 for 500 gms, multiple sizes available", "notes": null},
+        {"name": "Rich Fruit Plum Cake (without rum & wIne)", "rating": null, "price": "Rs. 650 for 500 gms, multiple sizes available", "notes": null}
+      ]
+    },
+    {
+      "name": "OG Variar & Sons Bakery",
+      "address": "68, 12th Main Road, 2nd Block Behind ESI Hospital, 231, 38th Cross Rd, opp. to Anjaneya Swamy Temple, 2nd Block, Rajajinagar, Bengaluru, Karnataka 560010",
+      "phone": "+ 91 80 2332 4808",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/MP6SFE6Q9pgZa6P1A",
+      "dishes": [
+        {"name": "Christmas Plum Cake", "rating": null, "price": "Rs. 1400 per kilo, multiple sizes available", "notes": null}
+      ]
+    }
+  ]
+}

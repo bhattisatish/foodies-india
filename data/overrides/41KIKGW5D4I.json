@@ -1,0 +1,87 @@
+{
+ "source": "review",
+ "restaurants": [
+  {
+   "name": "Albert Bakery",
+   "address": "93, Mosque Road, Cleveland Town, Pulikeshi Nagar, Bengaluru 560 005",
+   "phone": "+91 98861 65349",
+   "city": "Bengaluru",
+   "maps_link": "https://maps.app.goo.gl/44crqhUcfLi9AZnU8",
+   "dishes": [
+    {
+     "name": "Mutton Kheema Mini Samosa",
+     "rating": 10,
+     "price": "Rs 480 a kilo.",
+     "notes": "a speciality at Albert, he thin skin is fried to a crisp with a moist kheema filling. Delicious!"
+    },
+    {
+     "name": "Brain Puff",
+     "rating": 9,
+     "price": "Rs 35 per puff.",
+     "notes": "piping hot, flaky puff stuffed with a custardy mutton brain that dissolves in your mouth!"
+    },
+    {
+     "name": "Kheema Naan",
+     "rating": 6,
+     "price": "Rs120",
+     "notes": "prominent taste of onions and a meaty savouriness makes the kheema naan a tasty, filling indulgence!"
+    },
+    {
+     "name": "Khova Naan",
+     "rating": 7,
+     "price": "Rs100",
+     "notes": "the filling of the khova or reduced milk solids shine in this dessert puff that isn’t overly sweet."
+    }
+   ]
+  },
+  {
+   "name": "Pista House",
+   "address": "96, Mosque Road, Cleveland Town, Pulikeshi Nagar, Bengaluru 560 005",
+   "phone": "+9198455 71301",
+   "city": "Bengaluru",
+   "maps_link": "https://maps.app.goo.gl/GF1UawDxiLD58dfi9",
+   "dishes": [
+    {
+     "name": "Hyderabadi Mutton Haleem",
+     "rating": 8,
+     "price": "Rs 250",
+     "notes": "A wholesome dish, this haleem is velvety, gooey and is crowned with fried onions, mint and lemon juice. The twang of the lemon and texture from the onion helps cut through the richness."
+    },
+    {
+     "name": "Qubani Ki Meetha",
+     "rating": 7,
+     "price": "Rs 190.",
+     "notes": "This Hyderabadi speciality is a rich and pulpy apricot dessert laced with a  hint of saffron. The sugary goodness makes the perfect accompaniment to the haleem."
+    }
+   ]
+  },
+  {
+   "name": "Karama Restaurant",
+   "address": "55, Mosque Road, Opposite to Empire Restaurant, Pulikeshi Nagar, Bengaluru 560 005",
+   "phone": "+91 80 4094 7898",
+   "city": "Bengaluru",
+   "maps_link": "https://maps.app.goo.gl/TPk5kCu2VQJGRu1T9",
+   "dishes": [
+    {
+     "name": "Paya with Naan",
+     "rating": 8,
+     "price": "Rs150.",
+     "notes": "This gelatinous, warm and nourishing stew made with lamb trotters is to be enjoyed steaming hot with some naan!"
+    },
+    {
+     "name": "Nalli Nihari",
+     "rating": 10,
+     "price": "Rs 350.",
+     "notes": "The slow cooked, rich nihari is superbly flavourful. You can tell that the gravy has been cooked for hours to intensify the deliciousness!"
+    },
+    {
+     "name": "Karachi Naan",
+     "rating": 9,
+     "price": "Rs 45 for 2.",
+     "notes": "The Karachi naan is a light yet dry making it the right accompaniment to soak up all the gravy and its unctuous goodness."
+    }
+   ]
+  }
+ ],
+ "note": "The description doesn't group dishes by eatery; dish-to-eatery assignment is inferred."
+}

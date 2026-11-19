@@ -1,0 +1,123 @@
+{
+ "source": "review",
+ "restaurants": [
+  {
+   "name": "Sri Vasavi Vaisista Thindi",
+   "address": "#78 3rd block 5th main road thyagarajnagar bull temple road, Bengaluru, Karnataka 560028",
+   "phone": "097432 69356",
+   "city": "Bengaluru",
+   "maps_link": "https://goo.gl/maps/9J5p8NzKefDyrtCx8",
+   "dishes": [
+    {
+     "name": "Avarekalu Vada",
+     "rating": 9,
+     "price": "Rs 20 for two vadas. (0.30 USD)",
+     "notes": "this vada is every fried food lovers delight! made using a mixture of water hyacinth bean, dill, gram flour and aromats like onion, ginger, garlic, chilli and coriander this is as delicious and nutritious as a vada can get. in short, hot, crunchy and mouthwatering!"
+    }
+   ]
+  },
+  {
+   "name": "Sri Vasavi Mane Thindi",
+   "address": "11/3, 11/3, Market Rd, Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560004",
+   "phone": "088888 88888",
+   "city": "Bengaluru",
+   "maps_link": "https://goo.gl/maps/hZGVAyCCMjz6KB8x8",
+   "dishes": [
+    {
+     "name": "Averebele Akki Rotti",
+     "rating": 7.5,
+     "price": "Rs 40. (0.56 USD)",
+     "notes": "this dish is a full meal. the akki roti has a crunchy crust and a soft inside. the gravy however, is quite tame. the avarekalu in the rotti makes for a tasty textural relief."
+    },
+    {
+     "name": "Paddu",
+     "rating": 8,
+     "price": "Rs 20. (0.30 USD)",
+     "notes": "an enriched dosa batter that is cooked on a tava speckled with spherical cavities. it has a slight sour twang coupled with the crunch of the onions and freshness of the dill. delicious when eaten with coconut, chana dal and green chilli chutney."
+    }
+   ]
+  },
+  {
+   "name": "Sri Guru Dev Idli Mane",
+   "address": null,
+   "phone": null,
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": [
+    {
+     "name": "Mini Idlis",
+     "rating": 8,
+     "price": "Rs 10 for 3. (0.15 USD)",
+     "notes": "porous, soft fluffy idlis. the chutneys however are a little watery. the green chutney with gram flour is diluted in flavours. the idli though is the hero of this dish!"
+    }
+   ]
+  },
+  {
+   "name": "Idli Mane",
+   "address": "Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560004",
+   "phone": "097428 82625",
+   "city": "Bengaluru",
+   "maps_link": "https://goo.gl/maps/oKp1eM6cLo19cXEH9",
+   "dishes": [
+    {
+     "name": "Plain Obbattu",
+     "rating": 8.5,
+     "price": "Rs 20 (0.30 USD)",
+     "notes": "a flaky, sweet paratha stuffed with lentil, cardamom and jaggery. the liberally slathered buttery ghee and that mild jaggery sweetness make this a delicious holige."
+    },
+    {
+     "name": "Kai Obbattu",
+     "rating": 8.5,
+     "price": "Rs 20 (0.30 USD)",
+     "notes": "much more weightier, this version of the obbattu has a rich, sticky, sweet coconut filling that lends a great bite to this obbattu."
+    }
+   ]
+  },
+  {
+   "name": "Mumbai Badam Milk and Lassi Center",
+   "address": "Visvesvarapuram, Sudhama Nagar, Bengaluru, Karnataka 560004",
+   "phone": "097390 07875",
+   "city": "Bengaluru",
+   "maps_link": "https://goo.gl/maps/YNGss242Z6StfgGq7",
+   "dishes": [
+    {
+     "name": "Badam Milk",
+     "rating": 9,
+     "price": "Rs 40. (0.40 USD)",
+     "notes": "a rich, thick and nourishing badam milk flavoured with pista, kesar and cardamom. the super thick cream on top tastes almost like khova. one can run a mile after drinking this!"
+    }
+   ]
+  },
+  {
+   "name": "Shivanna Gulcan Ice Cream Center",
+   "address": "Food St, Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560004",
+   "phone": "094487 62723",
+   "city": "Bengaluru",
+   "maps_link": "https://goo.gl/maps/Vj1xbT38AZmnwcmC6",
+   "dishes": [
+    {
+     "name": "Gulkand Ice Cream",
+     "rating": 8,
+     "price": "Rs 100. (1.40 USD)",
+     "notes": "a crowd pleaser of a dessert here at vv puram. a mixture of gulkand or rose jam and butter topped butterscotch ice cream and mixture of fruits. the fruit helps cut through the sweetness of the ice cream and jam."
+    }
+   ]
+  },
+  {
+   "name": "Paan Point",
+   "address": null,
+   "phone": null,
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": [
+    {
+     "name": "Fire Paan",
+     "rating": 7,
+     "price": "Rs 50. (0.70 USA)",
+     "notes": "this unique version of the popular digestive, paan left me speechless, quite literally! you can absurdly taste the fire for a fraction of a second, followed by the cool ice and a mish mash of flavours from all the components inside!"
+    }
+   ]
+  }
+ ],
+ "note": "One address in the description has no name; it was matched to the first stall listed."
+}

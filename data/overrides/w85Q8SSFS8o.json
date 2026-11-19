@@ -1,0 +1,17 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Subbanna Mess",
+      "address": "Melukote, Mandya district, Karnataka - 571431",
+      "phone": "+91 93435 41738",
+      "city": "Melukote",
+      "maps_link": "https://maps.app.goo.gl/73GuCWbpfe1WPS717",
+      "dishes": [
+        {"name": "Thatte Idli", "rating": 10, "price": "Rs. 20 (usd 0.3) per idli", "notes": null},
+        {"name": "Masala Dosae", "rating": 8.5, "price": "Rs. 40 (usd 0.5)", "notes": null},
+        {"name": "Masala Dosae (in combination with the gojju)", "rating": 9, "price": null, "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Maiyas",
+      "address": "459, 30, 30th Cross Rd, 4th Block, Jayanagar, Bengaluru, Karnataka 560004",
+      "phone": "+91 80 4341 4400",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/CjxFRvYzXJjdpzKx6",
+      "dishes": [
+        {"name": "Special Meals", "rating": 9, "price": "Rs. 150 (usd 2)", "notes": "This thali has everything you need for a satisfying, nourishing meal. First on the plate are hot, puffy puris, sans any residual oil, that goes well with a creamy potato saagu, a crunchy kosambari and palya (dry vegetable preparation). Next troops in a flavourful pulao, followed by anna (rice), sambar and rasam with a sweet payasam thrown in. Best to linger over this meal, nice and slow."},
+        {"name": "Coffee", "rating": 9, "price": "Rs. 25 (usd 0.3)", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Rajvardhan Foods",
+      "address": "1291, 25th Main Rd, Putlanpalya, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560069",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/Q7XjR5wdmMGNsUas8",
+      "dishes": [
+        {"name": "Vada Pav", "rating": 8.5, "price": "Rs 35", "notes": "The pav is perfect in its taste and texture. the plump batata vada, with a thin casing is stuffed with an appetising potato mix. The garlic chutney and customary fried chilli makes every bite an explosion of flavours!"},
+        {"name": "Kutchi Dabeli", "rating": 7, "price": "Rs 50", "notes": "a riot of flavours and textures. sweet, spicy, tangy potato patty, topped with the crunch of peanuts and fruity pop of the pomegranate seeds. the pav is toasted to perfect scrumptiousness. the fried sev adds another layer of texture."},
+        {"name": "Kanda Poha", "rating": 7, "price": "Rs 65", "notes": "maharashtrian breakfast special made with beaten rice. tempered with onions, mustard, chilli, peanuts and topped with generous amounts of sev. a very simple flavoured dish that needs that twist of lemon to amp up flavours. the thick, slightly sweet yoghurt with the poha is delicious!"},
+        {"name": "Shrikhand Poori Bhaji", "rating": 7, "price": "Rs 115", "notes": "fluffy pooris but the bhaji is a little low on flavour. best way to savour this is with the lusciously thick, sweet, cardamom flavoured shrikhand."},
+        {"name": "Kolhapuri Misal Pav", "rating": 7.5, "price": "Rs 90", "notes": "spicy rassa cooked with moth beans and topped with crunchy sev and mixture. a hearty dish to be enjoyed with the pav. the lemon helps tone down the heat."},
+        {"name": "Sabudana Khichdi", "rating": 8, "price": "Rs 90", "notes": "a wholesome dish prepared with minimal fuss. Simply seasoned with flecks of chilli and ajwain seeds."},
+        {"name": "Sabudana Vada", "rating": 8.5, "price": "Rs 55", "notes": "crunchy outside and soft inside. generous flecks of green chilli. minimally seasoned. enjoy this with mint chutney."},
+        {"name": "Onion Thalipeeth", "rating": 7, "price": "Rs 90", "notes": "the almost burnt onions gives this filling pancakes a strong onion-y flavour and bite."},
+        {"name": "Upvaas Thaalipeeth", "rating": 6.5, "price": "Rs 95", "notes": "made with tapioca flour and rajgira this is a high on nutrition pancake. it’s slightly dry. the butter and the sweet and bitter lemon pickle helps add flavour to this fasting snack."},
+        {"name": "Chaas/ Masala Buttermilk", "rating": 6, "price": "Rs 25", "notes": "just the drink you need to help you settle your stomach after eating all the spicy street fare served here!"}
+      ]
+    }
+  ]
+}

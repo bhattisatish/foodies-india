@@ -1,0 +1,69 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Central Tiffin Room (Shri Sagar - CTR)",
+      "address": "7th Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
+      "phone": "080 2331 7531",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/hdJWku2LcF4TGLcBA",
+      "dishes": [
+        {"name": "Benne Masala Dosa", "rating": 10, "price": "Rs 52.", "notes": "Love the texture of this thick yet crisp dosa roasted with oodles of ghee. it takes skill to roast a dosa like this. the chutney is fresh while the ghatti chutney is nice and spicy."},
+        {"name": "Set Dosa", "rating": 9, "price": "Rs 47.", "notes": "Fluffy yet crisp set dosa. the saagu here is unlike any other loaded with a bunch of seasonal veggies. An absolute find here!"},
+        {"name": "Goli Bajji", "rating": 9, "price": "Rs 32.", "notes": "The ultimate tea or coffee time snack! crisp and stretchy outside, soft and porous inside."}
+      ]
+    },
+    {
+      "name": "Hanchina Mane",
+      "address": "Netkalappa Circle, Subram Chetty Rd, Basavanagudi, Bengaluru, Karnataka 560004",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/2AR4518mGf72T7RDA",
+      "dishes": [
+        {"name": "Sabakki Dosa", "rating": 6, "price": "Rs 20.", "notes": "An aromatic dosa, made with a batter infused with dill. very different in flavour. The freshness of the dill takes over the palate."}
+      ]
+    },
+    {
+      "name": "Airlines Hotel",
+      "address": "No 4, State Bank of India Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+      "phone": "080 2227 3783",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/qS8RE3mKTaqKQFwM7",
+      "dishes": [
+        {"name": "Butter Masala Dosa", "rating": 7, "price": "Rs 120.", "notes": "Crisp buttery dosa, stuffed with loads of potato. dining here is more about the experience than it is about the actual dosa."}
+      ]
+    },
+    {
+      "name": "Umesh Dosa Point",
+      "address": "21, 1st Main Rd, 4th Block, Kumara Park West, Seshadripuram, Bengaluru, Karnataka 560020",
+      "phone": "098454 15768",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.google.com/?cid=12853698143630628717",
+      "dishes": [
+        {"name": "Podi Plain Dosa", "rating": 9, "price": "Rs 65.", "notes": "Smeared with a homemade podi, made of gram flour, spices, and jaggery. love this dosa it’s got the sweet, spice and the crunch! Perfect balance of flavours. Certainly a discovery for me."}
+      ]
+    },
+    {
+      "name": "Chikkanna Tiffin Room",
+      "address": "#32, 30th Cross Rd, Kanchan Nagar, Cubbonpete, Nagarathpete, Bengaluru, Karnataka 560002",
+      "phone": "098459 17991",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/NoVFKn28eRSzFfM38",
+      "dishes": [
+        {"name": "Khaali Dosa", "rating": 8, "price": "Rs 54.", "notes": "Order this with the extra ghee. the dosa just by itself is absolutely dry. You need to mix the chutney, aloo gadde palya and the tuppa to enjoy this dosa melt in your mouth."},
+        {"name": "Bath Masala Dosa", "rating": 7, "price": "Rs 70.", "notes": "Plain dosa topped with ghee, pulao, chutney, palya and ghee. a loaded dosa! Personally a little too much for me. But if you're looking for something filling this is your dosa."}
+      ]
+    },
+    {
+      "name": "Shree Balaji 99 Variety Dosa",
+      "address": "Police Station Road, Koramangala 5th Block, Near Ganesh Temple and Opposite Bajaj Storeroom, Bangalore 560 034",
+      "phone": "81470 48251",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/j6eNMDScDi2i3wub9",
+      "dishes": [
+        {"name": "Pav Bhaji Dosa", "rating": 7, "price": "Rs 60.", "notes": "This dosa is where the story of the 99 variety dosa began. bite into this and you could well be biting into a pav bhaji. A chatpata, butter laden, spicy dosa for the adventurous."},
+        {"name": "Dil Khush Dosa", "rating": 5, "price": "Rs 120.", "notes": "Loaded with cabbage, spring onions, paneer and schezwan chutney. you taste all the salty cheese and then you taste the schezwan chutney. a whole new concept on dosa, a tasty one but not for the purist."}
+      ]
+    }
+  ]
+}

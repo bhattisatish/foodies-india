@@ -1,0 +1,26 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Pai Brothers",
+      "address": "Fast Food lane, Mahatma Gandhi Rd, Padma Junction, Pullepady, Kochi, Ernakulam, Kerala 682035",
+      "phone": "+91 484 237 4879",
+      "city": "Kochi",
+      "maps_link": "https://maps.app.goo.gl/6kftjad46MDyFhyA7",
+      "dishes": [
+        {"name": "Gundu Dosa", "rating": 8.5, "price": null, "notes": null},
+        {"name": "SP Vardhan Dosa", "rating": 8, "price": null, "notes": "We paid Rs. 900 for five dosa."}
+      ]
+    },
+    {
+      "name": "Rinoos Cool Bar",
+      "address": "4/415, Pullupalam Rd, Mattancherry, Kochi, Kerala 682002",
+      "phone": "+91 99958 56260",
+      "city": "Kochi",
+      "maps_link": "https://maps.app.goo.gl/it7EC8Xqax1JoMkf8",
+      "dishes": [
+        {"name": "Avocado Shake", "rating": 8, "price": "Rs. 60", "notes": null}
+      ]
+    }
+  ]
+}

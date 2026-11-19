@@ -1,0 +1,41 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Royal Shadi biryani",
+      "address": "No.68, MM Road, Frazer Town, Bangalore - 560005, Opposite To Mosque",
+      "phone": "+91 88675 48606",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/6o9TV3oVJBrAym5z9",
+      "dishes": [
+        {"name": "Patthar Gosh", "rating": 7, "price": "Rs100", "notes": "These chunks of meat cooked on a polished stone have a meaty bite."},
+        {"name": "Seekh Kebab", "rating": 6, "price": "Rs100", "notes": "expected the kebab to be much more juicier, the meat is tasty and smokey nevertheless."}
+      ]
+    },
+    {
+      "name": "Charminar Kebab Paradise",
+      "address": "Pulikeshi Nagar, Bengaluru 560 005",
+      "phone": "+91 97406 00860",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/Qpb4QRnUeYVBwDnn9",
+      "dishes": [
+        {"name": "Baida Roti", "rating": 8, "price": "Rs100", "notes": "Greasy and delicious! the roti fried crisp, stuffed with a mixture of eggs, kheema, onions is  just what a egg and meat lover needs!"},
+        {"name": "Mutton Chops", "rating": 10, "price": "Rs 300", "notes": "meaty melt-in-your-mouth, slightly tangy marinade A happy find on this trail!"},
+        {"name": "Chicken Chops", "rating": 8, "price": "Rs 200", "notes": "Chicken breast marinated with a very distinct masala and grilled perfectly to keep the moisture intact."},
+        {"name": "Shahi Tukda", "rating": 9, "price": "Rs 60", "notes": "fried bread soaked in condensed milk and topped with a nuts, everything a dessert lover needs!"},
+        {"name": "Matka Phirni", "rating": 7, "price": "Rs 50", "notes": "A rice pudding made of rice and milk, infused with the right amount of sweetness and cooled in a matka."}
+      ]
+    },
+    {
+      "name": "Savera Tea Cafe",
+      "address": "144, MM Road, Pulikeshi Nagar, Bengaluru 560 005",
+      "phone": "+91 98454 50553",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/NCSNEPUTF38z9euG9",
+      "dishes": [
+        {"name": "Harira", "rating": 9, "price": "Rs 15", "notes": "Milk cooked with spices, dry fruits and nuts makes this a very comforting and nutritious drink."},
+        {"name": "Sulaimani Chai", "rating": 10, "price": "Rs10", "notes": "just what one needs to end a food trail here. the lemony-minty sweet tea refreshes and energizes!"}
+      ]
+    }
+  ]
+}

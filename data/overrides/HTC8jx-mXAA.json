@@ -1,0 +1,86 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "HHS & HMS Restaurant",
+      "address": "No.58/59,  HHS & HMS Complex, Cubbonpet Main Rd, Bengaluru, Karnataka 560002",
+      "phone": "+91 98454 31623",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/nKJX2N5gHV2RxAgT7",
+      "dishes": [
+        {
+          "name": "Chicken Biryani",
+          "rating": 8,
+          "price": "Rs. 150",
+          "notes": "(biryani rice 8.5/10)"
+        },
+        {
+          "name": "Mutton Biryani",
+          "rating": 9,
+          "price": "Rs. 310",
+          "notes": "(biryani rice 9.5/10)"
+        },
+        {
+          "name": "Mutton Handi",
+          "rating": 8.5,
+          "price": "Rs. 250 (half portion)",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "name": "Venu’s Donne Biryani",
+      "address": "Chocolate Factory Rd, Tavarekere, Cashier Layout, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029",
+      "phone": "+91 98452 84661",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/Bm1j88CCu18jz33U9",
+      "dishes": [
+        {
+          "name": "Chicken Donne Biryani",
+          "rating": 8.5,
+          "price": "Rs. 210",
+          "notes": "(biryani rice 9/10)"
+        },
+        {
+          "name": "Mutton Donne Biryani",
+          "rating": 9,
+          "price": "Rs. 310",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "name": "Manjanna Military Hotel",
+      "address": "15, Bhoopasandra Main Rd, RMV 2nd Stage, RMV, Stage 2, R.M.V. 2nd Stage, Bengaluru, Karnataka 560094",
+      "phone": "+91 98200 23530",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/rVZwz3yXvFp7qDvv5",
+      "dishes": [
+        {
+          "name": "Chicken Biryani",
+          "rating": 8,
+          "price": "Rs. 110",
+          "notes": "(value 10/10)"
+        },
+        {
+          "name": "Chicken Fry",
+          "rating": 8,
+          "price": null,
+          "notes": null
+        },
+        {
+          "name": "Khaima Unde",
+          "rating": 7,
+          "price": null,
+          "notes": null
+        },
+        {
+          "name": "Mutton Curry",
+          "rating": 9,
+          "price": null,
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

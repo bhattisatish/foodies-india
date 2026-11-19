@@ -1,0 +1,92 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Buco Café",
+      "address": "1st floor, GML complex, Arya Samaj Rd, Mallikatte, Balmatta, Mangaluru, Karnataka 575002",
+      "phone": "+91 81050 83888",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/1LYYxaLkKHF3QqnG7",
+      "dishes": [
+        {
+          "name": "Filter Coffee",
+          "rating": 8,
+          "price": "Rs. 85",
+          "notes": null
+        },
+        {
+          "name": "Baguette Rusk",
+          "rating": 9,
+          "price": null,
+          "notes": null
+        },
+        {
+          "name": "Tiramisu",
+          "rating": 7.5,
+          "price": "Rs. 285",
+          "notes": null
+        },
+        {
+          "name": "Andres Passion (Passionfruit Vanilla Cold Brew)",
+          "rating": 9,
+          "price": "Rs. 238",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "name": "Original Taste Of Darjeeling",
+      "address": "1Mallikatta, opposite Bilishima Apartments, Mallikatte, Kadri, Mangaluru, Karnataka 575002",
+      "phone": "+91 97397 04291",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/AAxv3KncDwbV9Tie9",
+      "dishes": [
+        {
+          "name": "Steamed Chicken Momos",
+          "rating": 9,
+          "price": null,
+          "notes": "I paid Rs. 290 for three plates of momos."
+        },
+        {
+          "name": "Chilli Chicken Momos",
+          "rating": 7.5,
+          "price": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "name": "Naturals Just Sundaes",
+      "address": "Shop 1 & 2, Yamuna Gardens, 4th Cross, Mannagudda Rd, opp. Shree Gokarnatheshwara College, Gandhinagar, Mangaluru, Karnataka 575003",
+      "phone": "+91 73535 31984",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/Vjjs9wu3dWfuxMGLA",
+      "dishes": [
+        {
+          "name": "Tadgola Sundae",
+          "rating": 8,
+          "price": "Rs. 180",
+          "notes": null
+        },
+        {
+          "name": "Gajbaje",
+          "rating": 8,
+          "price": "Rs. 205",
+          "notes": null
+        },
+        {
+          "name": "Mango Passion Fruit Sundae",
+          "rating": 8.5,
+          "price": "Rs. 205",
+          "notes": null
+        },
+        {
+          "name": "Baklava Sundae",
+          "rating": 9.5,
+          "price": "Rs. 205",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "CTR - Shri Sagar",
+      "address": "7th Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
+      "phone": "+91 80 2331 7531",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/SduK1UJF8oNF9a2h7",
+      "dishes": [
+        {"name": "CTR Benne Masala Dosa", "rating": 10, "price": "Rs. 57 (usd 0.8)", "notes": "This butter-drenched gold-hued dose is blessed with the perfect gentle crackle. On the palate, one tastes the lushness of the homemade butter that envelopes every bite of the dose, the palya and the chutney with its delicious veil. If you need one reason to visit CTR, this would be it."}
+      ]
+    },
+    {
+      "name": "Mavalli Tiffin Rooms",
+      "address": "#14, Lal Bagh Main Road, Doddamavalli, Sudhama Nagar, Bengaluru 560 027",
+      "phone": "+91 80 2222 0022",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/cyoTvBHVPGSJJ7he9",
+      "dishes": [
+        {"name": "MTR Masala Dosa", "rating": 10, "price": "Rs. 90 (usd 1.3)", "notes": "The dosa here is iconic and never disappoints. Made with a blend of three rice varieties, including two red rice varieties that lend a toasty colour tone, the dose is crisp outside and soft within. The palya is seasoned just right."}
+      ]
+    },
+    {
+      "name": "Vidyarthi Bhavan",
+      "address": "32, Gandhi Bazaar Main Road, Basavanagudi, Bangalore 560 004",
+      "phone": "+91 080 2667 7588",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/nFsBwv9yM6DoRwL69",
+      "dishes": [
+        {"name": "Vidyarthi Bhavan Masala Dosa", "rating": 10, "price": "Rs. 53 (usd 0.7)", "notes": "If you need one reason to visit Vidyarthji Bhavan, this would be it. A dose that’s crisp and lacey in parts, soft and fluffy in others, and hides within its single fold a creamy potato palya. The chutney is spicy and vivacious, a bold complement to the gentle flavours of the dose and palya."}
+      ]
+    }
+  ]
+}

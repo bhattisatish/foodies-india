@@ -1,0 +1,30 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Guru Sweet Mart",
+      "address": "Shop No: 1, Devaraja Market Building, Near K.R. Circle, Sayyaji Rao Rd, Devaraja Mohalla, Mysuru, Karnataka 570001",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/kfv5seio9Tp5YvJb8",
+      "dishes": [
+        {"name": "Vanaspati Mysore pak", "rating": 7, "price": "Rs 280/ kg", "notes": "made with vanaspati or vegetable oil. It has a hard, crumbly texture."},
+        {"name": "Special Mysore pak", "rating": 10, "price": "Rs. 400/ kg", "notes": "made with pure ghee. Has a luscious, dissolve-in-the-mouth texture. You can feel the rich ghee coat your palate!"}
+      ]
+    },
+    {
+      "name": "Shree Mahalakshmi Sweets",
+      "address": "No 997, Near Chamundipurum Circle, 3rd Main Road, Vidyaranyapuram, Vijayanagar 2nd Stage, Vidyaranyapura, Mysuru, Karnataka 570008",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/izWCtN6BYzvEtLSj8",
+      "dishes": [
+        {"name": "Ghee mysore pak", "rating": 9, "price": "Rs. 483/ kg", "notes": "It’s soft to the touch. Beautiful, luscious melt in the mouth quality!"},
+        {"name": "Milk mysore pak", "rating": 8, "price": "Rs. 504/Kilo", "notes": "Texture-wise, very similar to the ghee mysore pak. You have the flavour of khova or milk solids running through every bite."},
+        {"name": "Badam mysore pak", "rating": 10, "price": "Rs. 670/Kilo", "notes": "You definitely taste the almond. Almost feels like a drier badam halwa. You have the grainy bite from the almonds, but this still is a buttery, luscious mysore pak!"},
+        {"name": "Kaju mysore pak", "rating": 9, "price": "Rs. 650/Kilo", "notes": "you can taste the slight nuttiness of cashew and slight graininess in texture. This mysore pak has more of a bite."},
+        {"name": "Vanaspati mysore pak", "rating": 7, "price": "Rs. 294/Kilo", "notes": "This mysore pak is hard and crumbly. it doesn't have the richness of the ghee but it certainly has the flavour of the besan and sugar."}
+      ]
+    }
+  ]
+}

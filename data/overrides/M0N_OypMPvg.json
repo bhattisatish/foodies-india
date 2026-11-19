@@ -1,0 +1,28 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Old Famous Jalebi Wala",
+      "address": "1795, Dariba Corner, opp. Bank of Maharashtra, Dariba Kalan, Chandni Chowk, New Delhi, Delhi 110006",
+      "phone": "+91 98110 20546",
+      "city": "New Delhi",
+      "maps_link": "https://goo.gl/maps/8A5Es3pz8EtyfpKJ6",
+      "dishes": [
+        {"name": "Jalebi", "rating": 9, "price": "Rs. 60 for 100 gms", "notes": null},
+        {"name": "Samosa", "rating": 8, "price": "Rs. 25 per samosa", "notes": null}
+      ]
+    },
+    {
+      "name": "Pt. Babu Ram Devi Dayal Parantha Chowk",
+      "address": "1984 -1985 , Gali Parnthewali, Chandni Chowk, New Delhi, Delhi 110006",
+      "phone": "+91 09313773576",
+      "city": "New Delhi",
+      "maps_link": "https://goo.gl/maps/jwUKd1Z1qLnMw4pa8",
+      "dishes": [
+        {"name": "Mutter Parantha", "rating": 8, "price": null, "notes": null},
+        {"name": "Papad Parantha", "rating": 7, "price": null, "notes": null},
+        {"name": "Mixed Parantha", "rating": 8.5, "price": null, "notes": null}
+      ]
+    }
+  ]
+}

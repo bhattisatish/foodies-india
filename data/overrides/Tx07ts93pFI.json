@@ -1,0 +1,16 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "La Uppu, Grand Mercure Mysore",
+      "address": "2203/60 Nelson Mandela Circle, New Sayyaji Rao Rd, Mysuru, Karnataka, 570021",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/RcAoi1CJ34Mc4cNk8",
+      "dishes": [
+        {"name": "Mysore Thali", "rating": 9, "price": "Rs 999 +taxes per person", "notes": null},
+        {"name": "Karnataka Thali", "rating": 8.5, "price": "Rs 999 +taxes per person", "notes": null}
+      ]
+    }
+  ]
+}

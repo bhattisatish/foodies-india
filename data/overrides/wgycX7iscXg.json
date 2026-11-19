@@ -1,0 +1,25 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Saleem Tea Stall",
+      "address": "Shop No.1123, Bazar Matia Mahal, Jama Masjid, Manohar Market, Matia Mahal, Chandni Chowk, New Delhi, Delhi 110006",
+      "phone": null,
+      "city": "Delhi",
+      "maps_link": "https://goo.gl/maps/LJaEJYFWiiRrAFfR9",
+      "dishes": [
+        {"name": "Tea", "rating": 9, "price": null, "notes": null}
+      ]
+    },
+    {
+      "name": "Aslam Chicken",
+      "address": "No. 636, Bazar Chitli Qabar, Jama Masjid, Matia Mahal Rd, Kalan Mehal, Chandni Chowk, New Delhi, Delhi 110006",
+      "phone": "+91 96547 02728",
+      "city": "Delhi",
+      "maps_link": "https://goo.gl/maps/dmRWGoWQBNQ9jGLh6",
+      "dishes": [
+        {"name": "Aslam Butter Chicken", "rating": 8.5, "price": "Rs. 300 for half portion, Rs. 6 for roomali roti", "notes": null}
+      ]
+    }
+  ]
+}

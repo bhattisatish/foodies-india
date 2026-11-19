@@ -1,0 +1,25 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Lassiwala (Original)",
+      "address": "312, MI Road, Jayanti Market, New Colony, Jaipur, Rajasthan 302 001",
+      "phone": null,
+      "city": "Jaipur",
+      "maps_link": "https://goo.gl/maps/necAJ9CJNCVi1VHs7",
+      "dishes": [
+        {"name": "Sweet Lassi", "rating": 10, "price": "Small glass - Rs. 30; Full glass - Rs. 60", "notes": "The lassi is thick and delicious, sweetened just right, the thick curd malai floating on top adds a touch of decadence! An absolute must-try!"}
+      ]
+    },
+    {
+      "name": "Pandit Kulfi",
+      "address": "110, Hawa Mahal Rd, Chandi Ki Taksal, J.D.A. Market, Sirahdeori Bazar, Jaipur, Rajasthan 302002",
+      "phone": "+91 94140 71922",
+      "city": "Jaipur",
+      "maps_link": "https://goo.gl/maps/EkAwzWS3WuRrrJgg9",
+      "dishes": [
+        {"name": "Pandit Malai Kulfi", "rating": 9, "price": "Rs. 20 per stick", "notes": "A wholesome dairy treat especially after a tour of the adjacent Hawa Mahal. One tastes the delicate light-caramel flavour of reduced milk and wisps of cardamom on the palate. Another must-have when in Jaipur!"}
+      ]
+    }
+  ]
+}

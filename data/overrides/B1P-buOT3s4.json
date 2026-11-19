@@ -1,0 +1,56 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Giri Manja’s",
+      "address": "Kalikamba Temple Cross Road, Mangaluru 575 001",
+      "phone": "+91 99000 00080",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/7BsHd7psfbHtcnoN6",
+      "dishes": [
+        {
+          "name": "Fish Thali",
+          "rating": 7,
+          "price": "Rs. 50",
+          "notes": "A wholesome meal that is also unlimited, slightly stingy on the fish, but at just Rs. 50 you can’t complain!"
+        },
+        {
+          "name": "Prawn Golden Fry",
+          "rating": 10,
+          "price": "Rs 180.",
+          "notes": "Crisp to the touch with the sweetness of the prawn not overpowered by the masala! Freshest possible prawn that you can have here!"
+        },
+        {
+          "name": "Anjal Tawa Fry",
+          "rating": 9,
+          "price": "Rs 220.",
+          "notes": "Flakey, meaty piece of fish best eaten with a squeeze of lemon on the top to help sober down the chilli!"
+        },
+        {
+          "name": "Crab Curry",
+          "rating": 8,
+          "price": "Rs 140.",
+          "notes": "A mellow curry with juicy, sweet-fleshed sea crab! Perfect with rice."
+        },
+        {
+          "name": "Silver Fish Fry",
+          "rating": 9,
+          "price": "Rs 90.",
+          "notes": "Scrumptious! The fish is fleshy yet light to eat. Best dish to snack on!"
+        },
+        {
+          "name": "Bondas or Squid Fry",
+          "rating": 9,
+          "price": "Rs 150.",
+          "notes": "Crisp yet soft. There’s a bit of bite just before the squid disappears in your mouth!"
+        },
+        {
+          "name": "Sardine Hing Fry",
+          "rating": 8,
+          "price": "Rs 80.",
+          "notes": "The masala is not overpowering and the fish just shines through and through! Superb!"
+        }
+      ]
+    }
+  ]
+}

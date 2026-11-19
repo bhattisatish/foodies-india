@@ -1,0 +1,27 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Al Jawahar Restaurant",
+      "address": "Shop no. 8, Jama Masjid, opposite Gate Number 1, Bazar Matia Mahal, Kalan Mehal, Ansari Nagar East, Delhi 110 006",
+      "phone": "+91 98216 96018",
+      "city": "Delhi",
+      "maps_link": "https://goo.gl/maps/zQF6x2erxisqybcX9",
+      "dishes": [
+        {"name": "Mutton Seekh Kebab", "rating": 8.5, "price": "Rs. 100", "notes": null},
+        {"name": "Chicken Changezi", "rating": 9, "price": "Rs. 520 (for half portion)", "notes": null},
+        {"name": "Mutton Biryani", "rating": 7.5, "price": "Rs. 620", "notes": null}
+      ]
+    },
+    {
+      "name": "Haji Nizamuddin Shahi Sheermal",
+      "address": "Shop Number 4175, Chandni Chowk Rd, Jama Masjid, Old Delhi, Delhi 110 006",
+      "phone": "+91 70178 94008",
+      "city": "Delhi",
+      "maps_link": "https://goo.gl/maps/QN7cVusJLjjrVf7s5",
+      "dishes": [
+        {"name": "Plain Shahi Sheermal", "rating": 8, "price": "Rs. 40", "notes": null}
+      ]
+    }
+  ]
+}

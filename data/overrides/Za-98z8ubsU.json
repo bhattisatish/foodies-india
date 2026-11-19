@@ -1,0 +1,93 @@
+{
+ "source": "review",
+ "restaurants": [
+  {
+   "name": "Charminar Kabab Paradise",
+   "address": null,
+   "phone": null,
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": [
+    {
+     "name": "Mutton Chops",
+     "rating": 9,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Seekh Kebab",
+     "rating": 9,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Anda Roti",
+     "rating": 9,
+     "price": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Savera Tea Stall",
+   "address": null,
+   "phone": null,
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": [
+    {
+     "name": "Hareera",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Sulaiman Chai",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Mosque Road stalls (stall not named)",
+   "address": "Mosque Road, Frazer Town, Bengaluru",
+   "phone": null,
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": [
+    {
+     "name": "Onion Samosa",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Haleem",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Kashmiri Jamun",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Badam Halwa",
+     "rating": 7,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Mulberry Cream",
+     "rating": 8.5,
+     "price": null,
+     "notes": null
+    }
+   ]
+  }
+ ],
+ "note": "The description doesn't name the stall for every dish; Savera Tea Stall's name comes from the video's tags."
+}

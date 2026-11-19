@@ -1,0 +1,30 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Raisuddin Qureshi Kabab Corner",
+      "address": "Shop No 419X, Urdu Bazaar, Opp Jama Masjid Gate No 1, Delhi 110 006",
+      "phone": null,
+      "city": "Delhi",
+      "maps_link": "https://goo.gl/maps/6auHVLreFuRRpAU86",
+      "dishes": [
+        {"name": "Chicken Kabab", "rating": 8, "price": "Rs. 40 per stick", "notes": null},
+        {"name": "Buff Kebab", "rating": 8, "price": "Rs. 25 per stick", "notes": null}
+      ]
+    },
+    {
+      "name": "Karim’s Hotel",
+      "address": "16 Gali Kababian Jama Masjid, Old Delhi, Delhi, 110006",
+      "phone": "+91 Tel: 2326 4981/ 9880",
+      "city": "Delhi",
+      "maps_link": "https://goo.gl/maps/WTaADBYKtyymH6cX6",
+      "dishes": [
+        {"name": "Burrah Kabab", "rating": 8, "price": "Rs. 420 for half portion", "notes": null},
+        {"name": "Mutton Ishtew", "rating": 8.5, "price": "Rs. 310 for half portion", "notes": null},
+        {"name": "Badam Mutton Pasanda", "rating": 8, "price": "Rs. 350 for half portion", "notes": null},
+        {"name": "Chicken Korma", "rating": 8, "price": "Rs 295 for half portion", "notes": null},
+        {"name": "Khamiri Roti", "rating": 8, "price": "Rs. 15", "notes": null}
+      ]
+    }
+  ]
+}

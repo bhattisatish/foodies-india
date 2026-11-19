@@ -1,0 +1,62 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Ahmedia Hotel",
+      "address": "3/7, CN Annadurai Road, Near Bus Stop, Vaniyambadi, Tamil Nadu 635751",
+      "phone": "+91 97893 29139",
+      "city": "Vaniyambadi",
+      "maps_link": "https://maps.app.goo.gl/rhEktWnTVXjprXKM7",
+      "dishes": [
+        {
+          "name": "Mutton chukka",
+          "rating": 8,
+          "price": "Rs 150.",
+          "notes": "meat is roasted superbly well. not your typical Chettinad/ Kongu chukka. very mild and gentle, allows you to enjoy the flavours of the meat. deep brown on the outside and moist and pink on the inside."
+        },
+        {
+          "name": "Chicken chukka",
+          "rating": 8,
+          "price": null,
+          "notes": "crisped curry leaves add an extra dimension to the dish. excellent dish for a chicken lover!"
+        },
+        {
+          "name": "Quail pepper dry",
+          "rating": 9,
+          "price": "Rs 130",
+          "notes": "Cooked well although quail is tough to get right. Prominent pepper flavours together with the characteristic crispy curry leaves makes this an intense dish."
+        },
+        {
+          "name": "Quail phaal/masala",
+          "rating": 10,
+          "price": "Rs 150.",
+          "notes": "thick gravy with the quail having soaked in all the masala. delicious! a dish to definitely order here! all you need is a piece if parota to mop up all the goodness."
+        },
+        {
+          "name": "Bheja/brain pepper fry",
+          "rating": 8,
+          "price": "Rs 140",
+          "notes": "in-your-face pepper hit with underlying flavours of curry leaves, onion and tomato.  Can be enjoyed both with roti and biryani."
+        },
+        {
+          "name": "Vanjaram fish fry",
+          "rating": 5,
+          "price": "Rs 160.",
+          "notes": "Fish tastes fine but doesn't really make the cut. slightly overcooked. the masala hasn't penetrated inside. I prefer the meat dishes here."
+        },
+        {
+          "name": "Chicken kebab",
+          "rating": 6,
+          "price": "Rs 140.",
+          "notes": "Tastes like a regular kebab. A tad bit dry. if you love your kebab, this dish is worth trying."
+        },
+        {
+          "name": "Mutton Biryani",
+          "rating": 10,
+          "price": "Rs 200.",
+          "notes": "certainly an aromatic biryani! made with the long grain basmati. very delicate in it's flavours. pink juicy pieces of mutton, you can taste the pure flavour of the meat. no heavy spices weighing down the meat. this is a delicious biryani!"
+        }
+      ]
+    }
+  ]
+}

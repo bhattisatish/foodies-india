@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Vasu Hotel",
+      "address": "Kanakapura, Karnataka 562117 (also New Vasu Hotel, KNS Circle, Kanakapura, Karnataka 562117)",
+      "phone": "+91 88611 02505",
+      "city": "Kanakapura",
+      "maps_link": "https://goo.gl/maps/gdYFPPV7in9mVuVq9",
+      "dishes": [
+        {"name": "Makhmal Puri", "rating": 8, "price": "Rs. 20 (usd 0.3)", "notes": null},
+        {"name": "Masala Dosae", "rating": 8.5, "price": "Rs. 40 (usd 0.5)", "notes": null},
+        {"name": "Boondi Ladoo", "rating": 8, "price": "Rs. 15 (usd 0.2)", "notes": null},
+        {"name": "Gulab Jamun", "rating": 8.5, "price": "Rs. 15 (usd 0.2)", "notes": null},
+        {"name": "Coffee", "rating": 8, "price": "Rs. 10 (usd 0.1)", "notes": null}
+      ]
+    }
+  ]
+}

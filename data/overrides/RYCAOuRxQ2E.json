@@ -1,0 +1,23 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "RNR Biryani",
+      "address": "367, 80 Feet Rd, Judges Colony, AK Colony, RT Nagar, Bengaluru, Karnataka 560032 (also 30th Cross Rd, 4th Block, Jayanagar, Bengaluru, Karnataka 560011)",
+      "phone": "+91 97427 21949",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/J3iC4RTin5VDpTMH6",
+      "dishes": [
+        {"name": "Naati Koli Rasam", "rating": 9, "price": "Rs. 127", "notes": null},
+        {"name": "Drumstick Chilli", "rating": 8.5, "price": "Rs. 199", "notes": null},
+        {"name": "Chicken Kshatriya Kabab", "rating": 8.5, "price": "Rs. 289", "notes": null},
+        {"name": "Mutton Nalli Fry", "rating": 9, "price": "Rs. 415", "notes": null},
+        {"name": "Naati Chilli Chicken", "rating": 8, "price": "Rs. 289", "notes": null},
+        {"name": "Chicken Biryani", "rating": 8, "price": "Rs. 269", "notes": null},
+        {"name": "Mutton Biryani", "rating": 9, "price": "Rs. 349", "notes": null},
+        {"name": "Crystal Roll", "rating": 8, "price": "Rs. 99", "notes": null},
+        {"name": "Elaneer Payasam", "rating": 8, "price": "Rs. 120", "notes": null}
+      ]
+    }
+  ]
+}

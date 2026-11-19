@@ -1,0 +1,74 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Shri Renukambha Bidadi Thatte Idli",
+      "address": "Mysore Road, Near police Station, Bidadi, Karnataka 562109",
+      "phone": "098450 61490",
+      "city": "Bidadi",
+      "maps_link": "https://maps.app.goo.gl/5MSfxPFvoJb3HSjS9",
+      "dishes": [
+        {
+          "name": "Thatte Idli",
+          "rating": 9,
+          "price": null,
+          "notes": "these idlis are springy and very soft! they have a slight sour edge but eaten with that butter, it tastes heavenly! the chutneys served have a fiery, spicy bite to jolt your tastebuds awake!"
+        },
+        {
+          "name": "Masala Vade",
+          "rating": 7.5,
+          "price": null,
+          "notes": "masala vada has a crispy, crunchy bite of the lentils along with the sweetness of onion and the surprise herbaceous note of dill."
+        },
+        {
+          "name": "Uddina Vada",
+          "rating": 7,
+          "price": null,
+          "notes": "crispy and very lightly seasoned."
+        }
+      ]
+    },
+    {
+      "name": "Shivalli Restaurant",
+      "address": "NH275, Mudagere, Karnataka 562160",
+      "phone": null,
+      "city": "Mudagere",
+      "maps_link": "https://maps.google.com/?cid=10685406578336381720",
+      "dishes": [
+        {
+          "name": "Rice Kadubu",
+          "rating": 8.5,
+          "price": "Rs 50.",
+          "notes": "the batter is steamed in jackfruit leaves. this imparts a mild fragrance to the dish. the kadubu dissolves in your mouth. it pairs well with the tart sambar and is delicious with the coconut chutney too."
+        },
+        {
+          "name": "Filter Coffee",
+          "rating": 8,
+          "price": "Rs. 25.",
+          "notes": "frothy and strong, just the way coffee should be. make sure to pull it to cool the coffee down."
+        }
+      ]
+    },
+    {
+      "name": "Maddur Tiffany's",
+      "address": "Bangalore Mysore Highway, Shivapura, Maddur, Karnataka 571429",
+      "phone": null,
+      "city": "Maddur",
+      "maps_link": "https://maps.google.com/?cid=17775535769190595591",
+      "dishes": [
+        {
+          "name": "Special Maddur Vada",
+          "rating": 9,
+          "price": "Rs. 23",
+          "notes": "this feels and tastes like a scrumptious savoury cookie. there’s a prominent flavour of caramelized onions, curry leaves and cashew. rava in the batter gives it that grainy bite. it can feel dry after a few bites and needs that minty spicy chutney to moisten it."
+        },
+        {
+          "name": "Coffee",
+          "rating": 8.5,
+          "price": "Rs. 26",
+          "notes": "this is a frothy, well made coffee. it has the right amount of decoction and milk,  and is served at just the right temperature."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Shetty Lunch Home",
+      "address": "Don Bosco Hall Cross Road, Hampankatta, Mangaluru 575 001",
+      "phone": "+91 99456 18222",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/3sKkHUEFtfT8ENzr7",
+      "dishes": [
+        {
+          "name": "Chicken Ghee Roast",
+          "rating": 10,
+          "price": "Rs 500 for a whole chicken.",
+          "notes": "Copious amounts of ghee and the original ghee roast masala! The one dish you must definitely try in Mangalore! Spices are smooth and balanced by the ghee."
+        },
+        {
+          "name": "Kane Masala Fry",
+          "rating": 10,
+          "price": "Rs 300 per fish.",
+          "notes": "The spices sing on the palate! Flaky yet firm with the goodness of the secret masala!"
+        },
+        {
+          "name": "Special Fish Thali",
+          "rating": 8,
+          "price": "Rs 380.",
+          "notes": "A plate of ten absolutely fresh and delicious seafood dishes! Worth the price!"
+        }
+      ]
+    }
+  ]
+}

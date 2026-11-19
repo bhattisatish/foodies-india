@@ -1,0 +1,21 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Punjab Bistro",
+      "address": "SJR Primus Ground Floor Opposite Forum Mall, 20th Main Rd, 7th Block, Koramangala, Banaglore 560 095",
+      "phone": "+91 80 4090 2161",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/yAVBZrdm1aWMV8VU8",
+      "dishes": [
+        {"name": "Vegetable Haleem", "rating": 8, "price": "Rs 275 for a full portion", "notes": "Great choice for vegetarians on the lookout to try haleem, its texture mimics a meat haleem! The fried veggies as a garnish adds a beautiful crunch."},
+        {"name": "Kathal Haleem", "rating": 7, "price": "Rs 295 for a full portion", "notes": "meaty bite for a vegetarian haleem. can taste the subtle sweetness of the raw jackfruit."},
+        {"name": "Prawn haleem", "rating": 6, "price": "Rs 475 for a full portion", "notes": "Light in its flavours. Definitely needed the birista and coriander for added depth. The spicy prawn chutney accompaniment is overpowering."},
+        {"name": "Chicken haleem", "rating": 8, "price": "Rs 340 for a full portion", "notes": "mellow flavours with a bit of an underlying tartness. a great combination with the sheermal."},
+        {"name": "Turkey haleem", "rating": 9, "price": "Rs 575 for a full portion", "notes": "light in colour but deep and bright in flavours! the fried turkey is a little salty perfect to cut through the monotony of flavours."},
+        {"name": "Duck haleem", "rating": 6, "price": "Rs 450 for a full portion", "notes": "The haleem for duck lovers. deep flavours of the duck are balanced when eaten with birista and coriander. Personally, a bit strong for my liking."},
+        {"name": "Mutton haleem", "rating": 10, "price": "Rs 400 for a full portion", "notes": "Classic, textbook haleem. Its rich, meaty savouriness shines in every bite. piece of ghee fried mutton on top makes for a wonderful bonus!"}
+      ]
+    }
+  ]
+}

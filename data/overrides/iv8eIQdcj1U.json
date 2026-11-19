@@ -1,0 +1,16 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Basaveshwar Khanavali (Original)",
+      "address": "Chennamma Circle, Traffic Island, Janata Bazar, Hubli, Karnataka 580 021",
+      "phone": "+91 94483 37218/ 63646 63021",
+      "city": "Hubballi",
+      "maps_link": "https://goo.gl/maps/Xp2RrF6B5FCmoM389",
+      "dishes": [
+        {"name": "Jolada Rotti Thali", "rating": 10, "price": "Rs. 140 (usd 1.9)", "notes": null},
+        {"name": "Hollige", "rating": 8, "price": "Rs. 30 (usd 0.4)", "notes": null}
+      ]
+    }
+  ]
+}

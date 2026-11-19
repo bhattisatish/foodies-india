@@ -1,0 +1,17 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Nagarjuna",
+      "address": "138, 1st Cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+      "phone": "+91 80 4099 6000",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/Qtsqeh5WZetLySWFA",
+      "dishes": [
+        {"name": "Vegetarian Carrier Meals", "rating": 8, "price": "Rs. 420 (usd 5.5)", "notes": "This weighty meal can feed an army, well, at least 3 to 4 hungry diners. The food is staple Nagarjuna fare with creamy lentils pappu, nourishing sambar, tangy tomato rasam, teh customary koora or vegetable with all the mandatory accoutrements - pappulu podi, curd chillies, payasam, papad, pickle and more served with a humongous bucket of rice."},
+        {"name": "Chicken Sholay Kebab", "rating": 7, "price": "Rs. 305 (usd 4)", "notes": "One of Nagarjuna’s most popular boneless chicken appetisers is embellished with loads of curry leaves. The flavours seem a bit sedate in takeaway mode when the dish is eaten around 30 minutes or so after it’s prepared, as compared to the spicy, aggressive bite one encountered when eating this at the restaurant. A tasty bite nonetheless."},
+        {"name": "Chilly Chicken", "rating": 8, "price": "Rs. 285 (usd 3.8)", "notes": "The chilli, spelt with a ‘y’ as opposed to an ‘i’ on the menu is as unique as the dish in itself. Not to be confused with the popular Sino-Indian version, this is Andhra’s ode to its love affair with the chilli. The chicken is moist and juicy, soaking up a gravy made of copious amounts of green chillies, a dish that will have you begging for more punishment if that’s your thing! Definitely not for the faint-hearted though!"}
+      ]
+    }
+  ]
+}

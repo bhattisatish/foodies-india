@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Pabba’s",
+      "address": "Sri Krishna Prasad Building, Lalbagh, Mangaluru 575 003",
+      "phone": "+91 82424 57925",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/W5QS7ysWPhD7QTpd8",
+      "dishes": [
+        {"name": "Dil Khush Ice Cream", "rating": 8, "price": "Rs 110", "notes": "3 flavours for the value of one!"},
+        {"name": "Gadbad", "rating": 10, "price": "Rs.100", "notes": "Secret proportions and the layering makes this ‘confusion’ of an ice cream a delight! No surprise that this is Mangalore's favorite dessert, it's a happy dessert and will brighten anyone's day!"},
+        {"name": "Tiramisu", "rating": 9, "price": "Rs 120", "notes": "The coffee hit! A wake-me-up sort of a dessert!"},
+        {"name": "Bella Candy", "rating": 8, "price": "Rs 10", "notes": "Jaggery popsicle with a cardamom coconut hit! Like a sorbet!"},
+        {"name": "Aambuli Candy", "rating": 8, "price": "Rs 10", "notes": "Raw mango popsicle with jeera ginger pepper black salt! Great local flavoured candy!"}
+      ]
+    }
+  ]
+}

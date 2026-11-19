@@ -1,0 +1,63 @@
+{
+ "source": "review",
+ "restaurants": [
+  {
+   "name": "Mosque Road Ramzan Food Street (various stalls)",
+   "address": "Mosque Road, Frazer Town, Bengaluru",
+   "phone": null,
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": [
+    {
+     "name": "Mutton Haleem",
+     "rating": 9,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Marag",
+     "rating": 9,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Seekh Kebab",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Phal",
+     "rating": 7,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Shahi Roll",
+     "rating": 8.5,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Palak Til Malai kebab",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Pathar Ka Gosht",
+     "rating": 7.5,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Fish",
+     "rating": 7.5,
+     "price": null,
+     "notes": null
+    }
+   ]
+  }
+ ],
+ "note": "The description doesn't name the stalls; all dishes are listed under Mosque Road."
+}

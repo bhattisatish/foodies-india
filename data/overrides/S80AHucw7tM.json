@@ -1,0 +1,10 @@
+{
+  "source": "review",
+  "restaurants": [
+    {"name": "The Spicy Venue", "address": "No. 265/S, Road Number 10, Jubilee Hills, Hyderabad, Telangana 500033", "phone": null, "city": "Hyderabad", "maps_link": "https://goo.gl/maps/oCqCYfsFaw8ZVFxP6", "dishes": []},
+    {"name": "Sri Kakatiya Deluxe Mess", "address": "Delta Chambers, Shop No. 1& 2, Mumbai Highway, Punjagutta Officers Colony, Ameerpet, Hyderabad, Telangana 500016", "phone": "098850 66252", "city": "Hyderabad", "maps_link": "https://goo.gl/maps/nCjkfFPM6U3gQjrG9", "dishes": []},
+    {"name": "Bawarchi Restaurant", "address": "Plot No. 44, RTC Cross Rd, Opposite Sandhya Theatre, Chikkadpally, New Nallakunta, Hyderabad, Telangana 500020", "phone": "040 2760 5308", "city": "Hyderabad", "maps_link": "https://maps.app.goo.gl/KVHpNk8A74isegwp6", "dishes": []},
+    {"name": "Nimrah Cafe", "address": "#20-4-1238/39, Beside Mecca Masjid, Charminar, Ghansi Bazaar, Hyderabad, Telangana 500002", "phone": "098480 89343", "city": "Hyderabad", "maps_link": "https://goo.gl/maps/S5eeCLyxjpd2CLXG6", "dishes": []},
+    {"name": "Chutneys", "address": "Hi-tech City, Main Road, Beside @Home, Surya Enclave, Kothaguda, Hyderabad, Telangana 500081", "phone": null, "city": "Hyderabad", "maps_link": "https://goo.gl/maps/vRNuxoSXbiT5LrHt6", "dishes": []}
+  ]
+}

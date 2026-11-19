@@ -1,0 +1,14 @@
+{
+ "source": "review",
+ "note": "The description gives only the street; the name is from the video title.",
+ "restaurants": [
+  {
+   "name": "99 Variety Dosa",
+   "address": "Police Station Road, Koramangala 5th Block, Near Ganesh Temple and Opposite Bajaj Storeroom, Bangalore 560 034",
+   "phone": "81470 48251",
+   "city": "Bengaluru",
+   "maps_link": null,
+   "dishes": []
+  }
+ ]
+}

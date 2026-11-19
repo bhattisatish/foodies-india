@@ -1,0 +1,174 @@
+"""Merge parsed restaurants, resolved Maps links and status lookups into the site.
+
+Writes data/site_data.json and site/index.html (template + inlined data, so the
+page works from file://, any static host, or as a single-file artifact).
+"""
+
+import json
+import re
+from difflib import SequenceMatcher
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / "data" / "raw"
+
+CITY_ALIASES = {
+    "bangalore": "Bengaluru", "bengaluru": "Bengaluru", "mysore": "Mysuru", "mysuru": "Mysuru",
+    "mangalore": "Mangaluru", "mangaluru": "Mangaluru", "bombay": "Mumbai", "madras": "Chennai",
+    "calcutta": "Kolkata", "new delhi": "Delhi", "panaji": "Panjim", "trivandrum": "Thiruvananthapuram",
+    "calicut": "Kozhikode", "cochin": "Kochi", "ernakulam": "Kochi", "pondicherry": "Puducherry",
+}
+STATES = (
+    "Karnataka|Tamil Nadu|Kerala|Maharashtra|Delhi|Telangana|Andhra Pradesh|Goa|West Bengal|Uttar Pradesh|"
+    "Rajasthan|Gujarat|Punjab|Madhya Pradesh|Odisha|Puducherry|Bihar|Haryana|Assam|Meghalaya|Sikkim|"
+    "Jammu and Kashmir|Himachal Pradesh|Uttarakhand|Chhattisgarh|Jharkhand"
+)
+
+
+FOOD_TYPE_RE = re.compile(
+    r"restaurant|caf[eé]|bakery|food|sweet|tea|coffee|dhaba|mess|bar\b|pub|eatery|ice cream|juice|snack|meal|"
+    r"biryani|diner|canteen|confection|dessert|hotel|stall|kitchen|deli|chaat|pizza|burger|brew|dining",
+    re.I,
+)
+
+
+def trusted(g: dict, conf: str | None) -> bool:
+    """Use a Google match only when the name agrees, or it is a nearby food business with a similar name."""
+    if not g or conf not in ("high", "medium"):
+        return False
+    sim, dist = g.get("name_similarity") or 0, g.get("distance_m")
+    food = bool(FOOD_TYPE_RE.search(f"{g.get('type') or ''} {g.get('name') or ''}"))
+    if sim >= 0.6:
+        return food or sim >= 0.85
+    return sim >= 0.43 and dist is not None and dist <= 30 and food
+
+
+def load(p: Path, default):
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def city_from_google(addr: str | None) -> str | None:
+    """'…, Gandhi Nagar, Bengaluru, Karnataka 560009, India' -> 'Bengaluru'."""
+    if not addr:
+        return None
+    parts = [p.strip() for p in addr.split(",")]
+    for i, p in enumerate(parts):
+        if re.match(rf"^({STATES})\b", p) and i > 0:
+            return re.sub(r"\s*\d{6}$", "", parts[i - 1])
+    if len(parts) >= 3 and parts[-1] not in ("India",):
+        # abroad: "…, Bangkok 10110, Thailand" -> Bangkok
+        return re.sub(r"\s*\d{4,6}$", "", parts[-2]).strip() or None
+    return None
+
+
+def norm_city(c: str | None) -> str | None:
+    if not c:
+        return None
+    c = re.sub(r"\s+", " ", c).strip(" .")
+    return CITY_ALIASES.get(c.lower(), c)
+
+
+def main() -> None:
+    rests = load(ROOT / "data" / "restaurants.json", [])
+    videos = {v["id"]: v for v in load(ROOT / "data" / "videos.json", [])}
+    links = load(RAW / "maps_links.json", {})
+    goog = load(RAW / "status_google.json", {})
+    osm = load(RAW / "status_osm.json", {})
+
+    def key_of(r: dict) -> str:  # must match check_status.key_of
+        return r.get("maps_link") or f"{(r.get('name') or '').strip().lower()}|{(r.get('address') or '').strip().lower()}"
+
+    out = []
+    for r in rests:
+        ml = links.get(r.get("maps_link") or "", {})
+        k = key_of(r)
+        g = (goog.get(k) or {}).get("match") or {}
+        gconf = (goog.get(k) or {}).get("confidence")
+        if not trusted(g, gconf):
+            g, gconf = {}, None
+        o = (osm.get(k) or {}).get("match") or {}
+        status, source = "UNKNOWN", None
+        if g.get("business_status") and gconf in ("high", "medium"):
+            status, source = g["business_status"], "google"
+        elif o.get("closed"):
+            status, source = "CLOSED_PERMANENTLY", "osm"
+        elif g and not g.get("business_status") and gconf == "high":
+            status, source = "UNKNOWN", "google"
+        name = (r.get("name") or "").split(";")[0].strip() or ml.get("gmaps_name") or g.get("name")
+        if name and g.get("name"):
+            a, b = name.lower(), g["name"].lower()
+            if not (a in b or b in a) and SequenceMatcher(None, a, b).ratio() < 0.45:
+                # parsed name is probably an address fragment; the Maps link pointed at Google's place
+                name = g["name"]
+        dishes = r.get("dishes") or []
+        ratings = [d["rating"] for d in dishes if d.get("rating") is not None]
+        out.append({
+            "id": r["id"],
+            "v": r["video_id"],
+            "name": name,
+            "gname": g.get("name") if g.get("name") and g.get("name") != name else None,
+            "address": r.get("address") or g.get("address"),
+            "phone": r.get("phone"),
+            "city": norm_city(city_from_google(g.get("address")) if gconf in ("high", "medium") else None)
+            or norm_city(r.get("city")),
+            "lat": ml.get("lat") or (g.get("lat") if gconf in ("high", "medium") else None),
+            "lng": ml.get("lng") or (g.get("lng") if gconf in ("high", "medium") else None),
+            "maps": r.get("maps_link"),
+            "gmaps": g.get("maps_uri") if gconf in ("high", "medium") else None,
+            "status": status,
+            "status_src": source,
+            "grating": g.get("rating") if gconf in ("high", "medium") else None,
+            "gcount": g.get("rating_count") if gconf in ("high", "medium") else None,
+            "gtype": g.get("type") if gconf in ("high", "medium") else None,
+            "osm": o.get("osm_url"),
+            "_key": (g.get("place_id") if gconf in ("high", "medium") else None) or ml.get("cid")
+            or f"{(name or '').lower().strip()}|{(r.get('city') or '').lower()}",
+            "cuisine": o.get("cuisine"),
+            "dishes": [
+                {"n": d["name"], "r": d.get("rating"), "p": d.get("price"), "t": d.get("notes")} for d in dishes
+            ],
+            "best": max(ratings) if ratings else None,
+            "avg": round(sum(ratings) / len(ratings), 2) if ratings else None,
+        })
+
+    # same place reviewed in several episodes -> cross-link
+    groups: dict[str, list[dict]] = {}
+    for r in out:
+        if r["name"]:
+            groups.setdefault(r.pop("_key"), []).append(r)
+        else:
+            r.pop("_key")
+    for g in groups.values():
+        if len({x["v"] for x in g}) > 1:
+            for r in g:
+                r["also"] = [x["id"] for x in g if x["v"] != r["v"]]
+    used = {r["v"] for r in out}
+    vids = {
+        vid: {
+            "t": v["title"], "d": v["date"], "views": v.get("views"), "dur": v.get("duration"),
+            "s": v.get("summary"), "src": v.get("ratings_source"),
+            "rerun": v.get("rerun") or None, "filmed": v.get("filmed_year"), "note": v.get("note"),
+        }
+        for vid, v in videos.items() if vid in used
+    }
+    data = {
+        "generated": date.today().isoformat(),
+        "channel": "https://www.youtube.com/@FoodLoversTV",
+        "n_videos_scanned": len(videos),
+        "restaurants": out,
+        "videos": vids,
+    }
+    (ROOT / "data" / "site_data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    tpl = (ROOT / "site" / "template.html").read_text()
+    blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    (ROOT / "site" / "index.html").write_text(tpl.replace("/*__DATA__*/null", blob))
+    st = {}
+    for r in out:
+        st[r["status"]] = st.get(r["status"], 0) + 1
+    print(f"{len(out)} restaurants from {len(vids)} videos; status: {st}")
+    print(f"site/index.html: {len(blob) / 1e6:.2f} MB of data")
+
+
+if __name__ == "__main__":
+    main()

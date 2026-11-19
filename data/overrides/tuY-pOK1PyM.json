@@ -1,0 +1,20 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Murli Miltry Hotel",
+      "address": "Bangalore - Mangalore Highway, Nagatihalli A, Karnataka 571 448",
+      "phone": "+91 99866 87676",
+      "city": "Bellur Cross",
+      "maps_link": "https://maps.app.goo.gl/2fFeNiangGP3sKZM7",
+      "dishes": [
+        {"name": "Mutton Meal", "rating": 8, "price": "Rs 240", "notes": "A delicious thali of Mudde/ Rice/ Chapathi served with Mutton Chops, Mutton Korma, Egg, Rasam and Butter Milk."},
+        {"name": "Mutton Chops", "rating": 8, "price": null, "notes": "A spirited naati style curry made in a delicious green masala. The mutton is melt-in-the-mouth and flavoured with cardamom, coriander and green chilli."},
+        {"name": "Mutton Pepper Dry", "rating": 10, "price": "Rs 160", "notes": "The roast and the pepperiness is what makes this dish shine. Mutton is braised well with a crisp outside and juicy, soft inside. The dish to order here!"},
+        {"name": "Fish Fry Mackerel", "rating": 5, "price": "Rs 200", "notes": "Butterflied fish, layered with masala. Not high on appeal to the fish purist, but okay otherwise."},
+        {"name": "Chicken Kebab", "rating": 5, "price": "Rs 140", "notes": "a typical kebab, good but not brilliant. the meat is a bit dry and stringy.."},
+        {"name": "Mutton Dum Biryani", "rating": 6, "price": "Rs 180", "notes": "Crowned with some kurma gravy on top. Tasty but not what I would order here. Found the meat a bit chewy."}
+      ]
+    }
+  ]
+}

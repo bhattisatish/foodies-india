@@ -1,0 +1,68 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Nimrah Cafe and Bakery",
+      "address": "#20-4-1238/39, Beside Mecca Masjid, Charminar, Ghansi Bazaar, Hyderabad, Telangana 500002",
+      "phone": "098480 89343",
+      "city": "Hyderabad",
+      "maps_link": "https://goo.gl/maps/S5eeCLyxjpd2CLXG6",
+      "dishes": [
+        {
+          "name": "Cherry Coconut Biscuit",
+          "rating": 8,
+          "price": "rs 6/ biscuit.",
+          "notes": "this cookie has a pleasant gooey inside with a crunchy outside. it prominent notes of delicious toasty coconut."
+        },
+        {
+          "name": "Osmania Biscuit",
+          "rating": 9,
+          "price": "Rs 3/ biscuit.",
+          "notes": "this is a biscuit with a delicate crust. it is soft and crumbly with a salty sweet flavour. perfect to snack on with a cup of chai!"
+        },
+        {
+          "name": "Star Cashew Biscuit",
+          "rating": 8,
+          "price": "rs 6/ biscuit.",
+          "notes": "warm and delicious, this cookie is as fresh as it gets! it is slightly chewy and nutty in taste."
+        },
+        {
+          "name": "Fruit Biscuit",
+          "rating": 7,
+          "price": "rs 5/ biscuit.",
+          "notes": "studded with colourful tutti frutti or candied fruit, this biscuit has more of a sugary bite."
+        },
+        {
+          "name": "Bun",
+          "rating": 8,
+          "price": "rs 7/ bun.",
+          "notes": "this bun has a lovely crust to it which is the sign of a skilled baker! it’s fresh, soft, fluffy and so satisfying!"
+        },
+        {
+          "name": "Rusk Toast",
+          "rating": 9,
+          "price": "rs 5/ biscuit.",
+          "notes": "the rusk is studded with tutti frutti and nuts which give it a sweet bite as well as texture. it’s dry and crunchy with a sticky, gooey inside."
+        },
+        {
+          "name": "Pista Biscuit",
+          "rating": 9,
+          "price": "rs 6/ biscuit.",
+          "notes": "this is one crumbly cookie that just about holds together before disintegrating in your mouth! it’s studded with the pistachio which gives it a signature green tint."
+        },
+        {
+          "name": "Coconut Dry Fruit Biscuit",
+          "rating": 9,
+          "price": "rs 6/ biscuit",
+          "notes": "these cookies are light, porous, and carry the light toasty notes of coconut. they have a restrained sweetness to them, reason why you'll keep going back for another!"
+        },
+        {
+          "name": "Irani Chai",
+          "rating": 10,
+          "price": "rs 12.",
+          "notes": "the potent decoction cooked and reduced down for hours makes this chai unlike any other! you first taste the mildly bitter, tannic notes of the brew that catches hold of your palate, followed by the creamy milk. the sugar plays the second fiddle. this tea makes the perfect complement to osmania biscuits."
+        }
+      ]
+    }
+  ]
+}

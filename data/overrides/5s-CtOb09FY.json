@@ -1,0 +1,75 @@
+{
+ "source": "review",
+ "restaurants": [
+  {
+   "name": "Sukku Coffee Shop",
+   "address": null,
+   "phone": null,
+   "city": "Yercaud",
+   "maps_link": "https://maps.google.com/?q=11.785901,78.208954",
+   "dishes": [
+    {
+     "name": "Chukku Coffee",
+     "rating": 9,
+     "price": "Rs. 15",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Parameshwari Bajji Kadai",
+   "address": null,
+   "phone": null,
+   "city": "Yercaud",
+   "maps_link": "https://maps.google.com/?q=11.785557,78.208794",
+   "dishes": [
+    {
+     "name": "Mudavattukal Kilangu Soup",
+     "rating": 10,
+     "price": "Rs. 30",
+     "notes": null
+    },
+    {
+     "name": "Chilli Bajji",
+     "rating": 8,
+     "price": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Jaya Chicken Centre & Fish Fry Kada",
+   "address": null,
+   "phone": null,
+   "city": "Yercaud",
+   "maps_link": "https://maps.google.com/?q=11.784240,78.208786",
+   "dishes": [
+    {
+     "name": "Trotter Soup",
+     "rating": 7,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "‘Karimeen’ Fish Fry",
+     "rating": 8,
+     "price": "Rs. 60",
+     "notes": null
+    },
+    {
+     "name": "Para Fish Oil Fry",
+     "rating": 7,
+     "price": null,
+     "notes": null
+    },
+    {
+     "name": "Chicken Fry",
+     "rating": 8.5,
+     "price": null,
+     "notes": null
+    }
+   ]
+  }
+ ],
+ "note": "The description doesn't group dishes by stall; which stall served the soups is inferred."
+}

@@ -1,0 +1,31 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Brik Oven",
+      "address": "872/a, 80 Feet Rd, HAL 2nd Stage, New Tippasandra, Bengaluru, Karnataka 560075",
+      "phone": "+91 80 4204 2111",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/L1QLURq9MAj16JvL7",
+      "dishes": [
+        {"name": "The Anna", "rating": 8.5, "price": null, "notes": null},
+        {"name": "Margherita 2.0", "rating": 8, "price": null, "notes": null},
+        {"name": "Bird In Hand", "rating": 8.5, "price": null, "notes": null},
+        {"name": "Oink Oink", "rating": 10, "price": null, "notes": "I paid Rs. 620 for the vegetarian pizza and Rs. 870 for the non vegetarian."}
+      ]
+    },
+    {
+      "name": "The Pizza Bakery",
+      "address": "2985, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038",
+      "phone": "+91 80 4748 8477",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/ZPKGKREvrZH9Hz1t7",
+      "dishes": [
+        {"name": "Poppo’s Veggie Delight", "rating": 8, "price": "Rs. 395 (8 inch)", "notes": null},
+        {"name": "Truffled Funghi", "rating": 9, "price": "Rs. 410 (8 inch)", "notes": null},
+        {"name": "Chicken Pizzaiola", "rating": 8.5, "price": "Rs. 410 (8 inch)", "notes": null},
+        {"name": "Chicken Cafreal", "rating": 7.5, "price": "Rs. 410 (8 inch)", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Mavalli Tiffin Rooms (MTR)",
+      "address": "#14, Lal Bagh Main Rd, Doddamavalli, Sudhama Nagar, Bengaluru, Karnataka 560027",
+      "phone": "+91 80 2222 0022",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/546tf138essAZYnT7",
+      "dishes": [
+        {
+          "name": "Masala Dose",
+          "rating": 10,
+          "price": "Rs. 95 (usd 1.3)",
+          "notes": "One can never tire of a masala dose here. Drenched in ghee, crisp to a brown roast, encasing a smear of chutney and the gatti (firm) aloo gadde palya, it’s the sort of dose that sings to your palate."
+        },
+        {
+          "name": "Limited Meals",
+          "rating": 9,
+          "price": "Rs. 190 (usd 2.5)",
+          "notes": "It’s name belies its enormous proportions! On the thaali sit a couple of hot pooris accompanied with a potato saagu and a dry palya (vegetable preparation); one can also opt for the masala dose instead of the poori. And then, there’s the crowd-pleasing bisi bele bath, rich in its lentil goodness, chase this with more rice, soaked up in the sambar and rasam. And to wrap things up, a couple of desserts, a simple nuchinna goddi (broken wheat) payasam and a plump sugar-soaked gulab jamun. If you prefer to not succumb to the calling of a post-prandial siesta, order for their seriously addictive coffee."
+        }
+      ]
+    }
+  ]
+}

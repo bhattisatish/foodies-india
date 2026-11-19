@@ -1,0 +1,63 @@
+{
+ "source": "review",
+ "restaurants": [
+  {
+   "name": "Dindigul Thalappakatti",
+   "address": "88, Marathahalli - Sarjapur Outer Ring Rd, Kasavanahalli Village, Marathahalli, Bengaluru, Karnataka 560037 (Marathahalli outlet; also Jayanagar, MG Road, Indiranagar, HSR Layout, Brigade Road, Kalyan Nagar, Madiwala)",
+   "phone": "7825890022",
+   "city": "Bengaluru",
+   "maps_link": "https://goo.gl/maps/NUtz7mhFXwxiEDLB6",
+   "dishes": [
+    {
+     "name": "Kola Urundai",
+     "rating": 7.5,
+     "price": "Rs. 137 (usd 1.8)",
+     "notes": "Spiced roundels of mutton mince, it’s unassuming form doesn't reveal the flavourful rush of spices it delivers on the palate."
+    },
+    {
+     "name": "Mutton Chukka",
+     "rating": 9,
+     "price": "Rs. 253 (usd 3.1)",
+     "notes": "Tiny morsels of meat, soft and yielding, with a springy bite. You can taste the grainy crunch of the coconut and the pepper hit, the perfect snack to accompany an evening tipple."
+    },
+    {
+     "name": "Peri Peri Chicken Chops",
+     "rating": 8,
+     "price": "Rs. 300 (usd 4)",
+     "notes": "The smokey, spiciness of the peri peri masala certainly perks things up on the palate alongside a zing of acidity, perhaps from some vinegar. The mayo helps assuage the spicy assault of the peri peri chicken."
+    },
+    {
+     "name": "Kuchi Mutton",
+     "rating": 9,
+     "price": "Rs. 288 (usd 3.8)",
+     "notes": "Tender goat ribs, braised in a deep-roasted masala. The meat is soft and tender, encased in a thin veil of fat which adds to the flavour. The parotta makes for a handy bread to mop up the masala, this is a dish that epitomises the way in which DT cooks its mutton! A must-have!"
+    },
+    {
+     "name": "Kodaikanal Chicken Kozhambu",
+     "rating": 8,
+     "price": "Rs. 265 (usd 3.5)",
+     "notes": "The chicken is moist and calming in its flavours, the spicing is mellow and cradled in creamy coconut milk. You bite into flecks of coconut as you savour this kozhambu."
+    },
+    {
+     "name": "Vegetable Biryani",
+     "rating": 7.5,
+     "price": "Rs. 210 (usd 2.8)",
+     "notes": "The seeraga samba rice heroes the Dindigul biryani powder that makes for the masala, the vegetables, beans, carrots and cauliflower, have been roasted in the masala thus imbuing in them the flavour of the biryani."
+    },
+    {
+     "name": "Chicken Biryani",
+     "rating": 8,
+     "price": "Rs. 240 (usd 3.2)",
+     "notes": "The rice is flavoursome and the chicken definitely benefits when savoured in its company. Taste it with the biryani gravy and its endearing tomato-acidity if you like to moisten things up on the palate. The boiled egg helps stretch the protein component on the plate."
+    },
+    {
+     "name": "Thalappakatti Boneless Mutton Biryani",
+     "rating": 10,
+     "price": "Rs. 299 (usd 4)",
+     "notes": "This is the biryani that’s synonymous with Dindigul Thalappakatti, and therefore it is no surprise that they do it extremely well. The seeraga samba has not just trapped the flavour of the spices, but also the smoky aromas of the meat. The meat is soft, tender and moist. This is the sort of deep-flavoured, satisfying biryani that needs no accompaniment, either the gravy or the raitha. A must-order if you’re a biryani buff."
+    }
+   ]
+  }
+ ],
+ "note": "The description lists several Bengaluru branches without saying which one was visited."
+}

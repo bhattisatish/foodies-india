@@ -1,0 +1,28 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Nagarjuna",
+      "address": "138, 1st Cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560 095",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/SpakUTUDED1wd45Q7",
+      "dishes": [
+        {"name": "Chicken Biryani", "rating": 8, "price": "rs 265", "notes": "studded with a fair bit of whole spices - cloves, cardamom and cinnamon, which gives the biryani rice a fulsome flavour that serves well to embrace the chicken."},
+        {"name": "Mutton Biryani", "rating": 8.5, "price": "rs 305", "notes": "the rice is similar in flavour to the chicken biryani, but the spices here seem more accentuated. The meat is soft, you can taste the gamey flavours of the fat."}
+      ]
+    },
+    {
+      "name": "Meghana Foods",
+      "address": "Jyoti Nivas College Road NearJyoti Nivas College, No. 124, 1st Cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/cCxWRFu3X1k1H9vS6",
+      "dishes": [
+        {"name": "Chicken Boneless Biryani", "rating": 8, "price": "rs 248", "notes": "made with long grain basmati rice, each grain is separate. topped with boneless chicken morsels coated in a thick, spirited masala, this is a biryani you can definitely share."},
+        {"name": "Chicken Dum Biryani", "rating": 8.5, "price": "rs 242", "notes": "served with a leg of chicken that is coated in a savoury, caramelised onion masala that threads through the long grained rice. the meat is cooked to the bone and is flavourful. a biryani that leaves you more than satisfied!"},
+        {"name": "Mutton Biryani", "rating": 8, "price": "rs 301", "notes": "the spicing in meghana biryanis is apparent on the palate, but absent on the plate. one sees no hint of any of the spices that have gone into the dish, but you can taste its presence. the masala in the mutton biryani is mellower than in the chicken version, allowing the flavour of the meat to take precedence."}
+      ]
+    }
+  ]
+}

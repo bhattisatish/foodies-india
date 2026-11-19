@@ -1,0 +1,21 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Kaveri Godavari Foods",
+      "address": "Location 1: Next to Yellow Mart, PWD Road, Gurureddy Layout, Akash nagar, B. Narayanapura, Mahadevapura, Bangalore 560 016 (Location 2: Pai Layout (Behind VFM Honda showroom), Swami Vivekananda Road, KR Puram, Bangalore 560 016)",
+      "phone": "+91 82200 31320",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/omGT3jUSr3BHkeUT6",
+      "dishes": [
+        {"name": "Mutton Brain Fry", "rating": 9, "price": "Rs. 150 (usd 2)", "notes": "Tava-fried with eggs in an aromatic, homemade masala, this is the dish to taste if you love brain meat; it quite simply melts in the mouth. The eggs also help make more of the dish that is perfect, mopped up with some parotta."},
+        {"name": "Kuzhambu Kalakki", "rating": 7.5, "price": "Rs. 15 (usd 0.2)", "notes": "A Salem egg staple, egg cooked skilfully such that it encloses within its folds a gooey, spicy egg mixture. Traditionally, this is eaten at the end of a non-vegetarian meal in Salem."},
+        {"name": "Mutton Kari Dosa", "rating": 7.5, "price": "Rs. 140 (usd 1.9)", "notes": "A fluffy dosa topped with coarse mutton mince, eggs and served with a spicy curry, this is the sort that makes for a satisfying one-dish meal or a big late-night snack."},
+        {"name": "Mutton Chops", "rating": 10, "price": "Rs. 150 (usd 2)", "notes": "Goat chops cooked in a gravy rich in the flavour of dark-roasted spices, this is a dish that will bring me back to KGF. The meat is the sort that peels away from the bone in a juicy, peppery bite. Order a plain dosa to soak up the curry."},
+        {"name": "Podi Dosa", "rating": 9, "price": "Rs. 60 (usd 0.8)", "notes": "One can smell the nutty aroma of the peanut oil that this dose has been roasted in. The dosa is smeared with an Andhra podi whilst being fried to a near crisp. A dose that goes ‘crunch’ from the first bite to the last, with a slightly tangy edge."},
+        {"name": "Nati Chicken Pepper Fry", "rating": 7.5, "price": "Rs. 200 (usd 2.7)", "notes": null},
+        {"name": "Chicken Stuffed Parotta", "rating": 7.5, "price": "Rs. 100 (usd 1.9)", "notes": null}
+      ]
+    }
+  ]
+}

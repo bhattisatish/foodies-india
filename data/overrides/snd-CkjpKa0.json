@@ -1,0 +1,45 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Original Vinayaka Mylari",
+      "address": "Shop No, 79, Nazarbad Main Rd, Doora, Mysuru, Karnataka 570010",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://maps.app.goo.gl/ncGgfiGKARrgGBpcA",
+      "dishes": []
+    },
+    {
+      "name": "Hotel RRR",
+      "address": "Gandhi Square, Near, Mahatma Gandhi Statue, Lashkar Mohalla, Chamrajpura, Mysuru, Karnataka 570 001",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/YevqsyLMv6SUhko79",
+      "dishes": []
+    },
+    {
+      "name": "Tegu Mess",
+      "address": "Adipampa Road, 6th Cross Rd, Vani Vilas Mohalla, Mysuru, Karnataka 570 002",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/k3BkbUi2VyKVCLQQA",
+      "dishes": []
+    },
+    {
+      "name": "Hotel Hanumanthu Original 1930",
+      "address": "1720, Akbar road, Mandi Mohalla, Mysuru, Karnataka 570001",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/deBdrPPTQVbHkD4u7",
+      "dishes": []
+    },
+    {
+      "name": "Gayathri Tiffin Room",
+      "address": "2954, 1, NS Road, near Ramachandra Agrahara, Chamundipuram, Ramachandra Agrahara, Mysuru, Karnataka 570004",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/mfDuLkdpsn36gzPk8",
+      "dishes": []
+    }
+  ]
+}

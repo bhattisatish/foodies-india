@@ -1,0 +1,17 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "XXL Vada Pav",
+      "address": "Opp Zudio, 02, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102 (also XXL Vada Pav Home, 2nd Floor, Building no 103, Doctor Layout, Naganathapura, Rayasandra, Bengaluru, Karnataka 560100)",
+      "phone": "+91 79721 81078",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/kE8t9AvFNY7udeAZ6",
+      "dishes": [
+        {"name": "Masala Vada Pav", "rating": 10, "price": "Rs. 139", "notes": "10/10 when tasted hot at their home"},
+        {"name": "Cheese Vada Pav", "rating": 8, "price": "Rs. 120", "notes": null},
+        {"name": "Regular Vada Pav", "rating": 8.5, "price": "Rs. 99", "notes": "8.5/10 when tasted hot at their home"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "review",
+  "restaurants": [
+    {"name": "CCBC Café", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/VafjVMGMZMaDEg6TA", "dishes": []},
+    {"name": "Vinayaka Mylari", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/T1hSay2KQsL9YzPv7", "dishes": []},
+    {"name": "Malgudi Coffee Shop at Green Hotel", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/nYCRMBtPbEJBmZc66", "dishes": []},
+    {"name": "Nanjangud Rasabale, Devaraja Urs Market", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/pihspt9oy9EedQiM6", "dishes": []},
+    {"name": "Ambaari Sugarcane Juice", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/KmXa9EMm9QLi2xgz6", "dishes": []},
+    {"name": "Sandhya's House", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/LCQaebJi122t97mT6", "dishes": []},
+    {"name": "Minimal Coffee", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/HrHGUeiUjeRypL8N7", "dishes": []},
+    {"name": "Azeezia Bakery", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/v5us9dKGSPJpYwL98", "dishes": []},
+    {"name": "Usman Dry Gobi", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/i6yQpjz5TRmiAqyr8", "dishes": []},
+    {"name": "Guru Sweet Mart", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/6LuqSMK8sGQMtv8M7", "dishes": []},
+    {"name": "Indra Café Paras", "address": null, "phone": null, "city": "Mysuru", "maps_link": "https://maps.app.goo.gl/13A4merVZoUN9LJp6", "dishes": []}
+  ]
+}

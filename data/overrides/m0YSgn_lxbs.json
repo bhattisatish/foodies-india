@@ -1,0 +1,38 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Kalanthan’s E.P.K. Fruit Centre",
+      "address": "LIC Road, Mananchira, opposite Calicut District Sports Council, Kozhikode, Kerala 673 001",
+      "phone": "+91 98954 31401",
+      "city": "Kozhikode",
+      "maps_link": "https://goo.gl/maps/QcP3M7jhPjZii7tZ7",
+      "dishes": [
+        {"name": "Sharjah Shake", "rating": 8.5, "price": "rs 40. (usd 0.6)", "notes": "you don't drink this shake you eat it! it's as thick as that. you taste the flavour of the mildly sweet banana that is integrated into the frozen milk and the subtle undertones of cocoa. Disregard the sugar and this could be an incredibly nutritious milkshake."},
+        {"name": "Strawberry Milkshake", "rating": 8, "price": "rs 60. (usd 0.8)", "notes": "tart, sweet and lusciously thick, this strawberry shake is delicious."},
+        {"name": "Custard Apple Milkshake", "rating": 9, "price": "rs 60. (usd 0.8)", "notes": "My favourite shake here, you taste the ripe sweetness of the custard apple and its grainy bite. A glass of this would make for a refreshing meal substitute."},
+        {"name": "Avocado Milkshake", "rating": 8, "price": "rs 60. (usd 0.8)", "notes": "the sweet, buttery mouthfeel of the avocado, albeit with a slightly bitter edge, is a tasty way to get your superfood fix for the day."}
+      ]
+    },
+    {
+      "name": "Kozhikode Milk Sarbath (Bhaskarettan’s)",
+      "address": "Opp Paragon Hotel, CH Flyover, Vellayil, Kozhikode, Kerala 673001",
+      "phone": null,
+      "city": "Kozhikode",
+      "maps_link": "https://g.co/kgs/X6psw5",
+      "dishes": [
+        {"name": "Bhaskarettan’s Milk Sarbath (MS)", "rating": 8, "price": "rs 20. (usd 0.3)", "notes": "This popular kozhikoden thirst quencher tastes quite similar to a melted vanilla ice cream laced the earthy tones of the sasparilla root extract. delicious!"}
+      ]
+    },
+    {
+      "name": "Kumari Banana Chips",
+      "address": "6/1044 Kannur Road Opp To Paragon Hotel, Kozhikode, Kerala 673001",
+      "phone": "+91 495 276 8890",
+      "city": "Kozhikode",
+      "maps_link": "https://maps.app.goo.gl/BfjRFNd4EErtyeWJ7",
+      "dishes": [
+        {"name": "Kumari Banana Chips", "rating": 10, "price": "rs 350. (usd 4.9) per kilo", "notes": "The banana chips are made fresh. you can watch these seriously addictive chips being made from the raw banana in a matter of minutes, seasoned just right with the perfect crispness and seasoning."}
+      ]
+    }
+  ]
+}

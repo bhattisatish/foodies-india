@@ -1,0 +1,25 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Anand Dum Biryani",
+      "address": "1st Main Rd, opposite Chennabyre Gowda Stadium, Swamy Vivekananda Nagar, KHB Colony, Hoskote, Karnataka 562114",
+      "phone": "+91 97425 00103",
+      "city": "Hoskote",
+      "maps_link": "https://goo.gl/maps/SNrNDwCBdLnTaXNSA",
+      "dishes": [
+        {"name": "Anand Mutton Biryani", "rating": 9, "price": "Rs. 230 (usd 3.1)", "notes": "The dominant flavours in this biryani are that of the fresh ingredients, the naati ginger, garlic, coriander,mint etc., followed by a veil of the aromatic spices. Every grain of rice is imbued with its flavours, and the meat is a combination of some soft, juicy pieces and some on the bone, that calls for a bit of effort to get to every bit of it, some fat included. The spicing is gentle and warm."}
+      ]
+    },
+    {
+      "name": "Mani Dum Biryani",
+      "address": "Hoskote Malur Rd, beside Sri Satya Convention Hall, Dandupalya, Hoskote, Karnataka 562114",
+      "phone": "+91 96112 96212",
+      "city": "Hoskote",
+      "maps_link": "https://goo.gl/maps/kqUtDU14PkpJV4gT6",
+      "dishes": [
+        {"name": "Mutton Biryani", "rating": 9, "price": "Rs. 230 (usd 3.1)", "notes": "The only dish made at Mani Dum Biryani, is unique in its aroma that is redolent of an amalgam of spices combined with meat. Each grain of the rice has absorbed the procession of spices that go into the pot and the fat that is rendered from the meat, this is the sort of biryani that leaves behind a spicy impression on the palate. You can taste the heat of green chillies, and the flavour of the secret spice mix that’s made in Mani’s home. Some of the meat is laced with fat that melts in the warmth of one’s mouth, some pieces though can have a bit of a bite. This is a spicy biryani, and the mosaru bhajji, onion and cucumber raitha helps cool things down."}
+      ]
+    }
+  ]
+}

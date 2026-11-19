@@ -1,0 +1,430 @@
+<title>FLTV Eatery Index</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: a working index. Sticky filter bar, then one column of expandable eatery rows
+   (or a dish table). Rating "stamps" in turmeric are the one loud element. */
+:root {
+  --leaf: #2d6a3e;          /* curry-leaf green: accent, links, focus */
+  --leaf-soft: #e3eee4;
+  --turmeric: #c98a12;      /* rating stamps */
+  --turmeric-soft: #fbf0d6;
+  --chilli: #b5352a;        /* closed */
+  --amber: #a86b00;         /* temporarily closed */
+  --bg: #f4f6f2;            /* green-biased neutral */
+  --surface: #ffffff;
+  --ink: #18211b;
+  --ink-2: #4d5a51;
+  --ink-3: #7b877f;
+  --line: #dbe2dc;
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 36px;
+  --r: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --leaf: #82c493; --leaf-soft: #1f3226;
+    --turmeric: #e9b44c; --turmeric-soft: #3a2e14;
+    --chilli: #f08a7e; --amber: #e6b04f;
+    --bg: #111612; --surface: #18201a; --ink: #e7ede8; --ink-2: #aab7ad; --ink-3: #7d8a81; --line: #2a352d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --leaf: #82c493; --leaf-soft: #1f3226;
+  --turmeric: #e9b44c; --turmeric-soft: #3a2e14;
+  --chilli: #f08a7e; --amber: #e6b04f;
+  --bg: #111612; --surface: #18201a; --ink: #e7ede8; --ink-2: #aab7ad; --ink-3: #7d8a81; --line: #2a352d;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font: 15px/1.5 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 1120px; margin: 0 auto; }
+a { color: var(--leaf); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; border-radius: 4px; }
+.num { font-family: var(--f-data); font-variant-numeric: tabular-nums; }
+
+header.top { padding-block: var(--s6) var(--s5); display: grid; gap: var(--s3); }
+.eyebrow { font: 600 12px/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+h1 { font: 800 clamp(30px, 5vw, 48px)/1.02 var(--f-display); letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--leaf); }
+.lede { margin: 0; max-width: 64ch; color: var(--ink-2); }
+.stats { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); color: var(--ink-2); font-size: 14px; }
+.stats b { font: 600 15px var(--f-data); color: var(--ink); font-variant-numeric: tabular-nums; }
+
+.bar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  padding-block: var(--s3); border-bottom: 1px solid var(--line); display: grid; gap: var(--s3);
+}
+.row { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+.search { flex: 1 1 280px; position: relative; }
+.search input {
+  width: 100%; font: 500 16px var(--f-body); padding: 11px 14px 11px 38px; border-radius: var(--r);
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--ink-3); }
+.tabs { display: inline-flex; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--surface); }
+.tabs button { font: 600 14px var(--f-body); border: 0; background: none; color: var(--ink-2); padding: 10px 16px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--leaf); color: var(--bg); }
+select, .chk, .range {
+  font: 500 13px var(--f-body); color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 8px; padding: 7px 10px; display: inline-flex; align-items: center; gap: 6px;
+}
+select { padding-right: 6px; max-width: 200px; }
+.chk { cursor: pointer; user-select: none; }
+.chk input { accent-color: var(--leaf); margin: 0; }
+.range input { accent-color: var(--turmeric); width: 90px; }
+.pills { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.pill-btn { font: 500 13px var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.pill-btn[aria-pressed="true"] { border-color: var(--leaf); color: var(--leaf); background: var(--leaf-soft); }
+.count { color: var(--ink-3); font-size: 13px; margin-left: auto; }
+.reset { font: 500 13px var(--f-body); background: none; border: 0; color: var(--leaf); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
+main { padding-block: var(--s4) var(--s6); }
+.list { display: grid; gap: var(--s2); }
+.eat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.eat > summary {
+  list-style: none; cursor: pointer; display: grid; gap: var(--s3); align-items: center;
+  grid-template-columns: 64px minmax(0, 1fr) auto; padding: var(--s3) var(--s4);
+}
+.eat > summary::-webkit-details-marker { display: none; }
+.eat[open] > summary { border-bottom: 1px solid var(--line); }
+.stamp {
+  width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--turmeric); color: var(--turmeric);
+  background: var(--turmeric-soft); display: grid; place-items: center; text-align: center; line-height: 1;
+  transform: rotate(-6deg);
+}
+.stamp b { font: 600 17px var(--f-data); display: block; }
+.stamp small { font: 500 9px var(--f-body); letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.stamp.none { border-style: dashed; border-color: var(--line); color: var(--ink-3); background: transparent; transform: none; }
+.eat h2 { font: 700 19px/1.2 var(--f-display); margin: 0; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--ink-2); font-size: 13px; margin-top: 3px; }
+.meta .sep { color: var(--ink-3); }
+.topdish { color: var(--ink-2); font-size: 13px; margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side { display: grid; justify-items: end; gap: 6px; }
+.status { font: 600 12px var(--f-body); padding: 3px 9px; border-radius: 999px; white-space: nowrap; border: 1px solid currentColor; }
+.st-OPERATIONAL { color: var(--leaf); background: var(--leaf-soft); }
+.st-CLOSED_PERMANENTLY { color: var(--chilli); }
+.st-CLOSED_TEMPORARILY { color: var(--amber); }
+.st-UNKNOWN { color: var(--ink-3); border-style: dashed; }
+.date { font: 500 12px var(--f-data); color: var(--ink-3); white-space: nowrap; }
+.date.flag { color: var(--amber); }
+
+.body { padding: var(--s4); display: grid; gap: var(--s5); grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+@media (max-width: 760px) { .body { grid-template-columns: 1fr; } .eat > summary { grid-template-columns: 56px minmax(0, 1fr); } .side { grid-column: 2; justify-items: start; grid-auto-flow: column; justify-content: start; } .stamp { width: 50px; height: 50px; } }
+h3 { font: 600 12px var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 var(--s2); }
+.dishes { width: 100%; border-collapse: collapse; }
+.dishes td { padding: 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.dishes tr:first-child td { border-top: 0; }
+.dishes .dn { font-weight: 600; padding-right: var(--s3); }
+.dishes .dr { width: 92px; text-align: right; }
+.dishes .note { color: var(--ink-2); font-size: 13px; font-weight: 400; margin-top: 2px; }
+.price { font: 500 12.5px var(--f-data); color: var(--ink-2); margin-top: 2px; }
+.score { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; }
+.score b { font: 600 14px var(--f-data); color: var(--ink); }
+.score i { display: block; width: 36px; height: 6px; border-radius: 3px; background: var(--line); position: relative; overflow: hidden; }
+.score i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--turmeric); }
+.summary { color: var(--ink-2); font-size: 14px; max-width: 65ch; white-space: pre-line; }
+.summary.clip { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.caveat { margin: 0 0 var(--s2); font-size: 13px; color: var(--amber); }
+.more { font: 500 13px var(--f-body); background: none; border: 0; color: var(--leaf); padding: 0; cursor: pointer; }
+.facts { display: grid; gap: 10px; font-size: 14px; }
+.facts dt { font: 600 11px var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.facts dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; }
+.links a { font: 600 13px var(--f-body); text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+.links a.yt { background: var(--leaf); color: var(--bg); border-color: var(--leaf); }
+.vid { font-size: 14px; }
+.vid b { font-weight: 600; }
+
+.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+table.grid { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 14px; }
+.grid th { font: 600 12px var(--f-body); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none; }
+.grid th[aria-sort="ascending"]::after { content: " ↑"; color: var(--leaf); }
+.grid th[aria-sort="descending"]::after { content: " ↓"; color: var(--leaf); }
+.grid td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.grid tr:last-child td { border-bottom: 0; }
+.grid .r { text-align: right; }
+.grid button.lnk { font: inherit; background: none; border: 0; padding: 0; color: var(--leaf); cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 2px; }
+.loadmore { display: flex; justify-content: center; padding-top: var(--s4); }
+.loadmore button { font: 600 14px var(--f-body); border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: var(--r); padding: 10px 20px; cursor: pointer; }
+.empty { text-align: center; color: var(--ink-2); padding: var(--s6) var(--s4); }
+footer { color: var(--ink-3); font-size: 13px; padding-block: var(--s5) var(--s6); border-top: 1px solid var(--line); max-width: 72ch; }
+mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow">Food Lovers TV · Gourmet On The Road</div>
+    <h1>Every eatery Kripal rated, <em>searchable</em>.</h1>
+    <p class="lede">Each eatery reviewed on the Food Lovers TV YouTube channel, with the dishes rated out of 10 and the prices quoted in the video. Every entry links to its episode. Open status comes from Google Places and OpenStreetMap.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="bar" role="search">
+    <div class="row">
+      <label class="search"><span class="eyebrow" style="position:absolute;left:-9999px">Search</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search eatery, dish, city, area…" autocomplete="off">
+      </label>
+      <div class="tabs" role="group" aria-label="View">
+        <button id="tab-eat" aria-pressed="true">Eateries</button>
+        <button id="tab-dish" aria-pressed="false">Dishes</button>
+      </div>
+    </div>
+    <div class="row">
+      <div class="pills" role="group" aria-label="Status" id="status-pills"></div>
+      <select id="city" aria-label="City"><option value="">All cities</option></select>
+      <select id="year" aria-label="Year"><option value="">All years</option></select>
+      <label class="range">Min rating <input id="minr" type="range" min="0" max="10" step="0.5" value="0"><span class="num" id="minr-v">any</span></label>
+      <label class="chk"><input id="rated" type="checkbox" checked> Has ratings</label>
+      <select id="sort" aria-label="Sort"></select>
+      <button class="reset" id="reset">Reset</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+
+  <main>
+    <div id="out"></div>
+    <div class="loadmore" id="more-wrap" hidden><button id="more">Show more</button></div>
+  </main>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const R = DATA.restaurants, V = DATA.videos;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmtR = (r) => r == null ? "–" : (Number.isInteger(r) ? r : r.toFixed(1).replace(/\.0$/, ""));
+const fmtDate = (d) => d ? new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";
+const fmtViews = (n) => n == null ? "" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M views" : n >= 1e3 ? Math.round(n / 1e3) + "K views" : n + " views";
+const STATUS = {
+  OPERATIONAL: "Open", CLOSED_TEMPORARILY: "Temporarily closed", CLOSED_PERMANENTLY: "Closed", UNKNOWN: "Status unknown",
+};
+const ago = (d) => {
+  if (!d) return "";
+  const days = (Date.now() - new Date(d + "T00:00:00")) / 864e5;
+  if (days < 45) return Math.max(1, Math.round(days)) + " days ago";
+  if (days < 365) return Math.round(days / 30.4) + " mo ago";
+  const y = days / 365.25; return (y < 2 ? y.toFixed(1).replace(/\.0$/, "") : Math.floor(y)) + " yrs ago";
+};
+const filmedNote = (v) => v.filmed ? `filmed ${v.filmed}` : v.rerun ? "rerun" : "";
+const ytUrl = (id) => "https://www.youtube.com/watch?v=" + id;
+
+// search index
+for (const r of R) {
+  const v = V[r.v] || {};
+  r._date = v.d || "";
+  r._year = r._date.slice(0, 4);
+  r._views = v.views || 0;
+  r._hay = [r.name, r.gname, r.city, r.address, v.t, r.cuisine, ...r.dishes.map((d) => d.n + " " + (d.t || ""))]
+    .join(" \n ").toLowerCase();
+}
+const DISHES = R.flatMap((r) => r.dishes.map((d, i) => ({ ...d, r_: r, i })));
+
+const state = { view: "eat", q: "", status: new Set(), city: "", year: "", minr: 0, rated: true, sort: "date", dsort: ["r", -1], limit: 40 };
+const SORTS = {
+  eat: [["date", "Newest episode"], ["old", "Oldest episode"], ["best", "Highest-rated dish"], ["avg", "Best average rating"], ["dishes", "Most dishes rated"], ["views", "Most viewed episode"], ["grating", "Google rating"], ["name", "Name A–Z"]],
+};
+
+function initControls() {
+  const counts = {};
+  for (const r of R) counts[r.status] = (counts[r.status] || 0) + 1;
+  $("#status-pills").innerHTML = Object.keys(STATUS).filter((k) => counts[k])
+    .map((k) => `<button class="pill-btn" data-st="${k}" aria-pressed="false">${STATUS[k]} <span class="num">${counts[k]}</span></button>`).join("");
+  const cityCount = {};
+  for (const r of R) if (r.city) cityCount[r.city] = (cityCount[r.city] || 0) + 1;
+  const cities = Object.entries(cityCount).sort((a, b) => b[1] - a[1]);
+  $("#city").innerHTML += cities.map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join("");
+  const years = [...new Set(R.map((r) => r._year).filter(Boolean))].sort().reverse();
+  $("#year").innerHTML += years.map((y) => `<option>${y}</option>`).join("");
+  $("#sort").innerHTML = SORTS.eat.map(([k, l]) => `<option value="${k}">${l}</option>`).join("");
+
+  const nd = DISHES.length, open = counts.OPERATIONAL || 0, closed = (counts.CLOSED_PERMANENTLY || 0);
+  $("#stats").innerHTML = [
+    [R.length, "eateries"], [nd, "rated dishes"], [cities.length, "cities"], [Object.keys(V).length, "episodes"],
+    [open, "open now"], [closed, "closed for good"],
+    [`${R.reduce((m, r) => r._year && r._year < m ? r._year : m, "9999")}–${R.reduce((m, r) => r._year > m ? r._year : m, "")}`, "reviews published"],
+  ].map(([n, l]) => `<span><b>${typeof n === "number" ? n.toLocaleString("en-IN") : n}</b> ${l}</span>`).join("");
+  $("#foot").innerHTML = `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap.`;
+}
+
+function filtered() {
+  const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  return R.filter((r) => {
+    if (state.rated && !r.dishes.length) return false;
+    if (state.status.size && !state.status.has(r.status)) return false;
+    if (state.city && r.city !== state.city) return false;
+    if (state.year && r._year !== state.year) return false;
+    if (state.minr && !(r.best >= state.minr)) return false;
+    return terms.every((t) => r._hay.includes(t));
+  });
+}
+const cmp = {
+  date: (a, b) => b._date.localeCompare(a._date),
+  old: (a, b) => a._date.localeCompare(b._date),
+  best: (a, b) => (b.best ?? -1) - (a.best ?? -1) || (b.avg ?? -1) - (a.avg ?? -1),
+  avg: (a, b) => (b.avg ?? -1) - (a.avg ?? -1) || b.dishes.length - a.dishes.length,
+  dishes: (a, b) => b.dishes.length - a.dishes.length,
+  views: (a, b) => b._views - a._views,
+  grating: (a, b) => (b.grating ?? -1) - (a.grating ?? -1) || (b.gcount ?? 0) - (a.gcount ?? 0),
+  name: (a, b) => (a.name || "").localeCompare(b.name || ""),
+};
+
+function hl(text) {
+  const terms = state.q.trim().split(/\s+/).filter((t) => t.length > 1);
+  let s = esc(text);
+  if (!terms.length) return s;
+  const re = new RegExp("(" + terms.map((t) => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
+  return s.replace(re, "<mark>$1</mark>");
+}
+const score = (r) => r == null ? "" : `<span class="score"><i style="--w:${r * 10}%"></i><b>${fmtR(r)}</b></span>`;
+
+function eateryRow(r) {
+  const v = V[r.v] || {};
+  const top = [...r.dishes].sort((a, b) => (b.r ?? 0) - (a.r ?? 0)).slice(0, 3);
+  const stamp = r.best != null
+    ? `<div class="stamp" title="Highest-rated dish"><div><b>${fmtR(r.best)}</b><small>/10</small></div></div>`
+    : `<div class="stamp none"><div><small>no<br>rating</small></div></div>`;
+  return `<details class="eat" data-id="${r.id}">
+  <summary>
+    ${stamp}
+    <div>
+      <h2>${hl(r.name || "Unnamed eatery")}</h2>
+      <div class="meta">${r.city ? `<span>${hl(r.city)}</span><span class="sep">·</span>` : ""}<span>${r.dishes.length} dish${r.dishes.length === 1 ? "" : "es"} rated</span>${r.avg != null ? `<span class="sep">·</span><span>avg <span class="num">${fmtR(r.avg)}</span></span>` : ""}${r.grating ? `<span class="sep">·</span><span>Google <span class="num">${r.grating}</span>★ (${r.gcount?.toLocaleString("en-IN")})</span>` : ""}</div>
+      ${top.length ? `<div class="topdish">${top.map((d) => `${hl(d.n)} <span class="num">${fmtR(d.r)}</span>`).join(" · ")}</div>` : ""}
+    </div>
+    <div class="side"><span class="status st-${r.status}">${STATUS[r.status]}</span><span class="date" title="Published ${fmtDate(r._date)}">${fmtDate(r._date)} · ${ago(r._date)}</span>${filmedNote(v) ? `<span class="date flag">${filmedNote(v)}</span>` : ""}</div>
+  </summary>
+</details>`;
+}
+
+function eateryBody(r) {
+  const v = V[r.v] || {};
+  const dishes = r.dishes.length ? `<table class="dishes"><tbody>${r.dishes.map((d) => `<tr>
+      <td class="dn">${hl(d.n)}${d.p ? `<div class="price">${esc(d.p)}</div>` : ""}${d.t ? `<div class="note">${hl(d.t)}</div>` : ""}</td>
+      <td class="dr">${score(d.r)}</td></tr>`).join("")}</tbody></table>` : `<p class="note">No ratings were posted for this eatery.</p>`;
+  const sum = v.s ? `<div><h3>From the episode</h3><div class="summary clip">${hl(v.s)}</div><button class="more" data-more>Read all</button></div>` : "";
+  const statusLine = r.status === "UNKNOWN" ? "Not confirmed" : `${STATUS[r.status]} <span style="color:var(--ink-3)">(${r.status_src === "osm" ? "OpenStreetMap" : "Google Places"})</span>`;
+  return `<div class="body">
+    <div style="display:grid;gap:var(--s5);align-content:start">
+      <div><h3>What was rated${v.src === "pinned_comment" ? " (from pinned comment)" : ""}</h3>${v.note ? `<p class="caveat">${esc(v.note)}</p>` : ""}${dishes}</div>
+      ${sum}
+    </div>
+    <div style="display:grid;gap:var(--s4);align-content:start">
+      <div class="vid"><h3>Episode</h3><a href="${ytUrl(r.v)}" target="_blank" rel="noopener"><b>${esc(v.t)}</b></a>
+        <div class="meta"><span>Published ${fmtDate(v.d)} (${ago(v.d)})</span>${filmedNote(v) ? `<span class="sep">·</span><span style="color:var(--amber)">Throwback, ${filmedNote(v)}; prices may be older</span>` : ""}${v.views ? `<span class="sep">·</span><span>${fmtViews(v.views)}</span>` : ""}${v.dur ? `<span class="sep">·</span><span class="num">${Math.round(v.dur / 60)} min</span>` : ""}</div></div>
+      ${r.also ? `<div><h3>Also reviewed in</h3><div class="facts">${r.also.map((id) => R.find((x) => x.id === id)).filter(Boolean).sort((a, b) => b._date.localeCompare(a._date)).map((x) => `<div><a href="${ytUrl(x.v)}" target="_blank" rel="noopener">${esc(V[x.v]?.t)}</a><div class="meta"><span>${fmtDate(x._date)}</span>${x.best != null ? `<span class="sep">·</span><span>best dish <span class="num">${fmtR(x.best)}</span></span>` : ""}</div></div>`).join("")}</div></div>` : ""}
+      <dl class="facts">
+        ${r.address ? `<div><dt>Address</dt><dd>${hl(r.address)}</dd></div>` : ""}
+        ${r.phone ? `<div><dt>Phone</dt><dd class="num">${esc(r.phone)}</dd></div>` : ""}
+        <div><dt>Current status</dt><dd>${statusLine}${r.gname ? `<div class="note">Listed on Google as “${esc(r.gname)}”${r.gtype ? `, ${esc(r.gtype)}` : ""}</div>` : ""}</dd></div>
+      </dl>
+      <div class="links">
+        <a class="yt" href="${ytUrl(r.v)}" target="_blank" rel="noopener">Watch on YouTube</a>
+        ${r.maps ? `<a href="${esc(r.maps)}" target="_blank" rel="noopener">Map link from video</a>` : ""}
+        ${r.gmaps ? `<a href="${esc(r.gmaps)}" target="_blank" rel="noopener">Google Maps</a>` : ""}
+        ${r.osm ? `<a href="${esc(r.osm)}" target="_blank" rel="noopener">OpenStreetMap</a>` : (r.lat ? `<a href="https://www.openstreetmap.org/?mlat=${r.lat}&mlon=${r.lng}#map=18/${r.lat}/${r.lng}" target="_blank" rel="noopener">OpenStreetMap</a>` : "")}
+      </div>
+    </div>
+  </div>`;
+}
+
+function dishRows(list) {
+  const [k, dir] = state.dsort;
+  const get = { n: (d) => d.n.toLowerCase(), r: (d) => d.r ?? -1, e: (d) => (d.r_.name || "").toLowerCase(), c: (d) => d.r_.city || "", d: (d) => d.r_._date };
+  list.sort((a, b) => { const x = get[k](a), y = get[k](b); return (x < y ? -1 : x > y ? 1 : 0) * dir || (b.r ?? 0) - (a.r ?? 0); });
+  const th = (key, label, cls = "") => `<th class="${cls}" data-dsort="${key}" aria-sort="${k === key ? (dir > 0 ? "ascending" : "descending") : "none"}">${label}</th>`;
+  return `<div class="tablewrap"><table class="grid"><thead><tr>${th("r", "Rating", "r")}${th("n", "Dish")}<th>Price</th>${th("e", "Eatery")}${th("c", "City")}${th("d", "Episode")}</tr></thead><tbody>
+    ${list.slice(0, state.limit * 3).map((d) => `<tr>
+      <td class="r">${score(d.r)}</td>
+      <td><b>${hl(d.n)}</b>${d.t ? `<div class="note" style="color:var(--ink-2);font-size:13px;max-width:44ch">${hl(d.t.length > 160 ? d.t.slice(0, 160) + "…" : d.t)}</div>` : ""}</td>
+      <td class="num" style="font-size:13px;color:var(--ink-2);max-width:22ch">${esc(d.p || "–")}</td>
+      <td><button class="lnk" data-goto="${d.r_.id}">${hl(d.r_.name || "Unnamed")}</button><div><span class="status st-${d.r_.status}" style="font-size:11px">${STATUS[d.r_.status]}</span></div></td>
+      <td>${esc(d.r_.city || "")}</td>
+      <td style="white-space:nowrap"><a href="${ytUrl(d.r_.v)}" target="_blank" rel="noopener">${fmtDate(d.r_._date)}</a></td>
+    </tr>`).join("")}</tbody></table></div>`;
+}
+
+function render() {
+  const rs = filtered();
+  const out = $("#out");
+  let total, shown;
+  if (state.view === "eat") {
+    rs.sort(cmp[state.sort]);
+    total = rs.length; shown = Math.min(total, state.limit);
+    out.innerHTML = total ? `<div class="list">${rs.slice(0, shown).map(eateryRow).join("")}</div>`
+      : `<div class="empty">No eateries match these filters. <button class="reset" data-reset>Clear filters</button></div>`;
+    $("#count").textContent = `${total.toLocaleString("en-IN")} eater${total === 1 ? "y" : "ies"}`;
+  } else {
+    const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const ds = rs.flatMap((r) => r.dishes.map((d) => ({ ...d, r_: r })))
+      .filter((d) => d.r == null || d.r >= state.minr)
+      .filter((d) => !terms.length || terms.every((t) => (d.n + " " + (d.t || "") + " " + d.r_._hay).toLowerCase().includes(t)));
+    total = ds.length; shown = Math.min(total, state.limit * 3);
+    out.innerHTML = total ? dishRows(ds) : `<div class="empty">No dishes match these filters. <button class="reset" data-reset>Clear filters</button></div>`;
+    $("#count").textContent = `${total.toLocaleString("en-IN")} dish${total === 1 ? "" : "es"}`;
+  }
+  $("#more-wrap").hidden = shown >= total;
+  $("#more").textContent = `Show more (${(total - shown).toLocaleString("en-IN")} left)`;
+}
+
+let t;
+$("#q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; state.limit = 40; render(); }, 120); });
+$("#status-pills").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-st]"); if (!b) return;
+  const k = b.dataset.st; state.status.has(k) ? state.status.delete(k) : state.status.add(k);
+  b.setAttribute("aria-pressed", state.status.has(k)); state.limit = 40; render();
+});
+$("#city").addEventListener("change", (e) => { state.city = e.target.value; state.limit = 40; render(); });
+$("#year").addEventListener("change", (e) => { state.year = e.target.value; state.limit = 40; render(); });
+$("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+$("#rated").addEventListener("change", (e) => { state.rated = e.target.checked; state.limit = 40; render(); });
+$("#minr").addEventListener("input", (e) => { state.minr = +e.target.value; $("#minr-v").textContent = state.minr ? "≥ " + state.minr : "any"; state.limit = 40; render(); });
+$("#more").addEventListener("click", () => { state.limit += 40; render(); });
+function setView(v) {
+  state.view = v; state.limit = 40;
+  $("#tab-eat").setAttribute("aria-pressed", v === "eat"); $("#tab-dish").setAttribute("aria-pressed", v === "dish");
+  $("#sort").hidden = v !== "eat"; render();
+}
+$("#tab-eat").addEventListener("click", () => setView("eat"));
+$("#tab-dish").addEventListener("click", () => setView("dish"));
+function reset() {
+  Object.assign(state, { q: "", status: new Set(), city: "", year: "", minr: 0, rated: true, limit: 40 });
+  $("#q").value = ""; $("#city").value = ""; $("#year").value = ""; $("#minr").value = 0; $("#minr-v").textContent = "any"; $("#rated").checked = true;
+  document.querySelectorAll("[data-st]").forEach((b) => b.setAttribute("aria-pressed", "false"));
+  render();
+}
+$("#reset").addEventListener("click", reset);
+$("#out").addEventListener("click", (e) => {
+  if (e.target.closest("[data-reset]")) return reset();
+  const m = e.target.closest("[data-more]");
+  if (m) { const s = m.previousElementSibling; s.classList.toggle("clip"); m.textContent = s.classList.contains("clip") ? "Read all" : "Show less"; return; }
+  const th = e.target.closest("[data-dsort]");
+  if (th) { const k = th.dataset.dsort; state.dsort = [k, state.dsort[0] === k ? -state.dsort[1] : (k === "r" || k === "d" ? -1 : 1)]; render(); return; }
+  const g = e.target.closest("[data-goto]");
+  if (g) {
+    const r = R.find((x) => x.id === g.dataset.goto);
+    reset(); state.q = r.name || ""; $("#q").value = state.q; setView("eat");
+    const el = document.querySelector(`[data-id="${r.id}"]`); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); }
+  }
+});
+$("#out").addEventListener("toggle", (e) => {
+  const d = e.target; if (!d.matches?.("details.eat") || !d.open || d.querySelector(".body")) return;
+  d.insertAdjacentHTML("beforeend", eateryBody(R.find((x) => x.id === d.dataset.id)));
+}, true);
+
+initControls();
+render();
+</script>

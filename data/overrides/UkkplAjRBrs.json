@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "64 Mutton Pulav",
+      "address": "961/12, 7th A Main Rd, Sector A, Yelahanka Satellite Town, Yelahanka New Town, Bengaluru, Karnataka 560064",
+      "phone": "+91 95913 20220",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/5nqpA565mYdUyF6L6",
+      "dishes": [
+        {"name": "Chicken Pepper Dry", "rating": 8, "price": "Rs. 150", "notes": null},
+        {"name": "Chicken Amaravati", "rating": 8, "price": "Rs. 150", "notes": null},
+        {"name": "Chicken Pulav", "rating": 8, "price": "Rs. 140", "notes": null},
+        {"name": "Mutton Pulav", "rating": 8.7, "price": "Rs. 260", "notes": null},
+        {"name": "Mutton Fry", "rating": 7, "price": "Rs. 250", "notes": null}
+      ]
+    }
+  ]
+}

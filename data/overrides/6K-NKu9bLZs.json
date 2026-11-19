@@ -1,0 +1,20 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Babusingh’s Thakur Pedha",
+      "address": "Thakur's Building, Near Ram Mandir, Line Bazaar, Dharwad, Karnataka 580001",
+      "phone": "+91 98455 76180/ 95916 06537",
+      "city": "Dharwad",
+      "maps_link": "https://goo.gl/maps/HRk616KvrVCo5bar9",
+      "dishes": [
+        {
+          "name": "Dharwad Pedha",
+          "rating": 10,
+          "price": "Rs. 460 (usd 6.2) per kilo",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

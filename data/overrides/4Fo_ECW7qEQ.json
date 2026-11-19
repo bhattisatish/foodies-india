@@ -1,0 +1,68 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Cuisine Papera",
+      "address": null,
+      "phone": "+91 88846 67890",
+      "city": "Gonikoppal",
+      "maps_link": "https://maps.app.goo.gl/PA6CFkeR1EyvUMKo6",
+      "dishes": [
+        {
+          "name": "Adivasi Pork",
+          "rating": 9,
+          "price": "Rs. 425",
+          "notes": null
+        },
+        {
+          "name": "Jackfruit Fry",
+          "rating": 8,
+          "price": "Rs. 240",
+          "notes": null
+        },
+        {
+          "name": "Colocasia Curry",
+          "rating": 8,
+          "price": "Rs. 250",
+          "notes": null
+        },
+        {
+          "name": "Smoked Pork (Onak Erachi) Curry",
+          "rating": 10,
+          "price": "Rs. 415",
+          "notes": null
+        },
+        {
+          "name": "Bamboo Pork Fry",
+          "rating": 9,
+          "price": "Rs. 440",
+          "notes": null
+        },
+        {
+          "name": "Fire Pork",
+          "rating": 7.5,
+          "price": "Rs. 440",
+          "notes": null
+        },
+        {
+          "name": "Pork Churmuri",
+          "rating": 9,
+          "price": "Rs. 320",
+          "notes": null
+        },
+        {
+          "name": "Mango Curry",
+          "rating": 10,
+          "price": "Rs. 300",
+          "notes": null
+        },
+        {
+          "name": "Coffee souffle",
+          "rating": 8,
+          "price": "Rs. 130",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

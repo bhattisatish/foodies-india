@@ -1,0 +1,26 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Dhasa Karma",
+      "address": "6765+985, J Village, TRL Settlement, Kurubarahosahalli, Karnataka 571105",
+      "phone": null,
+      "city": "Kurubarahosahalli",
+      "maps_link": "https://maps.app.goo.gl/2kKTEx2BxXeuxTQe9",
+      "dishes": [
+        {"name": "Chicken Thukpa", "rating": 7.5, "price": null, "notes": null},
+        {"name": "Chicken Chowmein", "rating": 8, "price": null, "notes": null}
+      ]
+    },
+    {
+      "name": "Thupten",
+      "address": "6765+R75, Kurubarahosahalli, Karnataka 571105",
+      "phone": null,
+      "city": "Kurubarahosahalli",
+      "maps_link": "https://maps.app.goo.gl/6R2gMa9y1TJkFjPg7",
+      "dishes": [
+        {"name": "Buff Momos", "rating": 10, "price": "Rs. 100", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Gayathri Tiffin Room (GTR)",
+      "address": "2954, 1, NS Road, near Ramachandra Agrahara, Chamundipuram, Ramachandra Agrahara, Mysuru, Karnataka 570004",
+      "phone": null,
+      "city": "Mysuru",
+      "maps_link": "https://goo.gl/maps/mfDuLkdpsn36gzPk8",
+      "dishes": [
+        {"name": "GTR masala dosa", "rating": 8.5, "price": "Rs. 45", "notes": "a delightful crunchy dosa with a soft interior. has a nice buttery flavour. the potatoes are soft, creamy and have a generous amount of onion and fresh coriander for that sprightly freshness. the dosa itself is quite thick. served with a fresh spicy chutney."},
+        {"name": "idli", "rating": 8.5, "price": "Rs. 30", "notes": "the idli has a grainy texture and a mildly vegetal flavour that suggests it may have been steamed in a leaf. the spicy chutney has the fresh flavour of coconut and body from the ground lentils. the sambar has a gentle sweetness typical of a south canara sambar."},
+        {"name": "green dosa", "rating": 7.5, "price": "Rs. 50", "notes": "the heavy texture and thickness is reminiscent of an uthappam. nicely roasted at the bottom. served with a tasty vegetable saagu and a spicy chutney to lift all the flavours. there’s a mild lingering flavour of dill."},
+        {"name": "open butter masala dosa", "rating": 9, "price": "Rs. 52", "notes": "slightly thick, well-roasted dosa. the podi has a hint of sweetness and a bit of spice that is mellowed out by the butter. the palya is creamy and soft. the chutney helps lift the flavours of everything on the plate."},
+        {"name": "Uppitu", "rating": 7.5, "price": null, "notes": "very gentle delicate flavour of tomato, fried lentils, and curry leaves. there’s the soft grainy texture of semolina with a hint of spice and onion for crunch."},
+        {"name": "kesari bath", "rating": 10, "price": "Chow chow bath price Rs. 50", "notes": "reminiscent of a badam halwa in terms of texture. silky, velvety with barely any graininess. restrained sweetness with the occasional gentle pop of raisins. the ghee makes it lush and seductively delicious. kesari bath at a whole new level! definitely one of the best I’ve tasted."},
+        {"name": "filter coffee", "rating": 8, "price": "Rs. 10", "notes": "nice and frothy on top. sort of coffee that makes you happy!"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Taj",
+      "address": "Indira Gandhi Rd, Joythinagar, Chikkamagaluru, Karnataka 577101",
+      "phone": "+91 94484 14550",
+      "city": "Chikkamagaluru",
+      "maps_link": "https://maps.app.goo.gl/VvE5tSEKFfeK1YAYA",
+      "dishes": [
+        {
+          "name": "Chicken Kabab",
+          "rating": 8.5,
+          "price": "Rs. 115",
+          "notes": null
+        },
+        {
+          "name": "Mutton Biryani",
+          "rating": 9,
+          "price": "Rs. 257",
+          "notes": null
+        },
+        {
+          "name": "Mutton Sukka",
+          "rating": 8,
+          "price": "Rs. 219",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "name": "Maharaja Restaurant",
+      "address": "Ground Floor, Galaxy Inn, Indira Gandhi Rd, opposite Giri lnn, Joythinagar, Chikkamagaluru, Karnataka 577101",
+      "phone": "+91 90089 26778",
+      "city": "Chikkamagaluru",
+      "maps_link": "https://maps.app.goo.gl/aMSpWUQXM24Cu6g59",
+      "dishes": [
+        {
+          "name": "Chicken Kabab",
+          "rating": 7,
+          "price": "Rs. 160",
+          "notes": null
+        },
+        {
+          "name": "Mutton Biryani",
+          "rating": 8,
+          "price": "Rs. 300",
+          "notes": null
+        },
+        {
+          "name": "Mutton Sukka",
+          "rating": 7.5,
+          "price": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "name": "Grand Maharaja Restaurant",
+      "address": "Taluk Office Road, Vijayapura, Chikkamagaluru, Karnataka 577101",
+      "phone": "+91 94498 04844",
+      "city": "Chikkamagaluru",
+      "maps_link": "https://maps.app.goo.gl/3Nr8Cwqad6tVMfvM7",
+      "dishes": [
+        {
+          "name": "Mutton Biryani",
+          "rating": 8.2,
+          "price": "Rs. 300",
+          "notes": null
+        },
+        {
+          "name": "Mutton Khaima",
+          "rating": 7,
+          "price": "Rs. 300",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

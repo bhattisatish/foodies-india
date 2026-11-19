@@ -1,0 +1,28 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "O. G. Variar & Sons Bakery",
+      "address": "(Main outlet), 68, 12th Main Road, 2nd Block Behind ESI Hospital, Opp. to Anjaneya Swamy Temple, Rajajinagar, Bengaluru, Karnataka 560010; (Branch outlet) 59th Cross, 20th Main, 5th Block, 1217, Chord Rd, Near Shiva Nagar Signal, Rajajinagar, Bengaluru, Karnataka 560010",
+      "phone": "+918023324808",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/e4cfp6SCjotuhANU7",
+      "dishes": [
+        {"name": "Regular bread", "rating": 8, "price": "Rs. 38", "notes": null},
+        {"name": "Whole wheat bread", "rating": 8, "price": "Rs. 40", "notes": null},
+        {"name": "Jaggery wheat bread", "rating": 9, "price": "Rs. 44", "notes": null},
+        {"name": "Khara bun", "rating": 7.5, "price": "Rs. 9", "notes": null},
+        {"name": "Palya bun", "rating": 10, "price": "Rs. 25", "notes": null},
+        {"name": "Veg Puff", "rating": 7.5, "price": "Rs. 18", "notes": null},
+        {"name": "Veg Toast", "rating": 8.5, "price": "Rs. 33", "notes": null},
+        {"name": "Jaggery wholewheat biscuit", "rating": 10, "price": "Rs. 110 for 200 gm", "notes": null},
+        {"name": "Green nippat", "rating": 8, "price": "Rs. 92 for 200 gm", "notes": null},
+        {"name": "Red nippat", "rating": 8, "price": "Rs. 92 for 200 gm", "notes": null},
+        {"name": "Eggless plum cake", "rating": 8, "price": "Rs. 320 for 200 gm", "notes": null},
+        {"name": "Rum soaked Christmas plum cake", "rating": 8, "price": "Rs. 240 for 200 gm", "notes": null},
+        {"name": "Apple cake", "rating": 7, "price": "Rs. 20 per piece", "notes": null},
+        {"name": "Coconut biscuit", "rating": 10, "price": "Rs. 92 for 200 gm", "notes": null}
+      ]
+    }
+  ]
+}

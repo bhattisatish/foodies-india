@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Sri Venkateshwara Sweetmeat Stall",
+      "address": "181, Balepete Main Rd, near Upparpet Police Station, Balepete, Chickpet, Bengaluru, Karnataka 560053 (Malleshwaram store: Sampige Road 46/1-6, 2nd Main Road next to lalitha jewels, Malleshwara, Bengaluru, Karnataka 560003)",
+      "phone": "+91 80 4151 1957",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/3ytRp2cd2Tpr6hfL9",
+      "dishes": [
+        {"name": "Dumrot", "rating": 9.5, "price": "Rs. 660 (usd 8.9) per kilo", "notes": null},
+        {"name": "Averebele Mixture", "rating": 9, "price": "Rs. 800 (usd 10.7) per kilo", "notes": null},
+        {"name": "Mysore Pak", "rating": 10, "price": "Rs. 800 (usd 10.7) per kilo", "notes": null},
+        {"name": "South Indian Khaara Mixture", "rating": 8, "price": "Rs. 460 (usd 6.2) per kilo", "notes": null},
+        {"name": "Caramel Dry Fruits Gujiya", "rating": 8, "price": "Rs. 960 (usd 12.9) per kilo", "notes": null}
+      ]
+    }
+  ]
+}

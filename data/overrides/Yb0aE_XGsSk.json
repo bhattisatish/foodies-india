@@ -1,0 +1,20 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Janatha Deluxe",
+      "address": "Shan Plaza Building, K.S. RAO Road, Mangaluru 575 001",
+      "phone": "+ 91 82424 26889",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/LXvoGiHfuRv9zjB47",
+      "dishes": [
+        {"name": "Sheera", "rating": 8, "price": "Rs 32", "notes": "Not too sweet and studded with the right amount of nuts and raisins! A great way to begin breakfast!"},
+        {"name": "Kashi Halwa", "rating": 9, "price": "Rs 32", "notes": "A rich, decadent dessert with the right touch of sweetness. Best way to make use of ash gourd!"},
+        {"name": "Kotige and Daali Tove", "rating": 9, "price": "Rs 30", "notes": "Fragrant cousin of the idli steamed in jackfruit leaves. Much coarser yet light, served with a daali tove or daal seasoned with coconut and local, spicy chillies."},
+        {"name": "Buns", "rating": 8, "price": "Rs 26", "notes": "Fluffy, airy texture! A dish exclusive to Mangalore!"},
+        {"name": "Neer Dosa with Coconut Bella", "rating": 10, "price": "Rs 36", "notes": "Light dosa, the perfect accompaniment to the coconut and jaggery! My childhood happy meal!"},
+        {"name": "Filter Coffee", "rating": 9, "price": "Rs 25", "notes": "A deliciously strong coffee buzz rounds off this breakfast meal."}
+      ]
+    }
+  ]
+}

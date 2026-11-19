@@ -1,0 +1,23 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Marybai’s",
+      "address": "17-7-412, Silva Cross Road, Valencia, Kankanady, Mangalore 575 002",
+      "phone": "+91 99457 36146",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/mPbLcFErANKmEi5Q9",
+      "dishes": [
+        {"name": "Boiled Rice and Pickle Meals", "rating": 7, "price": "Rs 40", "notes": "A nourishing, home cooked meal worth its price."},
+        {"name": "Sardine Fish Curry", "rating": 7, "price": null, "notes": "A curry with a tart edge, made with the humble boothai or sardine. Perfect when eaten with boiled rice."},
+        {"name": "Chicken Pepper", "rating": 9, "price": "Rs 70", "notes": "This dry preparation is loaded with coriander and pepper."},
+        {"name": "Pork Pepper", "rating": 10, "price": "Rs 80", "notes": "Fat has rendered down beautifully. meat is unctuous with a smokey flavour. A must-try here!"},
+        {"name": "Beef Bafat", "rating": 9, "price": "Rs 90", "notes": "The meat and masala sing in unison. Very unique in its style and preparation."},
+        {"name": "Pork Bafat", "rating": 10, "price": "Rs 80", "notes": "Pork heaven! The meat is well roasted in the bafat masala. Every bite is delicious!"},
+        {"name": "Mackerel Fry", "rating": 10, "price": "Rs 70", "notes": "Fleshy and coated with the perfect crust. Skin almost fried to a crisp."},
+        {"name": "Sardine Fry", "rating": 8, "price": "Rs 60", "notes": "Lightly battered, flavour of the sardine is prominent."},
+        {"name": "Moori Meen Fry", "rating": 7, "price": "Rs 70", "notes": "Pungent notes of the fish is balanced with a robustly spiced masala crumbing."}
+      ]
+    }
+  ]
+}

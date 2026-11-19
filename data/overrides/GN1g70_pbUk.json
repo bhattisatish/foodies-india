@@ -1,0 +1,119 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "MTR",
+      "address": "#14, Lal Bagh Main Rd, Doddamavalli, Sudhama Nagar, Bengaluru, Karnataka 560027",
+      "phone": "080 2222 0022",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/JfzrF2A9ypAUQCzr9",
+      "dishes": [
+        {
+          "name": "Masala Dosa",
+          "rating": 10,
+          "price": "Rs 86.",
+          "notes": "the quintessential triangular MTR masala dose served with a tuppa da batlu. Perfectly roasted crust that glistens, stuffed tempered mashed potatoes with a side of thick, spicy chutney.\nthis dosa is a ritual for many here and when you taste it you certainly understand why!"
+        },
+        {
+          "name": "Plain Dosa",
+          "rating": 8,
+          "price": "Rs 81.",
+          "notes": "this dose has a spicy green chutney smeared inside for that flavour burst in every bite. a simple dose done well."
+        }
+      ]
+    },
+    {
+      "name": "Hotel Janatha",
+      "address": "Plot No.26, Diagonal Road, Sajjan Rao Cir, Parvathipuram, Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560026",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": null,
+      "dishes": [
+        {
+          "name": "Khaali Dosa",
+          "rating": 6,
+          "price": "Rs 30.",
+          "notes": "called ‘khaali’ or ‘empty’ this dosa is served simply, with chutney on the side. the dosas are light and fluffy but definitely need the chutney to perk up its flavours."
+        },
+        {
+          "name": "Rava Dosa",
+          "rating": 8,
+          "price": "Rs 40.",
+          "notes": "a paper thin rava or semolina dosa studded with flecks of onion. a really tasty dosa. the saagu makes for the right accompaniment but this dosa doesn't need one!"
+        }
+      ]
+    },
+    {
+      "name": "New Modern Hotel",
+      "address": "143, Dr.A.N. Krishna Rao Road, Near Minerva circle, Vishweshwarapuram, Parvathipuram, Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560004",
+      "phone": "080 2661 2625",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/BgtqRBnPXYLDp6Hr5",
+      "dishes": [
+        {
+          "name": "Ghee Masala Dosa",
+          "rating": 8,
+          "price": "Rs 50.",
+          "notes": "crisp thin dosa with a very inviting lustre. you can taste the ghee in this one. The aloogadde palya is soft and mellow. the chutney and slightly sweet sambar with the dosa is a great combination."
+        },
+        {
+          "name": "Ragi Dosa",
+          "rating": 8,
+          "price": "Rs 20.",
+          "notes": "this dosa looks wholesome. can feel the weight of the ragi as you tear into it. the saagu, a medley of veggies with a tangy taste brings this slightly dry dosa to life."
+        }
+      ]
+    },
+    {
+      "name": "Vidyarthi Bhavan",
+      "address": "32, Gandhi Bazaar Main Road, Basavanagudi, Bangalore 560 004",
+      "phone": "+91 080 2667 7588",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/nFsBwv9yM6DoRwL69",
+      "dishes": [
+        {
+          "name": "Saagu Masala Dosa",
+          "rating": 9,
+          "price": "Rs 50.",
+          "notes": "this dosa is roasted perfectly with a crackly exterior and a soft interior. that slight tartness of the batter is present in every bite. the delicious saagu is a wholesome change from the typical potato stuffing."
+        },
+        {
+          "name": "Masala Dosa",
+          "rating": 10,
+          "price": "Rs 46.",
+          "notes": "a traditional masala dosa in every sense, served with chutney. the dosa is roasted to a nice deep brown crisp around the edges, yet soft and fluffy within. The flavourful potato palya is gently tempered."
+        }
+      ]
+    },
+    {
+      "name": "Davangere Benne Dose Hotel",
+      "address": "13, 32nd E Cross Road, 4th Block, Jayanagar, 4th T Block East, KV Layout, Jayanagar, Bengaluru, Karnataka 560011",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": null,
+      "dishes": [
+        {
+          "name": "Benne Dosa",
+          "rating": 9,
+          "price": "Rs 40.",
+          "notes": "this dosa makes you salivate. so buttery! the minimum seasoning in the white potato stuffing helps the buttery notes shine even further. a coarsely ground coconut chutney with flecks of chilli packs a fiery punch."
+        }
+      ]
+    },
+    {
+      "name": "Taaza Thindi",
+      "address": "1004, 26th Main Rd, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": "https://maps.google.com/?cid=6433592298080048138",
+      "dishes": [
+        {
+          "name": "Masala Dosa",
+          "rating": 7,
+          "price": "Rs 25.",
+          "notes": "light gold crust, with a soft potato mash stuffing. the batter is a little short on salt but the perfectly tempered chutney more than makes up for this. at Rs 25 this one’s a steal!"
+        }
+      ]
+    }
+  ]
+}

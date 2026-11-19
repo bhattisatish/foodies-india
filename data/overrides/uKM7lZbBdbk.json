@@ -1,0 +1,28 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "O. G. Variar & Sons Bakery",
+      "address": "(Main outlet) 68, 12th Main Road, 2nd Block Behind ESI Hospital, Opp. to Anjaneya Swamy Temple, Rajajinagar, Bengaluru, Karnataka 560010",
+      "phone": "+918023324808",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/e4cfp6SCjotuhANU7",
+      "dishes": [
+        {"name": "Salt & Sweet Biscuit", "rating": 7.5, "price": "Rs. 20 (usd 0.3) per 100gm", "notes": null},
+        {"name": "Milk Biscuit", "rating": 8.5, "price": "Rs. 28 (usd 0.4) per 100gm", "notes": null},
+        {"name": "Butter Biscuit", "rating": 9, "price": "Rs. 50 (usd 0.6) per 100gm", "notes": null},
+        {"name": "Cashew Biscuit", "rating": 10, "price": "Rs. 68 (usd 0.9) per 100gm", "notes": null},
+        {"name": "Bombay Salt Khari", "rating": 7, "price": "Rs. 23 (usd 0.3) per 100gm", "notes": null},
+        {"name": "Plain Puff", "rating": 8.5, "price": "Rs. 23 (usd 0.3) per 100gm", "notes": null},
+        {"name": "Varkey Biscuit", "rating": 6, "price": "Rs. 22 (usd 0.3) per 100gm", "notes": null},
+        {"name": "Rusk", "rating": 9, "price": "Rs. 22 (usd 0.3) per 100gm", "notes": null},
+        {"name": "Plain Sponge Cake", "rating": 8.5, "price": "Rs. 33 (usd 0.4) per 100gm", "notes": null},
+        {"name": "Fruit Cake", "rating": 10, "price": "Rs. 45 (usd 0.6) per 100gm", "notes": null},
+        {"name": "Honey Cake", "rating": 7, "price": "Rs. 42 (usd 0.5) per 100gm", "notes": null},
+        {"name": "Walnut Cake", "rating": 8, "price": "Rs. 180 (usd 2.3) per 100gm", "notes": null},
+        {"name": "Japanese Cake", "rating": 8, "price": "Rs. 24 per piece", "notes": null},
+        {"name": "Bombay Masala Khari", "rating": 8, "price": "Rs. 33 (usd 0.4) per 100gm", "notes": null}
+      ]
+    }
+  ]
+}

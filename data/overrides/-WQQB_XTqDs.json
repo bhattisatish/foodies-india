@@ -1,0 +1,50 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Sree Saravana Bhavan",
+      "address": "Vangli Towers National Highway 7, Avathanapatti 635 101",
+      "phone": "94437 66655",
+      "city": "Krishnagiri",
+      "maps_link": "https://maps.app.goo.gl/4bEbeBGCpeupr5ZXA",
+      "dishes": [
+        {
+          "name": "Idli Vada",
+          "rating": 10,
+          "price": "Rs 60.",
+          "notes": "Soft, almost-pillowy idlis served with an assortment of chutneys, leaving you spoilt for choice. Vadas are perfectly crunchy."
+        },
+        {
+          "name": "Pongal",
+          "rating": 8,
+          "price": "Rs 62.",
+          "notes": "Lightly spiced, mellow pongal that is delicately tempered with ghee and studded with cashews. The peppercorns help cut through the richness!"
+        },
+        {
+          "name": "Masala Dosa",
+          "rating": 9,
+          "price": "Rs 71.",
+          "notes": "A thin, crisp dosa, surprisingly light on oil! Each bite with the spiced mash potato is super satisfying!"
+        },
+        {
+          "name": "Podi dosa",
+          "rating": 7,
+          "price": "Rs 76.",
+          "notes": "You can taste the fire of the podi. This spirited condiment is a Tamil Nadu staple made with lentils, chillies and garlic."
+        },
+        {
+          "name": "Idiyappam",
+          "rating": 10,
+          "price": "Rs 55.",
+          "notes": "A simple dish but delicious! The steamed rice flour noodles are best when lapped up with the sweet coconut milk flavoured with cardamom."
+        },
+        {
+          "name": "Filter coffee",
+          "rating": 8,
+          "price": "Rs 25.",
+          "notes": "Dark, deep-roasted coffee topped with a frothy foam."
+        }
+      ]
+    }
+  ]
+}

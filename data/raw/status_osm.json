@@ -1,0 +1,1856 @@
+{
+ "https://goo.gl/maps/bZat92ZaSkeRCVyJA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/jX4YeivtBhozhtqX9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/78BKZtkbZtb1mZRV9": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/rhEktWnTVXjprXKM7": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/GmqsyKnwDCw78uZ37": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "bheema's|bheema's, 31, asha building, ground floor, church street, bengaluru, karnataka 560001; tell: 080 2558 7389": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/4bEbeBGCpeupr5ZXA": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/rxYTUqXhvZ6nWE727": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://share.google/BI3IgI4Gw4hYgGDA6": {
+  "match": {
+   "osm_url": "https://www.openstreetmap.org/node/3820249094",
+   "name": "Tandoor",
+   "closed": false,
+   "cuisine": null,
+   "opening_hours": null,
+   "name_similarity": 1.0
+  }
+ },
+ "https://goo.gl/maps/N8rjbD3qRNwwdu8x8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/3sKkHUEFtfT8ENzr7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/4Txh8NEFvbZpCdDC9": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/k2pQw9UHzsXtZZus7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/BAFyc48jaxkmqsQm8": {
+  "match": null
+ },
+ "https://goo.gl/maps/QiNXwKLTXDZAp8EL8": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/nZj1PS668jNfbLpA7": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/uGgQNLPSh1rmvGqY7": {
+  "match": null
+ },
+ "https://maps.app.goo.gl/q8a4caGWL1x4FNk96": {
+  "match": null
+ },
+ "https://maps.app.goo.gl/8Txm7yqFt3JX81469": {
+  "match": null
+ },
+ "https://maps.app.goo.gl/nXbc6k2vqUWpr2xu7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ZKwgWhNU4d4ZpN6z7": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/brB2pVcgY9bEYK9g7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/hQ6YjgBzABFXoGc19": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/gGpWUkmeegS8HqR58": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MP6SFE6Q9pgZa6P1A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/PAi5DBWjWtuMZb1Q7": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/SQmMRPNsywkekViK7": {
+  "match": null
+ },
+ "https://maps.app.goo.gl/oi7WNXUHJiF3vCf88": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/JLGgTcL8MC5Pfs7L9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/6LTiAAAZs9RiRcRd9": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/eZTyA6wS7JHdaPA57": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/iNVVs7cVHmuxZ6pYA": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/EsTX6eJWZEWSUYFU8": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/T4bTcukzDFHPCTFL6": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/3rUEaAddxYz5c8J78": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/9p78ukgvkyE1BPXFA": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/tKhbVWrmJ1eGmfXS8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/iJQuYJofkKe73RZm6": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/MLUedReNdrwASRU6A": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/eBQuLaQQB71xLRa3A": {
+  "match": null
+ },
+ "https://maps.app.goo.gl/FMPKnXtpkiSqwHRPA": {
+  "match": {
+   "osm_url": "https://www.openstreetmap.org/node/9540152717",
+   "name": "Phed Mark",
+   "closed": false,
+   "cuisine": "thai",
+   "opening_hours": "Mo-Th 10:00-19:00",
+   "name_similarity": 1.0
+  }
+ },
+ "https://goo.gl/maps/qW1VdNwbUY5WEanD8": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/wyn3Eai5PAu5f5wc8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ZR2JEN4VugXHL6gB9": {
+  "error": "The read operation timed out"
+ },
+ "https://goo.gl/maps/7ERXcvWWdjiEN8DE7": {
+  "match": null
+ },
+ "https://goo.gl/maps/kmLtQok9F1mMZgPeA": {
+  "match": {
+   "osm_url": "https://www.openstreetmap.org/node/12092210624",
+   "name": "Malleshwaram Dose Corner",
+   "closed": false,
+   "cuisine": "regional",
+   "opening_hours": null,
+   "name_similarity": 1.0
+  }
+ },
+ "https://goo.gl/maps/nCjkfFPM6U3gQjrG9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.co/kgs/bgEY62T": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/uZPcLiNA6mXapqAX9": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://g.page/eatrepeatsv": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/ZbhcAim19iy7b2Yz8": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://maps.app.goo.gl/NtsKYRsWHKu7L3Wr5": {
+  "match": null
+ },
+ "https://g.page/cafe-ritz-restaurant-bar": {
+  "error": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+ },
+ "https://goo.gl/maps/mZqgz8ZNB4C8e5s38": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ZSBuJKVWkFXTjFp48": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/gNrD64hvrJk3SiPZ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/LtUdg2h6yGUhmWS47": {
+  "match": null
+ },
+ "https://maps.app.goo.gl/44crqhUcfLi9AZnU8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/GF1UawDxiLD58dfi9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/TPk5kCu2VQJGRu1T9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/PA6CFkeR1EyvUMKo6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/brxwTRo7GjvqfpkD8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kqUtDU14PkpJV4gT6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/y1xbkHvghHSDAgbW9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/hEELRpRd79nxk9Ym8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.co/kgs/jPj4N1": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.co/kgs/a8noLL": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/5Y3WzreC4vc5KSwS7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7Rnb6i1oxrWsC4Pc6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/9L4PfArmtL7QUHjh9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/rN6vZH8n1DEMy9Aw7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/MKzap7EGTdFFAUsx5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/SNrNDwCBdLnTaXNSA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/YohtprzBHRedfDiz5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/3boRN1VsEHACUknz7": {
+  "error": "The read operation timed out"
+ },
+ "https://goo.gl/maps/4jqz2BXnPG8564f1A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/p5y2cUVxQKviYHjs7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/SduK1UJF8oNF9a2h7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/QqQUpR1k9Da6mHPG8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?q=11.785901,78.208954": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?q=11.785557,78.208794": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?q=11.784240,78.208786": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ESy1xm7GejcyQaVP7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/TQphTrun1to6tRoJ6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/546tf138essAZYnT7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/HRk616KvrVCo5bar9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/FRZedi1Dkt6SgysV6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/drniqhNsHUKxVvws5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/nbAk8UeeQcvzUvo2A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Rn7PuaCxfa68WGjc9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/LJaEJYFWiiRrAFfR9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/WD7TiRSceT7kt3Av8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/wcBHGEKmcYkPaHXw7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/rw42coziVGwmNr1P9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/5bcyGF2Xys5U8cJH6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/dDZxBkhMEf2CQvE1A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/b7QC4RL4JC3UmHnM9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/1MeEf1dCZgiNGgJMA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/gYhpSmnoPvXAjscB7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/CCsHPuxmF7rwBop77": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/QFTcmrGrtmBPtYyq7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/NUtz7mhFXwxiEDLB6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/qBxBfr87jBcDwNNh9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/VbXaH3YhjjycVCsT6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/HpzA6KDEV4obSgBy6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/mu6zemKwUNHkRu3N9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/gaDweeSNAwpedmtH6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/e3D1qttrJnSAyARG9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/NiyaazPbroad": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/9B5WVCCyw9Q2SexQ7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Xwoj4AHwzbtSVEDi8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/S5eeCLyxjpd2CLXG6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/9sxtTmoz5dBg47oP7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/ebony-restaurant": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/7BsHd7psfbHtcnoN6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/xLgCJ": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MEjL2L9G3xp6WNHA6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/tLwaoLXjEwSysQAa7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/gvDh2CsGiLpzRQXa9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7BfdSDb4pKBCkNAg7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/xcrZ1xpCUaMxDBZS7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/tt3Dr2eupH6TA62C7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/j9VPJPeqs7m6hVot8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/LFd5HgUE37J76oPn8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/z1UcwjWEUyckM3S56": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/Koknikanteen": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/BarNJ8jbK1MsDpqPA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/TU3mnefgqw2mgKW58": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/48tg1bR4n3swbzGXA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/JxBsqNtjYG3xwkro7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/8FbsPNfmREvaYYLw5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/suj7zrhPWC7YRzXG6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/TheTamaraCoorg": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/5MSfxPFvoJb3HSjS9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?cid=10685406578336381720": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?cid=17775535769190595591": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/cW3ZGGQD7BRGCuzY9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/1PVSb5ciLvn6EVqQ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/LLzVZDKGAPpt5AD37": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/kappa-chakka-kandhari": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/17uceyNhpZwEVbY1A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/bDxUedn1YQe6xUzUA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/jP638xbjdGBY55EUA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/NH1dg3CQy6DiTKZX9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/8gqk8SRACsxzcid3A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/nFsBwv9yM6DoRwL69": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/bfnQX3LQaacutz5h7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/1HWj4j3Bf5vspy3H7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/BGiyFiR9qPqM1ECg9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.co/kgs/BDnpXVd": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/jNrXtA7UcDELR4fm9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Mfcwwje694kJvdYeA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/AaSLzmGpeZBbfdVk7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/2oD6n1FBwKXp4mUS8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/GDP8Eig9UKbMJbvu6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/VGXn94FDpbJ7jvh6A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/n51JyEx7ToYTmUrD8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/4XysD3ajiwJSnP2U7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/bannurmilitaryhotel": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/n6zmWZre9cHaMB9a9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "chalukya samrat|chalukya samrat, 459 30, 30th cross rd, 4th block, jayanagar, bengaluru, karnataka 560011": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/aH7rvnS5itWGF2dy6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/sTKJ51aP2xvXQNJb7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/the-paul-bangalore": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/cdMGLk1GaGQbT1xc6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/58xxqtQcbUPBFkxD6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/WJgJtWuWEDdyosFn8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/8gr562rXvGjHnj539": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ZXSJPH3qU6EyuDFQ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/p3fQUFSMKVAEikUn6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ra49sBc988skViHK9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/SdC6L4j4SNDiEZiQ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/TSnUKEotQmFHUwGXA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/D75HLQzFVW6VBtgz9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/UmocA3sFZTh5rE8j8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7nW69goggKE6sSgw7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/sSEHEN17cjxtbBZg6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/SUKqgefRKSaaExoF9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/DqTKj1TrcZ3VrTsb7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MkCjA8aB2H1h8Sz68": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/8oGnpMnwE2odcMud7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/drGr1NU81M2YDwHZ8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/3bs23ctnKkEYpMHQ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/UftaR7KMjj8LNhQt5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/punjabi-pure-veg-resturant": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/VdU8WWfVZ3x7UBzXA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/RXnr2PMSoCrebrJG9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/9t1dDAxJVj64Mmm46": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/3gNsnCMSfY5MAqj78": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/vRNuxoSXbiT5LrHt6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/8dGN6kdmmUjczSnX6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/GNr8dbNQKZrx8RPX9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/WfFVf4Aes2P5RXXRA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zgpBRi6TMHAAKJ8r8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ADVMK6xCknKsqyu87": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7AAg3mHTrMbPf2da9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5gv3cSufdZupmw5M7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/FDGhRkUfjiwtoXCB7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/hNBCe17by9FWSWGNA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/NwHYhKqAysHCFd8o9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/JfzrF2A9ypAUQCzr9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "hotel janatha|plot no.26, diagonal road, sajjan rao cir, parvathipuram, vishweshwarapura, basavanagudi, bengaluru, karnataka 560026": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/BgtqRBnPXYLDp6Hr5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "davangere benne dose hotel|13, 32nd e cross road, 4th block, jayanagar, 4th t block east, kv layout, jayanagar, bengaluru, karnataka 560011": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?cid=6433592298080048138": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/4cMCR8exC9pSfFeP9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/9wKXKhqfbARPy9xF7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/qfc2xZJzUxVXHabB7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/hKeCU6r9zQptJhad9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/mNoqcdBzvVnGBDFq7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/jagli-tindi": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/uVniz9Ck4qsK7qpD8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/eiGnxVLGzsHnfNnk8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/oCqCYfsFaw8ZVFxP6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/jVtHjefeVnfdMg4x6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?cid=15124941535665655280": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/nKJX2N5gHV2RxAgT7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Bm1j88CCu18jz33U9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/rVZwz3yXvFp7qDvv5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/malgudi-mylari-mane": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/RMEFbwLCDFKVhrbp6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/fbQADsEGDARxsg7y5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/1vVixUSGrfZ2o4RR8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Ez44RS39DBViUas6A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/9Bn528LKAHCqPbZcA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/RiQqQbUFYHCTU3oh6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/2GtbNmjb64a73joK9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/rqs7viqM43fuDndeA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/xTuniMbPdWAP8Jxc8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Q9xqUpkmDyrqtcS27": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/VvE5tSEKFfeK1YAYA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/aMSpWUQXM24Cu6g59": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/3Nr8Cwqad6tVMfvM7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/1JCnP9oEDZtvNbtbA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/TqbBP9ehHDe4smaV6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/uomXAuRpAYo2oi447": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Na6x3LTDZMsgpRAv6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/CSqwToQhZhJSoMCa7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/KSt4vSZHL2JUV4wd6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/r23WnvqBMhXfYvnt8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ouWve6HQB7t4YV4v8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5x4j7w29Yn5erihaA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/cyoTvBHVPGSJJ7he9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/XZwEiCeuvy69ysv49": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/FyGGL4ZytEQpYw5y9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/AVgXY6bCYwqyXD2w7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/yiV2cW3wQy3RPDdE9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/FcS3epVuPyRpSysX6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/2sMbSq8kXEiVMwwF6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/vijay-kitchen": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/1LYYxaLkKHF3QqnG7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/AAxv3KncDwbV9Tie9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Vjjs9wu3dWfuxMGLA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/8A5Es3pz8EtyfpKJ6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/jwUKd1Z1qLnMw4pa8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/gTh72ewM1VSkHQKY9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kxwEYhMpRBDNZYNo7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/4ShsEPMHdoCF8ozP7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/cPJQWVaGVcHF2DYp7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Pi6K3Emffokpip9QA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/bhatti-village-family-bar-rest": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/boZgDF7EWCiF7jZc7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/oQkryjrqH9DBV9rF8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/iWJx7MCjucNvpCUX7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/GcVv3J8dBmkfZR4V6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/CZSoXrr3EiKgcjkf6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/JitVpDxCeZoekXPV8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/d4TghiDftbR74JXh6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/S6mKCLe5Y5uGq94u5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/uf662DYcJkU6rkqV8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Q7XjR5wdmMGNsUas8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/vnYV9zJaU2WBgPYT9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/LzMQgsjySnPaw3Cg9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/EatRaja": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/VafjVMGMZMaDEg6TA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/T1hSay2KQsL9YzPv7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/nYCRMBtPbEJBmZc66": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/pihspt9oy9EedQiM6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/KmXa9EMm9QLi2xgz6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/LCQaebJi122t97mT6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/HrHGUeiUjeRypL8N7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/v5us9dKGSPJpYwL98": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/i6yQpjz5TRmiAqyr8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/6LuqSMK8sGQMtv8M7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/13A4merVZoUN9LJp6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ghCnGDwNiQXjFFwT7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?q=12.981625,77.533104": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/pwrryLbuUCG33Mnk7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/vnbeeqCi9Q8KhSPS6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Qtsqeh5WZetLySWFA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MqevGPUy545JzBV6A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/BW3bZTaDnqZ6HHrX9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/mvvkuqfdYxsCjD8t9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/k3BkbUi2VyKVCLQQA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/nPqfdGkCHfdx8k8m6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/K8WGg6JiBgSeZ43K7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/necAJ9CJNCVi1VHs7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/EkAwzWS3WuRrrJgg9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/oWc6tRDjuCtFz8Ek7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/mmN3yXnMhG1GesJ97": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/yAVBZrdm1aWMV8VU8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Fk6wWYRuefqdQ4Si8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/new-govindarao-hotel-main-branch": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/2X6idFktNJv8D4CW8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/xFr8CZsVikPgc1CB9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/RGrvpafSSBhP3xrXA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/9DLhEGH91svQpPWc6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/KtpW6skDt9ajKQGU7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/SnYMdZxffESet9gG9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/EKt3WDHiJPP9bpfe9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7tR4BBYWUQEFksKW7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Ms7FEJT1Ppb4sPYu6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/oBjcZq6PV5GyqUN76": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/8je6qEzRdUHCscVDA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/DpSV5Lt9tWYfZsDZ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/hC7PQGL5UYXvg2QM8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/J3iC4RTin5VDpTMH6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/TGvQ1FPza4xkH5Rg7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/brittosgoa": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/eVDyZGfVV4RfTpELA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/CmCEQq2G1MBfZtpf9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/7TpXGk21gHDMfU9M8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/juaSDpVbdQvjvp4w9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zLXSkfzQ4YBSQkj38": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/TheLightHouseBengaluru": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zivXMjHrDUWRSKQ6A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/76eVHEjKFU5y4UWu8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/LfTp7fxXZrzvqDiUA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/deBdrPPTQVbHkD4u7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/EfSxRJfSabJ6HmU58": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/gGSmVCU9w5efBReT8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/E44GiLwwTHCefB7Q7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/FZS1KHF2X4oNWeiH6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/mangalorepearlblr": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Kk9bs5mQuoRwDAJw6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/kE8t9AvFNY7udeAZ6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/dz9DrHtVgMo5rR3a8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/xqwjrMmLnYZCM9Ct8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/xEN7UUzEpMJmLW9aA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/jwHv5EJyQq3HiGXu6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/d2e8P7iiq8V5a4ab9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/24YwTcG8qpEhM15FA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/bmQZhssqCMeUBtRa6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/6o9TV3oVJBrAym5z9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Qpb4QRnUeYVBwDnn9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/NCSNEPUTF38z9euG9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MiZJra7kB5r3dEBP8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/iVdwvVCgCRZN2ZYMA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/mD3stFwkicgbrXkn9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/RcAoi1CJ34Mc4cNk8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/REfXnCoXhna7oYYj7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/eeprqHtoRdmQo1zo6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/SandeepsRosomelette": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/OnlyFish": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/dW83X6GEd6MpZsKe6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/TX4jZjG5GqGp2xdc8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/5nqpA565mYdUyF6L6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/FhvEuP311LwJ3ocv8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/QkWt5DDB5a4imsb46": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/28DiS1pJYju9nvuHA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5xp4LbMu7pGtFYyJ8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/SXD4CH6gXisPsJPDA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/gCEmNjr17g4HSKMw7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/m7b1WNCoUWszi7Rg6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/BmbYQZKAQuyuvo3Z8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/yTntaCuwB9quZJEN9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/85G63S8DVaTpbtn8A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/F6cVrfeeLFrqcy4Q9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/eZxkjKXLwnYnJ7qV9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/2kKTEx2BxXeuxTQe9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/6R2gMa9y1TJkFjPg7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5yhYtRycMc8qMWHPA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/CjxFRvYzXJjdpzKx6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.co/kgs/zyuBm9z": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/vxC9cR7qdsgdsvb96": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/7oR5awP4bPCjxFt19": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7f9oEfRekT8z3XvB6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/NW2bDgb1ikSyeec79": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/UjnP9Kxfhzm3ri4e9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "naviluna artisan chocolate|": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/TheOberoiBengaluru": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/FoGkoKUNzEVXqpd28": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/BQ3BHchm4BwiQFHS6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5wakkv3RBMgKXDb29": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/CJfE4ViJuFEGAk2a8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/UVjUhU6qW44ZycHAA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/exShmuxjT6EZisK49": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/kothanur-kitchen": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/cuhbbfYPb7zNJnLb6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/7Mra39VE7Jf7Rvj97": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/B2iEuEAF2eCY56pN8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/oY9jhervYD82c4qf8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/qR9ALXXmRBrGSbYe6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/eyJ7E26hKvmKhqji6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/NGmJNXkvog8wrHLK8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/hdJWku2LcF4TGLcBA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/2AR4518mGf72T7RDA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/qS8RE3mKTaqKQFwM7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.google.com/?cid=12853698143630628717": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/NoVFKn28eRSzFfM38": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/j6eNMDScDi2i3wub9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/LXvoGiHfuRv9zjB47": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/HsSMjyDgWpTHSmag9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Ucjbpq6GPErz2Bdu6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/KTAYZu8LMrw6mhqRA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/ThePumpHouseBengaluru": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/6MWemSVnKP6iwG5U8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "charminar kabab paradise|": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "savera tea stall|": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "na|na": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/GZt6GDjxZURjNCmq6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/xSH7gqxd1ywLjpiB7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/33VpBR2fQf8hFHv87": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/SrNc6V99rbrMPZXv5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Jmp6zZhNqb9pnzJs8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/iteU7UmSF12AR7kF6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/WgoSiwoNf6DSqN557": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/JGzMNmZ21r6gXD4d9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/r7fbD3fqxdqBM2Tx9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/gdYFPPV7in9mVuVq9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/BFz4e2VgkmttNRFu8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/3wbAvtV5H1Uew39w9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ncojxUtQHJs1scor6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Z5qySdemiDMv6qL96": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5YtWg6YcWJpMwRUc6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/cWa1KURs9zBMn9mt7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/G8624ZR5EH4g5HMr6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/pSEJ62FTS4BYnHTs6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Dp4KWtwSgZrL6jWZ8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/9b1RFJKN6ecKuboU9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/8qBWhiaGnjLBPrW67": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/91b8ZzrMvW49tas6A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/3ytRp2cd2Tpr6hfL9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/9RJtanyLtvwPXRE37": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/GFumXpewuFDYcrpM6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5pKTUKC9jzFMJMvXA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/HLZLPHf3giwwCV2j9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/D5x3kFQxaGT5yMB7A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/X7CRH18xGjXZ1Xp3A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/vBTfTL7XUz2DKDeU9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/jhmd5dQw1mMzbTnU8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/QnyKk8aSHBvmqvcK7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ufXbWexTE2wEo1Ct7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MmTEGhLG21ncU6Lw5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/HrmPFphqj7mWhSjn7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Mirjwtcwj1zFizEM6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/tF7yLPpxe1uw6vTC7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/hmbwNq4oydb7Nf9W8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/z7PBt42J25rBgT4K9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/yTMfQKW3SrZSyFom8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/V7zLk2TzZvyUYAeM7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/vYJT2scwJHELYyTk7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/Pwu2EkJbnj59r3wV8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/wjg9HzcEmmcnD2Y96": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/YHQvkovacbfiM8Lw8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/D38mHS1jxXUkogWV7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/cafe-bhonsle---panjim": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ncGgfiGKARrgGBpcA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/DLEdQ8Y4fKB6zYzq7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/e4voDdkbLHrnzpaW7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5mv6AMGtzy76voSS6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/s93eS1YseBT6Sdoy7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/bWzNT69HmjpWp85y8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/NaidusChats": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/LUzZyTxcG3Mbwf9RA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kfv5seio9Tp5YvJb8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/izWCtN6BYzvEtLSj8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/fzzF5WaSswi8wbCRA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ZtUjQh1P2AwqVfb98": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/bUvJfErtmakfozFe7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ppE2Pvju9zW368W47": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/4mG32SJjtM9vp8bZ6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/SfpzaVZjb15yzGCY7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/iskconhighertaste": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/wxegHTk4hoz8ubF46": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://share.google/P0v28yjil5tryKXfX": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/9QdB5XMgQ45CYw8p8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/YEA7v5D3nxKAf9i5A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/FSeTbqcG3yVXFoU28": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/R8ooXuPdR6N4czWz9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/m9jKCR5SHWC58SwDA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zVEViX4E9qX8ETxRA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/8Skp8Xf1SKs8VkXb7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/eeJe5LHif9Tv1XHN9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "s g rao military hotel|s g rao military hotel, 221, police rd, ranasinghpete, sultanpete, bengaluru 560 053; tel + 91 80 4223 0065": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kqfWPyHB7dycvZbi6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ue6vNnDDgiRnnZhx5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/THITWC": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zrCuARY8qXzBJM4q6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/uKGRoe6u3h8SNZ1J7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/the-vintage-homestay": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Xp2RrF6B5FCmoM389": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/tjwFoqf6Lfi9hAW57": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/tDwSbWxXLKLKJaSD8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/y84RACjtZ81R6Y1z8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/8WA8UEbyQf3XdAZq7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/97kF2XRP1QD2RBeYA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/GdjBjE6fF8KRJNat5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zQF6x2erxisqybcX9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/QN7cVusJLjjrVf7s5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/sharief-bhai---koramangala": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/JpSuSUkAZHKBSWGF6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/XBK2Qrn8v5MdqwCKA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/StreetStoryss": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kMeR3b7ndNKoTPP87": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/qpsGFjnoFaEfJ4qc7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/qAUsc4vx1ehDiCZK6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/rzbBDFFLtAr41ov98": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://share.google/CDby9exUytP7xaYFZ": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/MjLQUdfALnV7Uk3C6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/N3aX8Fi6kNt8dJeJ7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/eWkpNJVJ9LzbxfJt7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/RYGsMJiji9hRSm7M7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/fY8cXenAPAmbq2aU7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/mPbLcFErANKmEi5Q9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/JRKuwfs3QxA6rKUGA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/h9mEnfGE9bFKxnmbA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/FE1myFwkzEFkUAJm7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zXbRL43pEX9rhwRBA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/xYDXn3tNo9BVGCD48": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/QcP3M7jhPjZii7tZ7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/BfjRFNd4EErtyeWJ7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/eKL2ztWryAu6sX5z8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/gS4RePt1HqfJF7uTA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/YevqsyLMv6SUhko79": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/e6AjBDSqFkwJskUb9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/dNcegdxHUyZFcKyy9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/CoTLeDX7315wWcs98": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/x8uvw8TZAxvdQr1j9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/9TtjEmF3GTtYDMrQ6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/XFg7gC2peFaYUMFM6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/6auHVLreFuRRpAU86": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/WTaADBYKtyymH6cX6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/tin9GNPRF812idZh8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/UDA8YJdhAAupCmBs6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kKHGdJW1qRiBrBiT6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/ganga-s-mudde-mane": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ofKkRxRW9uwhv4XY8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/dcaGdjFmb2Apfnwz7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/7nF5w93v3Qpe2FcR6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/AfA4MVarv3VVA3qp9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/W5QS7ysWPhD7QTpd8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://g.page/mangalore-in-bangalore": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/ufeyT7ANncwiSgwJ6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/CR8dUgVM52ETGYgA8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/JdNwmVJuM3oWc2RaA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/i3cfVRUCcancPWmm9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ob6Uazxxm1T2nyYS6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/tCrrwXrCWSXNhMb58": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/2FMuVqHjJtJyUs4M6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/WnHa6QmCArmABdnP7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zh13NKtcsnAaMsss8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/JaZP3BMi2gKxmLom9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/vNcyHVMAAhZagSXd7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/5pJW3KfbzLzY5FwMA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/nDMm2kuzNWGjTt9d7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/uju8QMF1gu54sYkd6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/zFD7H4Wevau2TZwp7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/omGT3jUSr3BHkeUT6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/DamvN4bRbQxiZ1DE9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/9J5p8NzKefDyrtCx8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/hZGVAyCCMjz6KB8x8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/oKp1eM6cLo19cXEH9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/YNGss242Z6StfgGq7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Vj1xbT38AZmnwcmC6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/3ZHn9iXydmynCf9T7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Sd6x5FcdckcF2xvt7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/XV2KBUMsjSmBoRRk6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/nGsLxrfuW4QgLe5W6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/mfDuLkdpsn36gzPk8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/487kQ4axU4dwPCXG6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/p4aUkgUkjf4xXsis7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/BVPVHAxhXBt2Bme18": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/XkC4Ktg6mK2PouAU7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Udd1GtrJmpdxzkUj8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/6wcSxjvVGyMepD3x8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ea6ftkGr9YwnjmWQ9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/W2eywaXWbNtHU1sg8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/dYUFWcxYfFpqz6Lx7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/jTCqkNGFhFme76P87": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/L1QLURq9MAj16JvL7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ZPKGKREvrZH9Hz1t7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/xYu1k": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/oVeJJeUVoR7YRA4i7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/eqCLGkb9Fz99wVJH6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/agdRBYsw6URki8ubA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/KxPhFb6dNtVfLuY2A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/j3V3Y6HtbEiVWDGr5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/dmRWGoWQBNQ9jGLh6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/domXSFV6esnRKh54A": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/8PKgDUnbfTagrBWMA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/qM9CzuKcVnzxvnv58": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/CMF4EocRot3kxTHC6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/cCxWRFu3X1k1H9vS6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/XKChZGiVAh8d4fbi7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/6jAiMw8FuF4X54dSA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/MLJhu8fyUkSBSSwj6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/6kftjad46MDyFhyA7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/it7EC8Xqax1JoMkf8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/Lt6hyr2okH8U9HJr5": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/ctVaaEy4FceFMboy9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/5JCb21ECqN1fkDag6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/x3KdAFXHnNDm1u6VA": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/QmiZPgcEFcPL3GvT9": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/XFaUnXNLLqgnq2hb7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/3BLLm11R5A1bMA9g6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/97Zxk6QpZTfo7ueC8": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/fDwhPUrhwcG2rT4v7": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/kTotHgFfyWxBpd216": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://maps.app.goo.gl/zySkAzp92urbNAum6": {
+  "error": "[Errno 111] Connection refused"
+ },
+ "https://goo.gl/maps/427AVWsJqu7m1VBw7": {
+  "error": "[Errno 111] Connection refused"
+ }
+}

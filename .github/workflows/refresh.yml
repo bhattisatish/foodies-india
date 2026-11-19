@@ -1,0 +1,72 @@
+name: Refresh data
+
+# Pulls new Food Lovers TV videos, parses ratings, looks up open/closed status for new
+# places, commits the updated data to the default branch and publishes site/ to gh-pages.
+#
+# Repository secrets:
+#   YOUTUBE_API_KEY      YouTube Data API v3 key (recommended: YouTube often blocks yt-dlp
+#                        from GitHub-hosted runners; without it the job falls back to yt-dlp)
+#   GOOGLE_MAPS_API_KEY  Places API (New) key for open/closed status (optional; OSM-only without it)
+# Settings -> Pages: deploy from branch "gh-pages", folder "/".
+
+on:
+  schedule:
+    - cron: "30 3 * * 1" # Mondays 03:30 UTC (09:00 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Fetch, parse, look up, build
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+        run: ./scripts/refresh.sh
+
+      - name: List videos that need a manual check
+        run: |
+          {
+            echo "## Refresh summary"
+            jq -r '"\(.restaurants | length) eateries from \(.videos | length) episodes; built \(.generated)"' data/site_data.json
+            if compgen -G "data/review/batch_*.json" > /dev/null; then
+              echo
+              echo "### Videos the parser is unsure about"
+              echo "Add corrections as data/overrides/<video_id>.json (see README), then re-run this workflow."
+              jq -r '.[] | "- [\(.title)](https://www.youtube.com/watch?v=\(.id)) (`\(.id)`): \(.why | join(", "))"' data/review/batch_*.json
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Refresh data $(date -u +%F)"
+            git push
+          fi
+
+      - name: Publish site to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          exclude_assets: template.html
+          commit_message: "Publish site"

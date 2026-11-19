@@ -1,0 +1,26 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Seetharam’s Chat Charmuri Corner",
+      "address": "St Aloysius College Road, Hampankatta, Mangaluru 575 001",
+      "phone": "+91 98444 72759",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/tLwaoLXjEwSysQAa7",
+      "dishes": []
+    },
+    {
+      "name": "The Balli Shop",
+      "address": "Car Street, Bhavathi, Bunder, Mangaluru 575 003",
+      "phone": null,
+      "city": "Mangaluru",
+      "maps_link": "https://maps.google.com/?cid=12606728842418277958",
+      "dishes": [
+        {"name": "Cabbage Vada Podi", "rating": 8, "price": "Rs 10", "notes": "Big, large cabbage fritter! Perfect for a big appetite."},
+        {"name": "Vegetable Cutlet", "rating": 9, "price": "Rs 12", "notes": "Potato and cauliflower crumbed in rava for a crisp bite. The cauliflower adds a new touch!"},
+        {"name": "Medu Vada", "rating": 10, "price": "Rs 10", "notes": "Roundels of deliciousness studded with curry leaves and chilli. Can definitely feel the kick of the chilli."},
+        {"name": "Battata Ambade", "rating": 10, "price": "Rs 10", "notes": "The casing is just enough to contain the potato filling without interfering with the flavors. Bright in colour and bright in flavours."}
+      ]
+    }
+  ]
+}

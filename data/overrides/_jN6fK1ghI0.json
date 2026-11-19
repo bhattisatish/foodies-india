@@ -1,0 +1,44 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Thoms Bakery",
+      "address": "2, Wheeler Rd, Cleveland Town, Pulikeshi Nagar, Bengaluru, Karnataka 560005",
+      "phone": "+ 91 80 4216 6699",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/nXbc6k2vqUWpr2xu7",
+      "dishes": [
+        {"name": "Rich Plum Cake", "rating": null, "price": "Rs. 330 for 400 gms, multiple sizes available", "notes": null}
+      ]
+    },
+    {
+      "name": "Thomsons Bakery",
+      "address": "18, MM Road, Near-East, Railway Station, Pulikeshi Nagar, Bengaluru, Karnataka 560005",
+      "phone": "+ 91 97415 11255",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/BFz4e2VgkmttNRFu8",
+      "dishes": []
+    },
+    {
+      "name": "Excelsior Bakery",
+      "address": "Shop No:36, Quadrant Square, Seppings Road, Jagadamba Circle, Shivaji Nagar, Bengaluru, Karnataka 560001",
+      "phone": "+ 91 80 2555 1899/ 4110 1456",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/3wbAvtV5H1Uew39w9",
+      "dishes": [
+        {"name": "Plum Cake", "rating": null, "price": "Rs. 180 for 250 gms, multiple sizes available", "notes": null}
+      ]
+    },
+    {
+      "name": "All Saints Stores & Bakery",
+      "address": "126, 2, Brigade Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
+      "phone": "+ 91 80 4112 6179",
+      "city": "Bengaluru",
+      "maps_link": "https://maps.app.goo.gl/brB2pVcgY9bEYK9g7",
+      "dishes": [
+        {"name": "Plum Cake", "rating": null, "price": "Rs. 675 for 750gms, multiple sizes available", "notes": null},
+        {"name": "Mature Plum Cake", "rating": null, "price": "Rs. 1500 per kilo", "notes": null}
+      ]
+    }
+  ]
+}

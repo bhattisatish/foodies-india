@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Nalapaka",
+      "address": "28, 12th Main Rd, Near Navarang Theatre, 1st Block, Rajajinagar, Bengaluru, Karnataka 560010",
+      "phone": "080 2352 3108",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/kTotHgFfyWxBpd216",
+      "dishes": [
+        {"name": "Girmit", "rating": 8, "price": "rs 36. (0.50 usd)", "notes": "often considered north karnataka’s take on a bhel puri, this snack is nothing like one! the addition of an onion tempering and gram flour to a mixture of turmeric stained puffed rice, raw onions and coriander is what makes the girmit different. make sure to chase a bite down with the fried chilli which perks up the flavours of this dish."},
+        {"name": "Davanagere Butter Dosa", "rating": 8.5, "price": "rs 57. (0.80 usd)", "notes": "the perfect lacey and crisp texture of this dosa makes you want to dive straight into eating it! served with a lightly tempered potato palya and coconut chutney. the crunch in every bite followed by the lush butter that coats the palate is what makes this a superb dosa!"},
+        {"name": "Mirchi Bajji", "rating": 8, "price": "rs 21. (0.30 usd)", "notes": "love the way they make the chilli bajji here. the lightly spiced batter encases the chilli but not all the way through. you can see the spicy green chilli. you taste the spice of the chilli despite the thick casing."},
+        {"name": "Jolada Rotti Meal with Biranji", "rating": 9, "price": "rs 192. (2.70 usd)", "notes": "this jolada rotti meal is wholesome in every sense! the rottis are light, fluffy and have a nutty flavour. when eaten with that lush butter and chutneys (the shenga or peanut chutney was my favourite) they are all the more delicious! the badnekayi is tangy and cream,  while the thick dal is fortified with fresh methi and the madike kalu is cooked to that perfect crunch."},
+        {"name": "Biranji Rice", "rating": 8.5, "price": null, "notes": "this aromatic rice quite similar in appearance to a pulav is a popular rice dish in the town of ranebennur, north karnataka. it is served only on thursdays as part of the jolada rotti meals at Nalapakka. the spices, cloves, cardamom, are reminiscent of a pulav but the addition of the lightly toasted garlic takes it in a new direction. every grain of rice is also speckled with that special biranji masala. the toasted cashew and butter makes this a rich preparation."}
+      ]
+    }
+  ]
+}

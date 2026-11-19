@@ -1,0 +1,44 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "1980’s Restaurant",
+      "address": "Kalpetta Bypass Road, Gudalai, Kairali Nagar, Kalpetta, Kerala 673122",
+      "phone": "+91 79025 64444",
+      "city": "Kalpetta",
+      "maps_link": "https://maps.app.goo.gl/bfnQX3LQaacutz5h7",
+      "dishes": [
+        {
+          "name": "Vegetarian Sadya",
+          "rating": 9,
+          "price": "Rs. 140",
+          "notes": "(10/10 for value.)"
+        },
+        {
+          "name": "Avoli Polichathu",
+          "rating": 8,
+          "price": "Rs. 300",
+          "notes": "(masala 9/10)"
+        },
+        {
+          "name": "Chemeen Fry",
+          "rating": 10,
+          "price": "Rs. 300",
+          "notes": null
+        },
+        {
+          "name": "Chicken Kondatam",
+          "rating": 8,
+          "price": "Rs. 230",
+          "notes": null
+        },
+        {
+          "name": "Mutton Pepper Fry",
+          "rating": 7.5,
+          "price": "Rs. 300",
+          "notes": "(the pepper masala was great, but was let down by the ‘cut’ of the meat, a bit fatty for my liking.)"
+        }
+      ]
+    }
+  ]
+}

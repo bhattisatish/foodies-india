@@ -1,0 +1,63 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "VB Bakery",
+      "address": "No.20, Sajjan Rao Cir, Vishweshwarapura, Shankarapura, Bengaluru, Karnataka 560004",
+      "phone": "096203 90345",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/XFaUnXNLLqgnq2hb7",
+      "dishes": [
+        {"name": "Khara Butter and Congress Kadlekai Bun", "rating": 9, "price": "Rs 26. (0.40 USD)", "notes": "the first flavour to hit your palate is the savouriness of the curry leaves. you taste the buttery goodness, followed by the chilli and the crunch of the peanuts! this could very well be the Iyengar version of the peanut butter sandwich!"},
+        {"name": "Bun Butter Jam", "rating": 8, "price": "Rs 27. (0.40 USD)", "notes": "This special bun is made with milk powder and has some raisins in it too. slathered with a generous lashing of butter and mixed fruit jam, this dish is a slice of nostalgia packed in a bun!"},
+        {"name": "Honeycake", "rating": 8, "price": "Rs 28. (0.40 USD)", "notes": "made with pure coorg honey, this honeycake is dense and sticky. the top is light, airy and spongy but the bottom is where the sugary attack of the honey hits you."}
+      ]
+    },
+    {
+      "name": "Shree Swamy Bajji Center",
+      "address": "Food St, Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560004",
+      "phone": "9538581653",
+      "city": "Bengaluru",
+      "maps_link": "https://g.page/sri-swamy-bajji-centre?share",
+      "dishes": [
+        {"name": "Ooty Menasinakai Bajji", "rating": 8, "price": "Rs 10 for a bajji. (0.15 USD)", "notes": "the ooty pepper in itself does not have too much heat but that raw chilli powder sprinkled on top certainly has a kick to it. this bajji will be a treat on a rainy day!"},
+        {"name": "Capsicum Bajji", "rating": 8, "price": "Rs 20 for a bajji. (0.30 USD)", "notes": "a whole capsicum fried to scrumptiousness. the capsicum still retains its fresh crunch despite being fried. ticks all the boxes if you are considering a nice evening snack."},
+        {"name": "Alu Bonda", "rating": 8, "price": "Rs 10 for 3 bondas. (0.15 USD)", "notes": "delightful fried snack that is super hot and made fresh. an absolute steal for a tasty snack!"},
+        {"name": "Banana Bajji", "rating": 8.5, "price": "Rs 20 for 2 bajjis. (0.30 USD)", "notes": "love how the raw, starchy banana tones down the spice in that chutney and chilli powder sprinkled on top. the bajji is deliciously crisp when eaten seconds after it is fried!"},
+        {"name": "Pineapple Bajji", "rating": 7, "price": "Rs 20 for a bajji. (0.30 USD)", "notes": "a large slice of pineapple battered fried and then sliced and topped with a chutney and a garnish of onions and carrots! a definite first for me."}
+      ]
+    },
+    {
+      "name": "Namma Kitchen",
+      "address": "Shop No.8, 1, Old Market Rd, Vishweshwarapura, Shankarapura, Bengaluru, Karnataka 560004",
+      "phone": null,
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/3BLLm11R5A1bMA9g6",
+      "dishes": [
+        {"name": "Tandoori Chai", "rating": 8, "price": "Rs 20. (0.30 USD)", "notes": "certainly a tasty tea spiced with cinnamon and ginger. what makes this a tandoori chai is that smokey flavour present in every sip! perfect for a nippy evening."}
+      ]
+    },
+    {
+      "name": "Sri Chandra Chaat and Pav Bhaji Center",
+      "address": "Shop No.8, 1, Old Market Rd, Vishweshwarapura, Shankarapura, Bengaluru, Karnataka 560004",
+      "phone": "9019838812",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/97Zxk6QpZTfo7ueC8",
+      "dishes": [
+        {"name": "Masala Puri", "rating": 7, "price": "Rs 30. (0.40 USD)", "notes": "this masala puri isn’t too spicy as one would expect. what you really taste is the fragrant spicing in the masala base and the slight sweet pop of the peas."},
+        {"name": "Dahi Puri", "rating": 9, "price": "Rs 40. (0.56 USD)", "notes": "a loaded dahi puri. one bite and the puri just oozes all the delicious dahi with the stuffing of the boiled potatoes. you can also taste the spice of the garam masala."},
+        {"name": "Gulab Jamun", "rating": 8, "price": "Rs 20. (0.30 USD)", "notes": "this gulab jamun made using a special recipe is soft, creamy and perfectly sweet. the richness from the khova makes you want to keep going back for seconds."}
+      ]
+    },
+    {
+      "name": "Arya Vysya Refreshment Center",
+      "address": "Old Market Rd, Vishweshwarapura, Basavanagudi, Bengaluru, Karnataka 560004",
+      "phone": "099019 03396",
+      "city": "Bengaluru",
+      "maps_link": "https://goo.gl/maps/fDwhPUrhwcG2rT4v7",
+      "dishes": [
+        {"name": "Mosaru Kodubale", "rating": 9, "price": null, "notes": "the mosaru kodubale was a scrumptious discovery. the crunchy exterior gives way to the gooey, porous inside. there’s a hint of chilli and cumin flavour."}
+      ]
+    }
+  ]
+}

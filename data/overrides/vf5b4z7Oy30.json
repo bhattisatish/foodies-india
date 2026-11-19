@@ -1,0 +1,19 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Mayura",
+      "address": "Bengaluru - Mangaluru Highway, Bellur Cross 571 448",
+      "phone": "+ 91 92424 55574",
+      "city": "Bellur Cross",
+      "maps_link": "https://maps.app.goo.gl/8qrPxCSKGLnQ49ez5",
+      "dishes": [
+        {"name": "Filter Coffee", "rating": 9, "price": "Rs. 35", "notes": "Fresh decoction, strong and does the work."},
+        {"name": "Idli Vada", "rating": 8, "price": "Rs. 80", "notes": "Crunchiest vadas, perfect in each bite! Idlis are light and fluffy. This dish is served with a rich coconut chutney and tasty sambar."},
+        {"name": "Benne Masala Dosa", "rating": 10, "price": "Rs 100", "notes": "Buttery goodness! Crispy yet light and fluffy."},
+        {"name": "Set Dosa", "rating": 8, "price": "Rs. 80", "notes": "Fluffy, almost spongy served with a sagu mom would approve of!"},
+        {"name": "Kesari Bath", "rating": 10, "price": "Rs. 45", "notes": "A must try dish at mayura. Sweet, crunchy and the tart edge makes this kesari bath stand apart!"}
+      ]
+    }
+  ]
+}
