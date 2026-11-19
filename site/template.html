@@ -1,4 +1,4 @@
-<title>FLTV Eatery Index</title>
+<title>Rated Eats Index</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
@@ -164,7 +164,7 @@ mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
 
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow">Food Lovers TV · Gourmet On The Road</div>
+    <div class="eyebrow">Unofficial index of Food Lovers TV reviews</div>
     <h1>Every eatery Kripal rated, <em>searchable</em>.</h1>
     <p class="lede">Each eatery reviewed on the Food Lovers TV YouTube channel, with the dishes rated out of 10 and the prices quoted in the video. Every entry links to its episode. Open status comes from Google Places and OpenStreetMap.</p>
     <div class="stats" id="stats"></div>
@@ -257,7 +257,7 @@ function initControls() {
     [open, "open now"], [closed, "closed for good"],
     [`${R.reduce((m, r) => r._year && r._year < m ? r._year : m, "9999")}–${R.reduce((m, r) => r._year > m ? r._year : m, "")}`, "reviews published"],
   ].map(([n, l]) => `<span><b>${typeof n === "number" ? n.toLocaleString("en-IN") : n}</b> ${l}</span>`).join("");
-  $("#foot").innerHTML = `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap.`;
+  $("#foot").innerHTML = `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap. This is an independent fan index, not affiliated with Food Lovers TV.`;
 }
 
 function filtered() {
