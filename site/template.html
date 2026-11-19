@@ -183,6 +183,7 @@ mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
     </div>
     <div class="row">
       <div class="pills" role="group" aria-label="Status" id="status-pills"></div>
+      <select id="state" aria-label="State"><option value="">All states</option></select>
       <select id="city" aria-label="City"><option value="">All cities</option></select>
       <select id="year" aria-label="Year"><option value="">All years</option></select>
       <label class="range">Min rating <input id="minr" type="range" min="0" max="10" step="0.5" value="0"><span class="num" id="minr-v">any</span></label>
@@ -228,12 +229,12 @@ for (const r of R) {
   r._date = v.d || "";
   r._year = r._date.slice(0, 4);
   r._views = v.views || 0;
-  r._hay = [r.name, r.gname, r.city, r.address, v.t, r.cuisine, ...r.dishes.map((d) => d.n + " " + (d.t || ""))]
+  r._hay = [r.name, r.gname, r.city, r.state, r.address, v.t, r.cuisine, ...r.dishes.map((d) => d.n + " " + (d.t || ""))]
     .join(" \n ").toLowerCase();
 }
 const DISHES = R.flatMap((r) => r.dishes.map((d, i) => ({ ...d, r_: r, i })));
 
-const state = { view: "eat", q: "", status: new Set(), city: "", year: "", minr: 0, rated: true, sort: "date", dsort: ["r", -1], limit: 40 };
+const state = { view: "eat", q: "", status: new Set(), st: "", city: "", year: "", minr: 0, rated: true, sort: "date", dsort: ["r", -1], limit: 40 };
 const SORTS = {
   eat: [["date", "Newest episode"], ["old", "Oldest episode"], ["best", "Highest-rated dish"], ["avg", "Best average rating"], ["dishes", "Most dishes rated"], ["views", "Most viewed episode"], ["grating", "Google rating"], ["name", "Name A–Z"]],
 };
@@ -243,21 +244,31 @@ function initControls() {
   for (const r of R) counts[r.status] = (counts[r.status] || 0) + 1;
   $("#status-pills").innerHTML = Object.keys(STATUS).filter((k) => counts[k])
     .map((k) => `<button class="pill-btn" data-st="${k}" aria-pressed="false">${STATUS[k]} <span class="num">${counts[k]}</span></button>`).join("");
-  const cityCount = {};
-  for (const r of R) if (r.city) cityCount[r.city] = (cityCount[r.city] || 0) + 1;
-  const cities = Object.entries(cityCount).sort((a, b) => b[1] - a[1]);
-  $("#city").innerHTML += cities.map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join("");
+  const stCount = {};
+  for (const r of R) if (r.state) stCount[r.state] = (stCount[r.state] || 0) + 1;
+  $("#state").innerHTML += Object.entries(stCount).sort((a, b) => b[1] - a[1])
+    .map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join("");
+  fillCities();
+  const cities = Object.keys(R.reduce((m, r) => (r.city && (m[r.city] = 1), m), {}));
   const years = [...new Set(R.map((r) => r._year).filter(Boolean))].sort().reverse();
   $("#year").innerHTML += years.map((y) => `<option>${y}</option>`).join("");
   $("#sort").innerHTML = SORTS.eat.map(([k, l]) => `<option value="${k}">${l}</option>`).join("");
 
   const nd = DISHES.length, open = counts.OPERATIONAL || 0, closed = (counts.CLOSED_PERMANENTLY || 0);
   $("#stats").innerHTML = [
-    [R.length, "eateries"], [nd, "rated dishes"], [cities.length, "cities"], [Object.keys(V).length, "episodes"],
+    [R.length, "eateries"], [nd, "rated dishes"], [cities.length, "cities"], [Object.keys(stCount).length, "states"], [Object.keys(V).length, "episodes"],
     [open, "open now"], [closed, "closed for good"],
     [`${R.reduce((m, r) => r._year && r._year < m ? r._year : m, "9999")}–${R.reduce((m, r) => r._year > m ? r._year : m, "")}`, "reviews published"],
   ].map(([n, l]) => `<span><b>${typeof n === "number" ? n.toLocaleString("en-IN") : n}</b> ${l}</span>`).join("");
   $("#foot").innerHTML = `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap. This is an independent fan index, not affiliated with Food Lovers TV.`;
+}
+
+function fillCities() {
+  const n = {};
+  for (const r of R) if (r.city && (!state.st || r.state === state.st)) n[r.city] = (n[r.city] || 0) + 1;
+  if (state.city && !n[state.city]) state.city = "";
+  $("#city").innerHTML = `<option value="">All cities</option>` + Object.entries(n).sort((a, b) => b[1] - a[1])
+    .map(([c, k]) => `<option value="${esc(c)}"${c === state.city ? " selected" : ""}>${esc(c)} (${k})</option>`).join("");
 }
 
 function filtered() {
@@ -265,6 +276,7 @@ function filtered() {
   return R.filter((r) => {
     if (state.rated && !r.dishes.length) return false;
     if (state.status.size && !state.status.has(r.status)) return false;
+    if (state.st && r.state !== state.st) return false;
     if (state.city && r.city !== state.city) return false;
     if (state.year && r._year !== state.year) return false;
     if (state.minr && !(r.best >= state.minr)) return false;
@@ -302,7 +314,7 @@ function eateryRow(r) {
     ${stamp}
     <div>
       <h2>${hl(r.name || "Unnamed eatery")}</h2>
-      <div class="meta">${r.city ? `<span>${hl(r.city)}</span><span class="sep">·</span>` : ""}<span>${r.dishes.length} dish${r.dishes.length === 1 ? "" : "es"} rated</span>${r.avg != null ? `<span class="sep">·</span><span>avg <span class="num">${fmtR(r.avg)}</span></span>` : ""}${r.grating ? `<span class="sep">·</span><span>Google <span class="num">${r.grating}</span>★ (${r.gcount?.toLocaleString("en-IN")})</span>` : ""}</div>
+      <div class="meta">${r.city ? `<span>${hl(r.city)}${r.state && r.state !== r.city ? `, ${esc(r.state)}` : ""}</span><span class="sep">·</span>` : ""}<span>${r.dishes.length} dish${r.dishes.length === 1 ? "" : "es"} rated</span>${r.avg != null ? `<span class="sep">·</span><span>avg <span class="num">${fmtR(r.avg)}</span></span>` : ""}${r.grating ? `<span class="sep">·</span><span>Google <span class="num">${r.grating}</span>★ (${r.gcount?.toLocaleString("en-IN")})</span>` : ""}</div>
       ${top.length ? `<div class="topdish">${top.map((d) => `${hl(d.n)} <span class="num">${fmtR(d.r)}</span>`).join(" · ")}</div>` : ""}
     </div>
     <div class="side"><span class="status st-${r.status}">${STATUS[r.status]}</span><span class="date" title="Published ${fmtDate(r._date)}">${fmtDate(r._date)} · ${ago(r._date)}</span>${filmedNote(v) ? `<span class="date flag">${filmedNote(v)}</span>` : ""}</div>
@@ -387,6 +399,7 @@ $("#status-pills").addEventListener("click", (e) => {
   const k = b.dataset.st; state.status.has(k) ? state.status.delete(k) : state.status.add(k);
   b.setAttribute("aria-pressed", state.status.has(k)); state.limit = 40; render();
 });
+$("#state").addEventListener("change", (e) => { state.st = e.target.value; fillCities(); state.limit = 40; render(); });
 $("#city").addEventListener("change", (e) => { state.city = e.target.value; state.limit = 40; render(); });
 $("#year").addEventListener("change", (e) => { state.year = e.target.value; state.limit = 40; render(); });
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
@@ -401,8 +414,8 @@ function setView(v) {
 $("#tab-eat").addEventListener("click", () => setView("eat"));
 $("#tab-dish").addEventListener("click", () => setView("dish"));
 function reset() {
-  Object.assign(state, { q: "", status: new Set(), city: "", year: "", minr: 0, rated: true, limit: 40 });
-  $("#q").value = ""; $("#city").value = ""; $("#year").value = ""; $("#minr").value = 0; $("#minr-v").textContent = "any"; $("#rated").checked = true;
+  Object.assign(state, { q: "", status: new Set(), st: "", city: "", year: "", minr: 0, rated: true, limit: 40 });
+  $("#q").value = ""; $("#state").value = ""; fillCities(); $("#year").value = ""; $("#minr").value = 0; $("#minr-v").textContent = "any"; $("#rated").checked = true;
   document.querySelectorAll("[data-st]").forEach((b) => b.setAttribute("aria-pressed", "false"));
   render();
 }

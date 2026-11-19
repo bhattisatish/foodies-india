@@ -12465,7 +12465,9 @@
   "ratings_source": null,
   "n_restaurants": 1,
   "n_dishes": 0,
-  "unassigned_dishes": []
+  "unassigned_dishes": [],
+  "override": "review",
+  "note": "A fish market visit; no dishes were rated."
  },
  {
   "id": "Yb0aE_XGsSk",

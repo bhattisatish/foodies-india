@@ -1,0 +1,14 @@
+{
+ "source": "review",
+ "note": "A fish market visit; no dishes were rated.",
+ "restaurants": [
+  {
+   "name": "Mangalore Bunder Fish Market",
+   "address": null,
+   "phone": null,
+   "city": "Mangaluru",
+   "maps_link": "https://maps.app.goo.gl/MFAm5CCUMnxGepin8",
+   "dishes": []
+  }
+ ]
+}

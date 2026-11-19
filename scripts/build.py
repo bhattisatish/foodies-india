@@ -48,6 +48,29 @@ def load(p: Path, default):
     return json.loads(p.read_text()) if p.exists() else default
 
 
+COUNTRIES = {"Thailand", "Singapore", "Malaysia", "Sri Lanka", "Nepal", "Bhutan", "United Arab Emirates", "UAE",
+             "Indonesia", "Vietnam", "United Kingdom", "United States", "Australia", "Japan", "Maldives"}
+STATE_ALIASES = {"pondicherry": "Puducherry", "new delhi": "Delhi", "orissa": "Odisha", "j&k": "Jammu and Kashmir"}
+STATE_RE = re.compile(rf"\b({STATES}|Pondicherry|New Delhi|Orissa)\b", re.I)
+
+
+def state_of(*addresses: str | None) -> str | None:
+    """First Indian state named in the addresses (Google's formatted address first), else the foreign country."""
+    for a in addresses:
+        if not a:
+            continue
+        # the state sits near the end ("…, Bengaluru, Karnataka 560009, India"); scan from the right
+        hits = list(STATE_RE.finditer(a))
+        if hits:
+            st = hits[-1].group(1)
+            st = STATE_ALIASES.get(st.lower(), st)
+            return next((x for x in STATES.split("|") if x.lower() == st.lower()), st)
+        last = a.rsplit(",", 1)[-1].strip()
+        if last in COUNTRIES:
+            return last  # abroad: "…, Bangkok 10110, Thailand"
+    return None
+
+
 def city_from_google(addr: str | None) -> str | None:
     """'…, Gandhi Nagar, Bengaluru, Karnataka 560009, India' -> 'Bengaluru'."""
     if not addr:
@@ -112,6 +135,7 @@ def main() -> None:
             "phone": r.get("phone"),
             "city": norm_city(city_from_google(g.get("address")) if gconf in ("high", "medium") else None)
             or norm_city(r.get("city")),
+            "state": state_of(g.get("address"), r.get("address"), ml.get("gmaps_address")),
             "lat": ml.get("lat") or (g.get("lat") if gconf in ("high", "medium") else None),
             "lng": ml.get("lng") or (g.get("lng") if gconf in ("high", "medium") else None),
             "maps": r.get("maps_link"),
@@ -131,6 +155,16 @@ def main() -> None:
             "best": max(ratings) if ratings else None,
             "avg": round(sum(ratings) / len(ratings), 2) if ratings else None,
         })
+
+    # fill missing states from other eateries in the same city
+    city_state: dict[str, dict[str, int]] = {}
+    for r in out:
+        if r["city"] and r["state"]:
+            city_state.setdefault(r["city"], {}).setdefault(r["state"], 0)
+            city_state[r["city"]][r["state"]] += 1
+    for r in out:
+        if not r["state"] and r["city"] in city_state:
+            r["state"] = max(city_state[r["city"]].items(), key=lambda kv: kv[1])[0]
 
     # same place reviewed in several episodes -> cross-link
     groups: dict[str, list[dict]] = {}
