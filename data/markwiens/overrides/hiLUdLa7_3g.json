@@ -1,0 +1,20 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Agra",
+ "summary": "Mark Wiens visits the Taj Mahal in Agra and describes the experience. After the visit he eats Mughlai food at a restaurant near the East Gate.",
+ "restaurants": [
+  {
+   "name": "Relax He Relax",
+   "area": null,
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "The Muglai northern Indian food was quite excellent!",
+   "t": null,
+   "dishes": []
+  }
+ ]
+}

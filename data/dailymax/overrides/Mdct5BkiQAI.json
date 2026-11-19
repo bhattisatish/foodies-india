@@ -1,0 +1,23 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kolkata",
+  "summary": "After a taxi hassle and a helpful stranger who books them an Uber, Max and Chris Lewis check in and go to Aminia for Kolkata biryani. They share a special mutton biryani with a special curry and rumali roti, and Max rates it a pretty good biryani with friendly owners.",
+  "restaurants": [
+    {
+      "name": "Aminia",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "touristy uh if you want friendly service and I think it it hits pretty good",
+      "t": "25:34",
+      "dishes": [
+        {"name": "Special mutton biryani", "price": null, "verdict": "Good", "quote": "I guess a pretty darn good Biryani out here", "t": "21:17", "notes": "Heavy on clove and cardamom, with a potato; the bill for the table was 751. The name is from his remark 'I think it's called aminia Biryani'"},
+        {"name": "Special curry with rumali roti", "price": null, "verdict": "Loved it", "quote": "I love this Roti with like different types of curries", "t": "21:49", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Jaipur",
+ "summary": "Mark Wiens eats a Rajasthani dal baati thali at Santosh Bhojnalaya, a local restaurant near the bus station in Jaipur.",
+ "restaurants": [
+  {
+   "name": "Santosh Bhojnalaya",
+   "area": "Near the bus station",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I highly enjoyed my very first Rjasthani food meal in Jaipur, India!",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Dal baati thali",
+     "price": null,
+     "verdict": "Good",
+     "quote": "The baati was a little on the dry side, but I did really like it.",
+     "t": null,
+     "notes": "Includes dal, fried baati, chapatis, vegetarian sides and a nutty pastry dessert"
+    }
+   ]
+  }
+ ]
+}

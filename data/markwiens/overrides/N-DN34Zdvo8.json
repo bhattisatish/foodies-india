@@ -1,0 +1,45 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Alappuzha",
+ "summary": "Mark spends a day and night on a houseboat on the Kerala backwaters near Alappuzha, eating a huge seafood meal cooked by the boat's private chefs. He also has a simple rice porridge dinner and an egg curry breakfast.",
+ "restaurants": [
+  {
+   "name": "Alleppey Houseboat",
+   "area": "Backwaters",
+   "city": "Alappuzha",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "The meal was absolutely incredible",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kerala seafood meal (over a dozen dishes)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "The meal was absolutely incredible",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Rice porridge with chutneys and green gram",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Simple dinner"
+    },
+    {
+     "name": "Egg curry",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "one of the best egg curries I’ve ever had in my life",
+     "t": null,
+     "notes": "Breakfast"
+    }
+   ]
+  }
+ ]
+}

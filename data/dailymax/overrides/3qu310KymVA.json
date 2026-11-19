@@ -1,0 +1,25 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Ahmedabad",
+  "summary": "Max checks into the Hyatt Regency in Ahmedabad, tours the room and tries the hotel's breakfast buffet. He samples Gujarati snacks, idli, khichdi, sambar and a Western plate, and singles out the mango yogurt.",
+  "restaurants": [
+    {
+      "name": "Hyatt Regency Ahmedabad (breakfast buffet)",
+      "area": null,
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "oh I would just come down here for the mango yogurt so mangoey yeah that was a hit with me",
+      "t": "15:43",
+      "dishes": [
+        {"name": "Mango yogurt", "price": null, "verdict": "Loved it", "quote": "so mangoey yeah that was a hit with me", "t": "15:43", "notes": null},
+        {"name": "Sambar", "price": null, "verdict": "Loved it", "quote": "The Tamarind sour with the spicy", "t": "12:55", "notes": null},
+        {"name": "Khichdi", "price": null, "verdict": "Mixed", "quote": "it was just kind of mottled in flavor", "t": "12:25", "notes": null},
+        {"name": "Idli", "price": null, "verdict": "Mixed", "quote": "the idli's okay you should probably do the Dosa because you get the dose of fresh", "t": "13:48", "notes": "Steamer-held idli a bit dense."}
+      ]
+    }
+  ]
+}

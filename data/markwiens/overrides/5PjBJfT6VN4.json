@@ -1,0 +1,37 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Delhi",
+ "summary": "Mark visits Paranthe Wali Gali, the lane of fried bread in Chandni Chowk, Old Delhi. He eats stuffed parathas with chutneys at Babu Ram Paranthe Wale.",
+ "restaurants": [
+  {
+   "name": "Babu Ram Paranthe Wale",
+   "area": "Paranthe Wali Gali, Chandni Chowk",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": "1984 Gali Paranthe Wali, Chandni Chowk, Delhi",
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "they were super tasty and any visit to Delhi should include a visit to Paranthe Gali Wali",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mixed paratha",
+     "price": "around 40 Rupees",
+     "verdict": "Loved it",
+     "quote": "Although they were extremely delicious, if you can't handle the grease, it's not for you - these are greasy!",
+     "t": null,
+     "notes": "Description gives 30 - 40 INR per paratha; served with pumpkin curry, peas curry and a red sauce"
+    },
+    {
+     "name": "Peas paratha",
+     "price": "around 40 Rupees",
+     "verdict": "Loved it",
+     "quote": "they were super tasty",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

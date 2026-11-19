@@ -1,0 +1,25 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max and Chris visit Jimi's Burger in Andheri, Mumbai, on a hunt for the city's best burger, after a 20-minute wait in a very loud rock-themed room. They love the shake, onion rings and cheese fries but find the mutton and chicken burgers disappointing.",
+  "restaurants": [
+    {
+      "name": "Jimi's Burger",
+      "area": "Andheri West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "B2, Shree Siddhivinayak Plaza, Off New Link Rd, Veera Desai Industrial Estate, Andheri West, Mumbai, Maharashtra 400053, India",
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "started very hot a little bit of an disappointing ending",
+      "t": "10:18",
+      "dishes": [
+        {"name": "Double Oreo Nutella shake", "price": null, "verdict": "Loved it", "quote": "it's milky it's exactly right got the flavor on point", "t": "03:37", "notes": null},
+        {"name": "Onion rings with blooming onion sauce", "price": null, "verdict": "Loved it", "quote": "I've never had onion rings with a kick that's so good", "t": "06:26", "notes": null},
+        {"name": "Cheese fries with bacon", "price": null, "verdict": "Good", "quote": "not soggy not soggy of course good? pretty good", "t": "07:57", "notes": null},
+        {"name": "Mutton burger", "price": null, "verdict": "Mixed", "quote": "my mutton needs more fat or something but overall like all the flavors work well together", "t": "11:06", "notes": "Chris's chicken burger was called too hard."}
+      ]
+    }
+  ]
+}

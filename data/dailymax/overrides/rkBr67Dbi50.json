@@ -1,0 +1,66 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "Max McFarlin does a South Indian vegetarian breakfast crawl around the Kapaleeshwarar Temple in Mylapore, Chennai. He eats pongal vada at a hole-in-the-wall window, tries red bananas, drinks rose milk and has ghee dosa and filter coffee at Shri Karpagambal Mess.",
+  "restaurants": [
+    {
+      "name": "Blue window pongal vada stall near Kapaleeshwarar Temple",
+      "area": "Mylapore",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "that was insanely delicious",
+      "t": "05:21",
+      "dishes": [
+        {"name": "Pongal vada", "price": "50", "verdict": "Loved it", "quote": "Oh man the pongal is delicious great texture with the chutney", "t": "04:26", "notes": "Served with coconut chutney, red chilli chutney and sambar. Price spoken as 50 (rupees)."}
+      ]
+    },
+    {
+      "name": "Red banana fruit seller, Mylapore market",
+      "area": "Mylapore",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "it is worth the extra money",
+      "t": "08:21",
+      "dishes": [
+        {"name": "Red banana", "price": "40 rupees", "verdict": "Loved it", "quote": "Oh man I can't tell you how delicious that is very good", "t": "07:44", "notes": "40 rupees for four pieces."}
+      ]
+    },
+    {
+      "name": "Rose milk shop, Mylapore",
+      "area": "Mylapore",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "Rose milk something you need to try when you come to Chennai",
+      "t": "11:19",
+      "dishes": [
+        {"name": "Rose milk", "price": "20", "verdict": "Highlight", "quote": "So good you can't just have one you need you need to have two", "t": "13:37", "notes": "Price spoken as 20 (rupees)."}
+      ]
+    },
+    {
+      "name": "Shri Karpagambal Mess",
+      "area": "Mylapore",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "man delicious stuff",
+      "t": "21:41",
+      "dishes": [
+        {"name": "Ghee dosa", "price": null, "verdict": "Good", "quote": "absolutely insanely massive crispy wide", "t": "17:54", "notes": "Served on a banana leaf with free refills of sambar and chutney."},
+        {"name": "Vada", "price": null, "verdict": null, "quote": null, "t": null, "notes": "Had huge chunks of green chilli."},
+        {"name": "Filter coffee", "price": null, "verdict": "Good", "quote": "I love the milk in that", "t": "20:25", "notes": null}
+      ]
+    }
+  ]
+}

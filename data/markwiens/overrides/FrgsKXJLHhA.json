@@ -1,0 +1,45 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "New Delhi",
+ "summary": "Mark eats at Bhape Da Hotel, a small, crowded restaurant near Connaught Place in New Delhi. He has the saag mutton the owner recommends, chicken curry and tandoori rotis.",
+ "restaurants": [
+  {
+   "name": "Bhape Da Hotel",
+   "area": "Municipal Market, Connaught Place",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "address": "75 Municipal Market, Connaught Place, New Delhi, India",
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "Bhape Da Hotel is just about everything I look for in a restaurant",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Saag mutton",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was heavenly.",
+     "t": null,
+     "notes": "Recommended by the owner"
+    },
+    {
+     "name": "Chicken curry",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "equally rich and superbly flavored with an array of spices",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Tandoori roti",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

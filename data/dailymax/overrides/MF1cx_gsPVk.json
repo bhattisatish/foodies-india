@@ -1,0 +1,79 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "On his last day in Mumbai, Max wanders the southern tip of the city, drinking lassi, chai and sweet lemon juice from street vendors. He buys snacks to take home and has dahi batata puri and ragda pattice at Kailash Parbat, open since 1952, after failing to find a Goan restaurant.",
+  "restaurants": [
+    {
+      "name": "Sweet lassi cart near the market",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "perfect for a hot day in Mumbai a little bit watery but that's okay",
+      "t": "06:43",
+      "dishes": [
+        {"name": "Sweet lassi", "price": "20", "verdict": "Good", "quote": "perfect for a hot day in Mumbai a little bit watery but that's okay", "t": "06:43", "notes": "The seller says he has sold here since 1999; the price is from his '20' option, paid by phone"}
+      ]
+    },
+    {
+      "name": "Popular chai stall near the market",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "it's really nice it's got lots of ginger still milky not too heavy though",
+      "t": "09:50",
+      "dishes": [
+        {"name": "Chai", "price": "20 rupees", "verdict": "Good", "quote": "it's really nice it's got lots of ginger still milky not too heavy though", "t": "09:50", "notes": null}
+      ]
+    },
+    {
+      "name": "Sweet lemon juice stall",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "it really doesn't need the sugar with it at all there's a nice natural sweetness good juice",
+      "t": "16:46",
+      "dishes": [
+        {"name": "Fresh sweet lemon (mosambi) juice", "price": "50 rupees", "verdict": "Good", "quote": "it really doesn't need the sugar with it at all there's a nice natural sweetness good juice", "t": "16:46", "notes": null}
+      ]
+    },
+    {
+      "name": "Namkeen and sweets shop (snacks to take home)",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "all types of little things you can get in here little snack look like a snack city",
+      "t": "21:55",
+      "dishes": [
+        {"name": "Sev", "price": "180 rupees", "verdict": "Good", "quote": "oh I like the sev", "t": "21:55", "notes": "Price is for 250 grams; he sampled it warm and bought several snack packs to take home"}
+      ]
+    },
+    {
+      "name": "Kailash Parbat",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I did like the dahi batata Puri",
+      "t": "32:41",
+      "dishes": [
+        {"name": "Dahi batata puri", "price": null, "verdict": "Good", "quote": "I did like the dahi batata Puri", "t": "32:41", "notes": "The bill for both dishes was 190"},
+        {"name": "Ragda pattice", "price": null, "verdict": "Mixed", "quote": "I don't think it'd be my first choice but you can't go wrong with it", "t": "31:48", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Lucknow",
+ "summary": "Day 1 of a Lucknow food tour covering five stops: kulcha nihari at Raheem's, sheermal, galouti kebabs and kebab burger at Kareem Kababi, Lucknowi biryani at Lalla Biryani, and chicken masala at Dastarkhwan.",
+ "restaurants": [
+  {
+   "name": "Raheem's Kulcha Nahari",
+   "area": "Akbari Gate, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Raheem's+Kulcha+Nahari+Akbari+Gate+Chowk+Lucknow",
+   "verdict": "Loved it",
+   "quote": "one of the world's great breakfasts: kulcha nihari, slow-cooked mutton with the softest bread in India",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kulcha nihari",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "one of the world's great breakfasts: kulcha nihari, slow-cooked mutton with the softest bread in India",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Ali Hussain Sheermal",
+   "area": "Sheermal Wali Gali, Nakhas",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Sheermal Wali Gali, behind Nakhas Police Chowki, Nakhas, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ali+Hussain+Sheermal+Nakhas+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Sheermal",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Saffron and milk flatbread baked by the same family for about 200 years"
+    }
+   ]
+  },
+  {
+   "name": "Kareem Kababi",
+   "area": "Aminabad",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Masjid Khawas, Maulviganj, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kareem+Kababi+Aminabad+Lucknow",
+   "verdict": "Loved it",
+   "quote": "melt-in-your-mouth galouti kebabs",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Galouti kebab",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "melt-in-your-mouth galouti kebabs",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Kebab burger",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Boti kebab paratha roll",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Lalla Biryani",
+   "area": "Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Chowk Chaupatiyan Chauraha, Baradari Road, Chaupatiyan, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Lalla+Biryani+Chaupatiyan+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Lucknowi mutton biryani",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Sells out within a few hours every day"
+    }
+   ]
+  },
+  {
+   "name": "Dastarkhwan",
+   "area": "Kaiserbagh",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "20 Wala Qadar Road, Kaiserbagh, Lucknow, Uttar Pradesh 226001, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Dastarkhwan+Wala+Qadar+Road+Kaiserbagh+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken masala",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the chicken masala I’d been dreaming about all day",
+     "t": null,
+     "notes": "Cooked on a giant tawa"
+    },
+    {
+     "name": "Shami kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Mutton rogan josh",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

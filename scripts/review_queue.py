@@ -13,7 +13,12 @@ sys.path.insert(0, str(Path(__file__).parent))
 import parse  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-BATCH = int(sys.argv[1]) if len(sys.argv) > 1 else 40
+_ap = __import__("argparse").ArgumentParser()
+_ap.add_argument("batch", nargs="?", type=int, default=40)
+parse.add_channel_arg(_ap)
+_args = _ap.parse_args()
+BATCH = _args.batch
+parse.set_channel(_args.channel)
 
 
 def reasons(video: dict, rests: list[dict], raw: dict) -> list[str]:
@@ -57,7 +62,7 @@ def main() -> None:
             "id": raw["id"], "title": raw["title"], "date": video["date"], "why": why, "text": text.strip(),
             "parsed": [{k: r[k] for k in ("name", "address", "maps_link", "dishes")} for r in rests],
         })
-    out = ROOT / "data" / "review"
+    out = parse.DATA / "review"
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("batch_*.json"):
         old.unlink()

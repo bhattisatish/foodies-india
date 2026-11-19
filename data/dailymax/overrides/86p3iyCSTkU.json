@@ -1,0 +1,94 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "Max eats a 120 rupee chicken biryani at A1 Biryani in Anna Nagar, then works through Chennai snacks: onion and pepper bonda at Nisha Tea Stall, fried prawn momos, a Lotus Biscoff ice cream, dahi kachori and a 30 rupee masal puri from a street cart. The biryani and the cart are his favourites.",
+  "restaurants": [
+    {
+      "name": "A1 Biryani",
+      "area": "Anna Nagar",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "Best bang-for-rupee biryani!",
+      "t": "28:21",
+      "dishes": [
+        {"name": "Chicken biryani", "price": "₹120", "verdict": "Highlight", "quote": "That is absolutely delicious!", "t": "02:37", "notes": "Sells out within a couple of hours; no seating, eaten standing."}
+      ]
+    },
+    {
+      "name": "Nisha Tea Stall",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "That was worth going back I could go- I could go there 4 or 5 more times, honestly...",
+      "t": "14:17",
+      "dishes": [
+        {"name": "Onion bonda", "price": null, "verdict": "Loved it", "quote": "I lied, the more you get this mixed in- Actually the better it gets!", "t": "06:13", "notes": null},
+        {"name": "Pepper bonda", "price": null, "verdict": "Highlight", "quote": "Honestly, this one was so good- I had to get another one", "t": "13:18", "notes": "He said two bondas and coffee came to 35 rupees."},
+        {"name": "Filter coffee", "price": "₹25", "verdict": "Good", "quote": "Wow, cheap! Cheap! Good!", "t": "07:31", "notes": null}
+      ]
+    },
+    {
+      "name": "Fried momo stall (Nepalese momos)",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "But they do a good job for a fried momo-",
+      "t": "10:53",
+      "dishes": [
+        {"name": "Fried prawn momos", "price": "₹155", "verdict": "Good", "quote": "I'm happy I did this!", "t": "10:14", "notes": "Said it was not quite what he expected from momos; liked the chili oil."}
+      ]
+    },
+    {
+      "name": "Cream Story Plus",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "This is really good ice cream",
+      "t": "16:02",
+      "dishes": [
+        {"name": "Stoned ice cream, Lotus Biscoff", "price": "₹230", "verdict": "Loved it", "quote": "The ice cream, though- With all that lotus in there... Is really good ice cream!", "t": "17:14", "notes": "Waffle cone was only okay."}
+      ]
+    },
+    {
+      "name": "Hot & Chaat",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "I'm impressed, it’s not bad- The Kachori- Is okay...",
+      "t": "22:57",
+      "dishes": [
+        {"name": "Dahi kachori", "price": null, "verdict": "Mixed", "quote": "They put too much spicy chutney But the mixture of the sweet chutney- And the dahi Is the flavor I was truly, truly missing...", "t": "23:19", "notes": "Said the stall was very clean."}
+      ]
+    },
+    {
+      "name": "Masal puri street cart",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "But this may be one of my favorite things- I've had from Chennai!",
+      "t": "26:55",
+      "dishes": [
+        {"name": "Masal puri", "price": "₹30", "verdict": "Loved it", "quote": "It's really good!", "t": "26:55", "notes": "Curry leaf and black pepper flavours; cart discovered by chance."}
+      ]
+    }
+  ]
+}

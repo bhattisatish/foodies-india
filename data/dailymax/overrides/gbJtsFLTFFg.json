@@ -1,0 +1,67 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Lucknow",
+  "summary": "Max spends his last morning in Lucknow in the rain, eating cake at a coffee roastery, chole bhature, basket chaat and halwa, shopping for sports gear, and finishing with mutton galouti kebabs and sheermal at Tunday Kababi.",
+  "restaurants": [
+    {
+      "name": "Roastery Coffee",
+      "area": null,
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "But even if you aren't a coffee person the cake is reason enough to come here",
+      "t": "04:25",
+      "dishes": [
+        {"name": "Twice-baked chocolate cake", "price": null, "verdict": "Loved it", "quote": "oh my gosh I'm having a huge slice of brownie for breakfast", "t": "04:25", "notes": null},
+        {"name": "Latte", "price": null, "verdict": "Good", "quote": "Very light roasted but the latte is done perfectly", "t": "03:56", "notes": null}
+      ]
+    },
+    {
+      "name": "Chole Bhature shop (45 years old)",
+      "area": null,
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Chola is like a little bit spicy it's hearty it's got oiliness so much ghee in it",
+      "t": "12:08",
+      "dishes": [
+        {"name": "Chole Bhature", "price": "60 rupees", "verdict": "Loved it", "quote": "but look at the chickpeas here they're massive they're plump they're gorgeous", "t": "10:01", "notes": "Price of 60 rupees covered the chole bhature and the halwa."},
+        {"name": "Cashew halwa", "price": null, "verdict": "Good", "quote": "nice way to finish the meal", "t": "12:08", "notes": null}
+      ]
+    },
+    {
+      "name": "Royal Cafe",
+      "area": null,
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "this is like one of the must eat places in Lucknow",
+      "t": "15:17",
+      "dishes": [
+        {"name": "Basket chaat", "price": null, "verdict": "Loved it", "quote": "that yogurt that high quality yogurt it's got a sweetness to it", "t": "17:12", "notes": "Host said the portion could be split among four people."}
+      ]
+    },
+    {
+      "name": "Tunday Kababi",
+      "area": null,
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "no man this is perfect so good",
+      "t": "44:18",
+      "dishes": [
+        {"name": "Mutton kebabs", "price": "120", "verdict": "Highlight", "quote": "that is delicious though it's kind of like your grandma's meatloaf but lighter and better so special", "t": "43:32", "notes": null},
+        {"name": "Sheermal", "price": "17", "verdict": "Good", "quote": "it's a saffron little bread", "t": "42:28", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max eats his way through Juhu Beach in Mumbai after parasailing: a coconut, a 50 rupee beach samosa, fresh fruit, Rajasthani pav bhaji and a butterscotch malai gola. He enjoys the pav bhaji and loves the gola, while finding the samosa only okay.",
+  "restaurants": [
+    {
+      "name": "Coconut seller on Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "sweet? sweet you're right nice and sweet",
+      "t": "00:28",
+      "dishes": [
+        {"name": "Sweet coconut", "price": "80 rupees", "verdict": "Good", "quote": "sweet? sweet you're right nice and sweet", "t": "00:28", "notes": "Host noted the coconut was Singaporean, sweet but with no meat inside."}
+      ]
+    },
+    {
+      "name": "Samosa vendor on Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "the samosa's not that good but like I said it's probably nostalgic",
+      "t": "05:26",
+      "dishes": [
+        {"name": "Samosa with chutney and chilies", "price": "50 rupees", "verdict": "Mixed", "quote": "not bad okay Taste good with the chili", "t": "04:16", "notes": null}
+      ]
+    },
+    {
+      "name": "Fruit and chaat table on Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "not bad for mysterious Indian fruit",
+      "t": "10:32",
+      "dishes": [
+        {"name": "Singhara (water chestnut)", "price": "20", "verdict": "Mixed", "quote": "very very plain just kind of watery not bad for mysterious Indian fruit", "t": "10:32", "notes": "Price said as \"20 rupee\"."}
+      ]
+    },
+    {
+      "name": "Rajasthani pav bhaji stall on Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "you can probably find better in restaurants but there's just something about this view you can't beat",
+      "t": "16:15",
+      "dishes": [
+        {"name": "Rajasthani pav bhaji", "price": "150", "verdict": "Good", "quote": "this is more like a homey almost feel like your mom or grandma would make something like this", "t": "15:19", "notes": "Extra pav was 10."}
+      ]
+    },
+    {
+      "name": "Gola stall on Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh I'm in love with this it's so good",
+      "t": "20:09",
+      "dishes": [
+        {"name": "Butterscotch malai gola", "price": "120", "verdict": "Highlight", "quote": "this is actually so good", "t": "21:07", "notes": "Price said as \"120 ... Beach price\"; the host later mentions paying about 240 in total."}
+      ]
+    }
+  ]
+}

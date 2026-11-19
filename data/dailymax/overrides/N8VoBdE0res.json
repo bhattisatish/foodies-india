@@ -1,0 +1,41 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "Max checks into a sea-view room at the Leela Palace in Chennai after a two-level upgrade and tours it. He has the hotel's afternoon tea time and a tasting-menu dinner at the hotel's Jamavar restaurant, where the dal makhani stands out.",
+  "restaurants": [
+    {
+      "name": "Leela Palace tea time",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "but this is changing my mind this is blowing my mind a little bit",
+      "t": "15:51",
+      "dishes": [
+        {"name": "Mini samosa", "price": null, "verdict": "Loved it", "quote": "that's samosa was delicious", "t": "14:18", "notes": "Part of the hotel's tea time buffet, which was extra on top of his room rate"},
+        {"name": "Broccoli and sweetcorn sandwich", "price": null, "verdict": "Good", "quote": "and it kind of works I kind of like it", "t": "14:52", "notes": null},
+        {"name": "Scone and pastries", "price": null, "verdict": "Loved it", "quote": "every single one was spot on", "t": "16:51", "notes": "Includes a lamb puff pastry and charcoal bread chicken salad bite"}
+      ]
+    },
+    {
+      "name": "Jamavar, Leela Palace",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "I know that daul mudgee is their signature here but their lamb all their lamb dish has been out of this world",
+      "t": "34:48",
+      "dishes": [
+        {"name": "Dal makhani", "price": null, "verdict": "Highlight", "quote": "Daul mudgee is a must", "t": "36:19", "notes": "Transcript spells it 'daul mudgee'; he says he would come back every night for it"},
+        {"name": "Lamb kebab starter", "price": null, "verdict": "Loved it", "quote": "this lamb kebab is so soft and so tender", "t": "29:42", "notes": "Reminds him of the kebab at Tunday Kebabi in Lucknow"},
+        {"name": "Fish curry with rice-flour pancake", "price": null, "verdict": "Loved it", "quote": "but in that fish curry that is gorgeous", "t": "33:54", "notes": null},
+        {"name": "Okra and tomato (ladyfingers)", "price": null, "verdict": "Good", "quote": "just two things that should go together", "t": "34:20", "notes": null}
+      ]
+    }
+  ]
+}

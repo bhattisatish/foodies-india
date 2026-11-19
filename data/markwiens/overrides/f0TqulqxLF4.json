@@ -1,0 +1,134 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kozhikode",
+ "summary": "Mark eats his way around Kozhikode (Calicut), Kerala, with the fish fry at Amma Hotel as the highlight. He then has afternoon snacks, soy protein, fruit snacks, shave ice and fried snacks by Calicut beach.",
+ "restaurants": [
+  {
+   "name": "Amma Hotel",
+   "area": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "One of the best meals I ate in Kerala.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fish fry (king fish and pomfret) with South Indian meal",
+     "price": "1,500 INR",
+     "verdict": "Highlight",
+     "quote": "the most amazing fish fry I’ve ever had",
+     "t": null,
+     "notes": "Total price for 6 people; meal served on a banana leaf with rice and curry"
+    }
+   ]
+  },
+  {
+   "name": "Zain’s Hotel",
+   "area": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Afternoon snacks and tea",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Soy protein street vendor",
+   "area": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It was insanely delicious.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Soy protein",
+     "price": "50 INR",
+     "verdict": "Loved it",
+     "quote": "It was insanely delicious.",
+     "t": null,
+     "notes": "Price per bag; chunks with spices and curry leaves"
+    }
+   ]
+  },
+  {
+   "name": "Fruit snack stall at Calicut beach",
+   "area": "Calicut beach",
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fruit with chutney",
+     "price": "5 INR",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Price per piece"
+    }
+   ]
+  },
+  {
+   "name": "Shave ice stall at Calicut beach",
+   "area": "Calicut beach",
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "the best Indian street food of the night was the shave ice",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Shave ice",
+     "price": "20 INR",
+     "verdict": "Loved it",
+     "quote": "the best Indian street food of the night was the shave ice",
+     "t": null,
+     "notes": "Price per cup; pickled beets, cucumbers and spicy chilies"
+    }
+   ]
+  },
+  {
+   "name": "Fried snack stall in Kozhikode",
+   "area": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kerala fried street food snacks",
+     "price": "200 INR",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Price for everything"
+    }
+   ]
+  }
+ ]
+}

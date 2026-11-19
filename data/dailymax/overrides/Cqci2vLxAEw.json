@@ -1,0 +1,38 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Ahmedabad",
+  "summary": "Max lands in Ahmedabad for the first time, haggles for an airport rickshaw, and has maska bun and coffee at New Irani Restaurant. After visiting Jama Masjid he has a Gujarati breakfast of fafda and jalebi at Chandravilas on Gandhi Road, watching the kitchen make jalebi and fafda.",
+  "restaurants": [
+    {
+      "name": "New Irani Restaurant",
+      "area": null,
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "wow that's probably one of my favorite Irani tea or sorry coffees I've ever had nice flavor very nice very nice",
+      "t": "08:16",
+      "dishes": [
+        {"name": "Maska bun", "price": null, "verdict": "Loved it", "quote": "mixture just melts in your mouth it's not sweet", "t": "08:16", "notes": "Bun with butter and fresh cream"},
+        {"name": "Irani coffee", "price": null, "verdict": "Highlight", "quote": "that is one of my favorite like I said Irani coffees I've ever had it goes with this perfectly", "t": "08:55", "notes": null}
+      ]
+    },
+    {
+      "name": "Chandravilas",
+      "area": "Gandhi Road",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "that's a cool spot actually",
+      "t": "33:06",
+      "dishes": [
+        {"name": "Fafda", "price": null, "verdict": "Mixed", "quote": "that's not at all the texture I was expecting from this I thought it's gonna be crunchier than it really is", "t": "29:20", "notes": "Served with a papaya salad and curry-leaf mixture"},
+        {"name": "Jalebi", "price": null, "verdict": "Mixed", "quote": "I was not expecting so much like of a sugar sweetness from it but there really is", "t": "31:33", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max takes a rickshaw across Delhi with a driver named Pao to a famous snack shop for its huge bread and paneer pakoras. He eats both with chole, finishes with a sweet lassi, and tips the driver at the end.",
+  "restaurants": [
+    {
+      "name": "Gopal Sweets Corner",
+      "area": null,
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "we got here so lucky they were just running up to pakora and now we're out of here that was delicious",
+      "t": "16:21",
+      "dishes": [
+        {"name": "Paneer pakora", "price": null, "verdict": "Highlight", "quote": "that paneer cheese is a must if you come here you gotta get that cheese oh my gosh that is insanely delicious", "t": "12:19", "notes": "Served with chole and tamarind chutney"},
+        {"name": "Bread pakora", "price": null, "verdict": "Good", "quote": "the bread pick water is good but to me the thing that's special here you got to come here for is that by near a quarter", "t": "13:25", "notes": "Transcript garbled; the host says the paneer one is the special one"},
+        {"name": "Sweet lassi", "price": null, "verdict": null, "quote": "the spice the richness all the flavor wash it down with a sweet lassi", "t": "15:35", "notes": null}
+      ]
+    }
+  ]
+}

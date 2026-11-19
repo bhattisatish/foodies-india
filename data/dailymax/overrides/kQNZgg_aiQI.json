@@ -1,0 +1,66 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "A day in Chennai: Max buys slides, tries his first Chennai chai, a brownie at a cafe and a paan from a clean stall, then eats cheese puffs at a pastry shop and shares rose milk with a group of university students who teach him some Tamil.",
+  "restaurants": [
+    {
+      "name": "Chai stall near T. Nagar",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": null,
+      "dishes": [
+        {"name": "Chai", "price": "12", "verdict": null, "quote": null, "t": null, "notes": "Frothy, creamy chai he compared to teh tarik; popular with young people."}
+      ]
+    },
+    {
+      "name": "Emilia's Cafe and Creamery",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "okay good stuff here brownie Walnut there're so many cakes I have to go brownie though",
+      "t": "12:55",
+      "dishes": [
+        {"name": "Walnut brownie", "price": null, "verdict": "Good", "quote": "You can just hear the ooey and gooeyness that brownie", "t": "12:55", "notes": null}
+      ]
+    },
+    {
+      "name": "Paan stall",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I find his is the perfect balance it wasn't too big It wasn't too over the top",
+      "t": "15:20",
+      "dishes": [
+        {"name": "Paan", "price": "30 rupees", "verdict": "Good", "quote": "very good small morning paan this is beautiful it's not too much", "t": "15:20", "notes": "Betel-nut-free paan; the stall was very clean."}
+      ]
+    },
+    {
+      "name": "Pastry and snack shop (cheese pop)",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Look at the street busy area always people piling in for snacks here at this place",
+      "t": "22:39",
+      "dishes": [
+        {"name": "Cheese pop", "price": "32", "verdict": "Highlight", "quote": "That is delicious that cheese one that's one of the best little pastries I've ever had", "t": "23:57", "notes": null},
+        {"name": "Capsicum pop", "price": null, "verdict": "Good", "quote": "actually it might be the pastry that is delicious", "t": "22:39", "notes": null},
+        {"name": "Rose milk", "price": null, "verdict": "Mixed", "quote": "I should have stuck with the chocolate milk I'm just kidding man I'm liking it", "t": "26:08", "notes": null}
+      ]
+    }
+  ]
+}

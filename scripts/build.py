@@ -6,12 +6,17 @@ page works from file://, any static host, or as a single-file artifact).
 
 import json
 import re
+import argparse
+import sys
 from difflib import SequenceMatcher
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw"
+sys.path.insert(0, str(Path(__file__).parent))
+from channels import CHANNELS, add_channel_arg, data_dir  # noqa: E402
+
+LEVELS = {5: "Highlight", 4: "Loved it", 3: "Good", 2: "Mixed", 1: "Not for me"}
 
 CITY_ALIASES = {
     "bangalore": "Bengaluru", "bengaluru": "Bengaluru", "mysore": "Mysuru", "mysuru": "Mysuru",
@@ -92,9 +97,20 @@ def norm_city(c: str | None) -> str | None:
     return CITY_ALIASES.get(c.lower(), c)
 
 
+def site_path(slug: str) -> Path:
+    return ROOT / "site" / ("index.html" if slug == "foodloverstv" else f"{slug}/index.html")
+
+
 def main() -> None:
-    rests = load(ROOT / "data" / "restaurants.json", [])
-    videos = {v["id"]: v for v in load(ROOT / "data" / "videos.json", [])}
+    ap = argparse.ArgumentParser()
+    add_channel_arg(ap)
+    slug = ap.parse_args().channel
+    ch = CHANNELS[slug]
+    DATA = data_dir(slug)
+    RAW = DATA / "raw"
+    want_country = ch["site_country"]
+    rests = load(DATA / "restaurants.json", [])
+    videos = {v["id"]: v for v in load(DATA / "videos.json", [])}
     links = load(RAW / "maps_links.json", {})
     goog = load(RAW / "status_google.json", {})
     osm = load(RAW / "status_osm.json", {})
@@ -103,7 +119,9 @@ def main() -> None:
         return r.get("maps_link") or f"{(r.get('name') or '').strip().lower()}|{(r.get('address') or '').strip().lower()}"
 
     out = []
+    hidden = 0
     for r in rests:
+        vid = videos.get(r["video_id"], {})
         ml = links.get(r.get("maps_link") or "", {})
         k = key_of(r)
         g = (goog.get(k) or {}).get("match") or {}
@@ -124,6 +142,12 @@ def main() -> None:
             if not (a in b or b in a) and SequenceMatcher(None, a, b).ratio() < 0.45:
                 # parsed name is probably an address fragment; the Maps link pointed at Google's place
                 name = g["name"]
+        country = r.get("country") or vid.get("country")
+        if g.get("address", "").endswith(", India"):
+            country = "India"
+        if want_country and country != want_country:
+            hidden += 1  # kept in data/<slug>/restaurants.json, not published
+            continue
         dishes = r.get("dishes") or []
         ratings = [d["rating"] for d in dishes if d.get("rating") is not None]
         out.append({
@@ -134,8 +158,10 @@ def main() -> None:
             "address": r.get("address") or g.get("address"),
             "phone": r.get("phone"),
             "city": norm_city(city_from_google(g.get("address")) if gconf in ("high", "medium") else None)
-            or norm_city(r.get("city")),
-            "state": state_of(g.get("address"), r.get("address"), ml.get("gmaps_address")),
+            or norm_city(r.get("city")) or norm_city(vid.get("place")),
+            "state": r.get("state") or state_of(g.get("address"), r.get("address"), ml.get("gmaps_address")),
+            "area": r.get("area"),
+            "verdict": r.get("verdict"), "q": r.get("quote"), "ts": r.get("t"),
             "lat": ml.get("lat") or (g.get("lat") if gconf in ("high", "medium") else None),
             "lng": ml.get("lng") or (g.get("lng") if gconf in ("high", "medium") else None),
             "maps": r.get("maps_link"),
@@ -150,9 +176,11 @@ def main() -> None:
             or f"{(name or '').lower().strip()}|{(r.get('city') or '').lower()}",
             "cuisine": o.get("cuisine"),
             "dishes": [
-                {"n": d["name"], "r": d.get("rating"), "p": d.get("price"), "t": d.get("notes")} for d in dishes
+                {k: v for k, v in {"n": d["name"], "r": d.get("rating"), "p": d.get("price"), "t": d.get("notes"),
+                                   "q": d.get("quote"), "ts": d.get("t")}.items() if v is not None}
+                for d in dishes
             ],
-            "best": max(ratings) if ratings else None,
+            "best": max(ratings) if ratings else {v: k for k, v in LEVELS.items()}.get(r.get("verdict")),
             "avg": round(sum(ratings) / len(ratings), 2) if ratings else None,
         })
 
@@ -186,17 +214,25 @@ def main() -> None:
         }
         for vid, v in videos.items() if vid in used
     }
+    mode = "score" if slug == "foodloverstv" else "verdict"
     data = {
         "generated": date.today().isoformat(),
-        "channel": "https://www.youtube.com/@FoodLoversTV",
+        "slug": slug,
+        "mode": mode,  # score: dishes rated out of 10; verdict: levels 1-5 from the host's own words
+        "levels": LEVELS if mode == "verdict" else None,
+        "channel": f"https://www.youtube.com/{ch['handle']}",
+        "channel_name": ch["name"],
+        "host": ch["host"],
+        "country": want_country,
         "n_videos_scanned": len(videos),
         "restaurants": out,
         "videos": vids,
     }
-    (ROOT / "data" / "site_data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    (DATA / "site_data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
     tpl = (ROOT / "site" / "template.html").read_text()
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    page = tpl.replace("/*__DATA__*/null", blob)
+    title = "Rated Eats Index" if slug == "foodloverstv" else f"{ch['name']} {want_country or ''} Eats".replace("  ", " ")
+    page = tpl.replace("/*__DATA__*/null", blob).replace("__TITLE__", title)
     # standalone document for static hosting (GitHub Pages, file://)
     head = (
         '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
@@ -205,14 +241,25 @@ def main() -> None:
         'body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n'
     )
     i = page.index("<div class=\"wrap\">")
-    (ROOT / "site" / "index.html").write_text(head + page[:i] + "</head>\n<body>\n" + page[i:] + "\n</body>\n</html>\n")
+    out_path = site_path(slug)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    # links between the channel pages (static site only; an artifact has no sibling pages)
+    rel = "" if slug == "foodloverstv" else "../"
+    nav = " · ".join(
+        f'<a href="{rel}{"" if s2 == "foodloverstv" else s2 + "/"}index.html"'
+        + (' aria-current="page"' if s2 == slug else "") + f">{c2['name']}</a>"
+        for s2, c2 in CHANNELS.items()
+    )
+    static = page.replace("<!--NAV-->", f'<nav class="chnav" aria-label="Channels">{nav}</nav>')
+    out_path.write_text(head + static[:i] + "</head>\n<body>\n" + static[i:] + "\n</body>\n</html>\n")
     # fragment for hosts that supply their own document skeleton (claude.ai artifact)
-    (ROOT / "data" / "artifact.html").write_text(page)
+    (DATA / "artifact.html").write_text(page)
     st = {}
     for r in out:
         st[r["status"]] = st.get(r["status"], 0) + 1
-    print(f"{len(out)} restaurants from {len(vids)} videos; status: {st}")
-    print(f"site/index.html: {len(blob) / 1e6:.2f} MB of data")
+    print(f"{len(out)} restaurants from {len(vids)} videos; status: {st}"
+          + (f"; {hidden} outside {want_country} kept in data only" if want_country else ""))
+    print(f"{out_path.relative_to(ROOT)}: {len(blob) / 1e6:.2f} MB of data")
 
 
 if __name__ == "__main__":

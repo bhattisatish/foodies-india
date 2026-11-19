@@ -1,0 +1,51 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Lucknow",
+  "summary": "Max eats mutton nihari with kulcha at a 140-year-old shop in Lucknow's Chowk, then drinks Raja Thandi, a herbal milk drink, and finds an old sweet shop in the back alleys serving malai paan. He shops for Nawabi shoes in between.",
+  "restaurants": [
+    {
+      "name": "Raheem's",
+      "area": "Chowk",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "that was a good spot",
+      "t": "09:34",
+      "dishes": [
+        {"name": "Mutton nihari", "price": null, "verdict": "Good", "quote": "a beautiful dish I wish it had more just red chili heat from it", "t": "04:35", "notes": "Bill for nihari, kulcha and fennel/sugar was 187 rupees, one kulcha 20."},
+        {"name": "Kulcha", "price": "20", "verdict": "Loved it", "quote": "the Kulcha though what does it for me again look at the air pocket look at those layers this is the perfect boat right here", "t": "05:29", "notes": null}
+      ]
+    },
+    {
+      "name": "Raja Thandi",
+      "area": null,
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "it's very good feels good on the stomach very nice",
+      "t": "17:03",
+      "dishes": [
+        {"name": "Raja Thandi (herbal milk drink)", "price": "50 rupees", "verdict": "Good", "quote": "it's actually really smooth and light on the stomach", "t": "17:03", "notes": "Vendor did not let him pay; he said it was not as gingery as expected."}
+      ]
+    },
+    {
+      "name": "Old sweet shop (est. 1805) in Chowk back alleys",
+      "area": "Chowk",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "that was so lucky it was such a lucky find",
+      "t": "35:59",
+      "dishes": [
+        {"name": "Malai paan", "price": null, "verdict": "Highlight", "quote": "honestly it's one of the best things in the world because you get the Indian cashews Indian cashews are so sweet so flavorful so creamy", "t": "34:47", "notes": "Bought two more to go."}
+      ]
+    }
+  ]
+}

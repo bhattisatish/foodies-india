@@ -1,0 +1,224 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Amritsar",
+ "summary": "Mark eats his way through Amritsar's Punjabi street food in 24 hours with Guriqbal and Anubhav Sapra. Stops include kulchas, jalebi, dhabas, goat feet, tea and roast chicken.",
+ "restaurants": [
+  {
+   "name": "Pehalwan Kulcha",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/jmYu27ACMKpU4F7NA",
+   "verdict": "Loved it",
+   "quote": "Amritsari Kulcha, a stuffed bread baked in a tandoor and brushed with ghee, it’s unbelievable.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Amritsari kulcha",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "it’s unbelievable",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Gurdass Ram Jalebian Wala",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/1qj1uuxdeGjuSQxUA",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Jalebi",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Kesar Da Dhaba",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/GD6fy4D3KQgx7WoJ6",
+   "verdict": "Highlight",
+   "quote": "absolutely a must eat when you’re in Amritsar, India",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Urad dal",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Palak paneer",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Channa masala",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Aloo paratha",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Missi roti",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Tara Chand Paneer Bhurji Wala",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "This was a great street food spot for Paneer Bhurji.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Paneer bhurji",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Chache Da Dhaba",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/4Xic6W5JNJavz2Au7",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Goat feet (Kharore Makhani)",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Giani Tea Stall",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/4UK1CXb8nQ1a2WMU6",
+   "verdict": "Loved it",
+   "quote": "one of India’s best tea stalls",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Tea",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Beera Chicken House",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/sL1La5gacnsD4FNq7",
+   "verdict": "Loved it",
+   "quote": "Their roast chicken was eaten by Anthony Bourdain, and it’s as tasty as it’s always been.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Roast chicken",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "it’s as tasty as it’s always been",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Makhan Fish and Chicken Corner",
+   "area": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/JvULGZw2tkeWt4vG6",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mutton tikka",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Tandoori chicken",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Butter chicken",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

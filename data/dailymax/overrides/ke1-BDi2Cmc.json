@@ -1,0 +1,92 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max's first day back in India, walking around Chandni Chowk and Jama Masjid in Old Delhi. He eats chole kulche, drinks his first chai and a fresh juice, tries nankhatai cookies, a kachori and jalebi with rabri, and shops for sunglasses, a backpack and cologne.",
+  "restaurants": [
+    {
+      "name": "Lotan Chole Kulche Wala",
+      "area": "Chandni Chowk",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": "https://goo.gl/maps/RMFkTZPPH8ck2CY4A",
+      "verdict": "Loved it",
+      "quote": "Great morning because of you.",
+      "t": "07:11",
+      "dishes": [
+        {"name": "Chole kulche", "price": "70", "verdict": "Loved it", "quote": "You get a nice scoop of the chole. It's so buttery, so creamy, so rich.", "t": "05:52", "notes": "The buttered kulcha was 70; a plain one was 30."}
+      ]
+    },
+    {
+      "name": "Chai stall in the Chandni Chowk alleys",
+      "area": "Chandni Chowk",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I forget how much ginger, and just flavor, is in this cup of chai.",
+      "t": "09:59",
+      "dishes": [
+        {"name": "Chai", "price": "10 rupees", "verdict": "Good", "quote": "I forget how much ginger, and just flavor, is in this cup of chai.", "t": "09:59", "notes": "His first chai back in India."}
+      ]
+    },
+    {
+      "name": "Juice walla near Chandni Chowk",
+      "area": "Chandni Chowk",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": "https://goo.gl/maps/wMZSCRRJy83aGART8",
+      "verdict": "Loved it",
+      "quote": "I love stuff like this, man. It's refreshing. It's sour. Actually has flavor.",
+      "t": "14:28",
+      "dishes": [
+        {"name": "Fresh sweet lime juice with black salt", "price": null, "verdict": "Loved it", "quote": "First one that is incredible and a little bit orgasmic.", "t": "15:31", "notes": "Price was unclear (he heard both 15 and 50)."}
+      ]
+    },
+    {
+      "name": "Nankhatai cookie maker in the alley",
+      "area": "Chandni Chowk",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Oh, man. That was a find for me right there.",
+      "t": "22:26",
+      "dishes": [
+        {"name": "Nankhatai", "price": "60 rupees for 300 grams", "verdict": "Loved it", "quote": "Crumbly fall apart like a shortbread. Beautiful. So good.", "t": "21:56", "notes": "Strong cardamom flavour."}
+      ]
+    },
+    {
+      "name": "Jung Bahadur Kachori Wala",
+      "area": "Chandni Chowk",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": "https://g.page/jbkachoriwala?share",
+      "verdict": "Good",
+      "quote": "Very good. Number one.",
+      "t": "29:31",
+      "dishes": [
+        {"name": "Kachori", "price": "30 rupees", "verdict": "Good", "quote": "I wish they would break it up. It's like my one wish.", "t": "28:44", "notes": "Very dense and hard to eat; a diner from Jaipur called it one of the finest in India."}
+      ]
+    },
+    {
+      "name": "Old Famous Jalebi Wala",
+      "area": "Chandni Chowk",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": "https://goo.gl/maps/6Gd2JeE4zmCuU5GN8",
+      "verdict": "Highlight",
+      "quote": "Most famous Jalebi all of India.",
+      "t": "47:04",
+      "dishes": [
+        {"name": "Jalebi with rabri", "price": "90 rupees", "verdict": "Loved it", "quote": "Ohhh that's what dreams are made of. Delicious as always.", "t": "52:23", "notes": "Shop says it has been selling since 1884."}
+      ]
+    }
+  ]
+}

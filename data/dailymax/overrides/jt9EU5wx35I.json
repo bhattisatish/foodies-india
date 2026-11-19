@@ -1,0 +1,22 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max heads to Juhu beach in Mumbai, buys sunglasses, and books a parasailing ride for 1500 rupees. Food is minimal: a quick cup of chai at a roadside stall on the way.",
+  "restaurants": [
+    {
+      "name": "Chai stall on the way to Juhu beach",
+      "area": "Juhu",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": null,
+      "dishes": [
+        {"name": "Chai", "price": "10 rupees", "verdict": null, "quote": null, "t": null, "notes": "Locals would not let him pay for their cups."}
+      ]
+    }
+  ]
+}

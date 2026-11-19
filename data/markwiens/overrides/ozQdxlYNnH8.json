@@ -1,0 +1,113 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Thiruvananthapuram",
+ "summary": "Mark Wiens eats his way around Thiruvananthapuram, Kerala, from a country chicken curry restaurant to mutton curry and dosa, Kerala paratha from a street van, vadas and omelets.",
+ "restaurants": [
+  {
+   "name": "Kerala Traditional Restaurant",
+   "area": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I loved this restaurant, the owner, and the delicious spices and flavors.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Country chicken curry",
+     "price": "790 INR ($11.01) total for 6 people",
+     "verdict": "Loved it",
+     "quote": "The flavor was unbelievably tasty.",
+     "t": null,
+     "notes": "Made in a huge pan"
+    }
+   ]
+  },
+  {
+   "name": "Meat curry and dosa stop",
+   "area": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mutton curry and dosa",
+     "price": "720 INR ($10.04) total for everything",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Irani Fast Food and Catering",
+   "area": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Irani Fast Food and Catering is an amazing street food van",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kerala paratha with beef fry or curry",
+     "price": "90 INR ($1.25) per plate",
+     "verdict": "Loved it",
+     "quote": "one of the fluffiest and crunchiest parathas I’ve ever had. The texture was outstanding.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Vada stall",
+   "area": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "It was delicious.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Vadas with chutneys and eggs",
+     "price": "40 INR ($0.55) per plate",
+     "verdict": "Good",
+     "quote": "It was delicious.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Omelet stall",
+   "area": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Omelet varieties",
+     "price": "60 INR ($0.83) per omelet",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,585 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mumbai",
+ "summary": "A long Mumbai food-tour compilation in which Max eats his way through the city, from pani puri, chaat, biryani and puri-chole to flaming pizza, Juhu Beach snacks, Khau Gully kebabs and sweets, pav bhaji and dried snacks. He rates most stops positively and picks out the chaat, dum biryani, puri-chole, falooda and Sardar pav bhaji.",
+ "restaurants": [
+  {
+   "name": "Elco Pani Puri Centre",
+   "area": "Bandra",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "oh really nice nice crispy PNY",
+   "t": "00:33",
+   "dishes": [
+    {
+     "name": "Pani puri (6 pieces)",
+     "price": "80",
+     "verdict": "Good",
+     "quote": "oh really nice nice crispy PNY",
+     "t": "00:33",
+     "notes": "Host stressed how hygienic the stall is, with gloves and covered ingredients."
+    }
+   ]
+  },
+  {
+   "name": "Coffee roasters and bakehouse (espresso croissant, name unclear in transcript)",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "this is one of the coolest coffee shops I found",
+   "t": "05:41",
+   "dishes": [
+    {
+     "name": "Espresso croissant",
+     "price": "300 rupees",
+     "verdict": "Loved it",
+     "quote": "what I loved about there is that Quant man it was filled with cream and flavor",
+     "t": "08:55",
+     "notes": "Price said as \"this is like 300 rupees\"; host was unsure of it."
+    }
+   ]
+  },
+  {
+   "name": "Persian Darbar",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I've never seen just chunks of chicken be that soft and tender before",
+   "t": "16:01",
+   "dishes": [
+    {
+     "name": "Chicken dum biryani",
+     "price": "295",
+     "verdict": "Loved it",
+     "quote": "there is something about this bidani where there's like this sweetness coming from it",
+     "t": "16:01",
+     "notes": "Host said it was his favorite compared with his Hyderabad and Lucknow biryanis."
+    }
+   ]
+  },
+  {
+   "name": "Ram & Shyam Chaat",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "that was delicious wow yeah may have been the favorite shot I've had a long time",
+   "t": "24:01",
+   "dishes": [
+    {
+     "name": "Sev puri",
+     "price": "80",
+     "verdict": "Highlight",
+     "quote": "that's just every flavor I want",
+     "t": "21:59",
+     "notes": "Fourth-generation stall, 65 years old. Price said as \"it's all 80\"."
+    }
+   ]
+  },
+  {
+   "name": "Samosa stall (12 rupee samosa)",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "you're not going to get a better bite for 12 rupees than that right there",
+   "t": "27:39",
+   "dishes": [
+    {
+     "name": "Samosa with chutney",
+     "price": "12 rupees",
+     "verdict": "Loved it",
+     "quote": "you're not going to get a better bite for 12 rupees than that right there",
+     "t": "27:39",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Puri Wala (restaurant since 1848)",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "oh my gosh I just found gold this is where it's at",
+   "t": "31:17",
+   "dishes": [
+    {
+     "name": "Puri with chickpea and potato masala",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "this is incredible so fragrant that fresh Fry on",
+     "t": "31:17",
+     "notes": "Total bill was 155 for the meal."
+    },
+    {
+     "name": "Pumpkin and mustard sabzi",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "that's almost got to be the specialty here and it blows my mind",
+     "t": "33:07",
+     "notes": "Free side."
+    },
+    {
+     "name": "Lassi",
+     "price": null,
+     "verdict": "Good",
+     "quote": "little creamy thick Tangy Sweet",
+     "t": "37:11",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Pizza by the Bay",
+   "area": "Back Bay",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "you're getting your money's worth",
+   "t": "46:21",
+   "dishes": [
+    {
+     "name": "Flaming chicken supreme pizza",
+     "price": "1500 rupees",
+     "verdict": "Good",
+     "quote": "I like the marinade on the chicken I like the crunch I like the Char on the peppers",
+     "t": "44:04",
+     "notes": "Host was hoping for more flame."
+    }
+   ]
+  },
+  {
+   "name": "Naturals Ice Cream",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "coffee Walnut was a good idea",
+   "t": "49:19",
+   "dishes": [
+    {
+     "name": "Coffee walnut ice cream cone",
+     "price": "80 rupees",
+     "verdict": "Good",
+     "quote": "coffee Walnut was a good idea",
+     "t": "49:19",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Dosa stall in a beachside food street",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "DOA was good flavor's good not crunchy like I like",
+   "t": "57:55",
+   "dishes": [
+    {
+     "name": "Open cheese paneer dosa",
+     "price": "210",
+     "verdict": "Good",
+     "quote": "that's so good don't believe me believe all the people here",
+     "t": "56:54",
+     "notes": "Host found it not crunchy and gave a third away."
+    }
+   ]
+  },
+  {
+   "name": "Coconut seller on Juhu Beach",
+   "area": "Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "sweet you're right nice and sweet",
+   "t": "59:07",
+   "dishes": [
+    {
+     "name": "Sweet coconut",
+     "price": "80 rupees",
+     "verdict": "Good",
+     "quote": "sweet you're right nice and sweet",
+     "t": "59:07",
+     "notes": "Singaporean coconut, sweet but no meat inside."
+    }
+   ]
+  },
+  {
+   "name": "Samosa vendor on Juhu Beach",
+   "area": "Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Mixed",
+   "quote": "the Samosa not that good but like I said it's probably nostalgic",
+   "t": "62:44",
+   "dishes": [
+    {
+     "name": "Samosa with chutney and chilies",
+     "price": "50 rupees",
+     "verdict": "Mixed",
+     "quote": "not bad but it's good with the chili",
+     "t": "61:31",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Fruit and chaat table on Juhu Beach",
+   "area": "Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Mixed",
+   "quote": "very very plain it's kind of watery not bad for mysterious Indian fruit",
+   "t": "65:23",
+   "dishes": [
+    {
+     "name": "Singhara (water chestnut)",
+     "price": "20",
+     "verdict": "Mixed",
+     "quote": "very very plain it's kind of watery not bad for mysterious Indian fruit",
+     "t": "65:23",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Rajasthani pav bhaji stall on Juhu Beach",
+   "area": "Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "you can probably find better in restaurants but there's just something about this view you can't beat",
+   "t": "70:44",
+   "dishes": [
+    {
+     "name": "Rajasthani pav bhaji",
+     "price": "150",
+     "verdict": "Good",
+     "quote": "this is more like a h homey almost feel like your mom or your grandma would make something like this",
+     "t": "69:26",
+     "notes": "Extra pav was 10."
+    }
+   ]
+  },
+  {
+   "name": "Gola stall on Juhu Beach",
+   "area": "Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "oh I'm in love with this this so good",
+   "t": "74:15",
+   "dishes": [
+    {
+     "name": "Butterscotch malai gola",
+     "price": "120",
+     "verdict": "Highlight",
+     "quote": "this is actually so good",
+     "t": "74:51",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Baba Street Corner",
+   "area": "Khau Gully",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "looks like something we would get a gas station but it's like 30 times better",
+   "t": "86:39",
+   "dishes": [
+    {
+     "name": "Chicken roll with pav",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "looks like something we would get a gas station but it's like 30 times better",
+     "t": "86:39",
+     "notes": null
+    },
+    {
+     "name": "Buffalo kebab with pav",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the ultimate crispiness the oiliness but it's not too much",
+     "t": "85:25",
+     "notes": "Host was unsure whether it was beef or buffalo; the owner said buffalo."
+    }
+   ]
+  },
+  {
+   "name": "Sweet shop in Khau Gully (Bilal's uncle's)",
+   "area": "Khau Gully",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "oh this is amazing then crispy and softy",
+   "t": "95:05",
+   "dishes": [
+    {
+     "name": "Aflatoon (dry fruit halwa)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "amazing man it's like toffee it's sweet but it's granular than sugar it melts in your",
+     "t": "89:32",
+     "notes": null
+    },
+    {
+     "name": "Pumpkin halwa",
+     "price": null,
+     "verdict": "Good",
+     "quote": "very milky milk and some something something very creamy earthy",
+     "t": "92:13",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Fire paan stall",
+   "area": "Khau Gully",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Mixed",
+   "quote": "I kind of feel like I want to throw up for a second very good one",
+   "t": "98:06",
+   "dishes": [
+    {
+     "name": "Fire paan",
+     "price": "40",
+     "verdict": "Mixed",
+     "quote": "I kind of feel like I want to throw up for a second very good one",
+     "t": "98:06",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Baba Falooda",
+   "area": "Khau Gully",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Butterscotch falooda",
+     "price": "120",
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "Price unclear in the transcript; host called it big for 120.",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Sweet shop since 1896 (dry fruit cake, Bombay mix)",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Dry fruit cake",
+     "price": null,
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": "Total bill for sweets and Bombay mix was 560.",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Theobroma",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Millionaire brownie",
+     "price": "105 rupees",
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": "Host found the brownie layer itself almost too dry.",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Sardar Pav Bhaji",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Pav bhaji with Amul butter",
+     "price": "252",
+     "verdict": "Highlight",
+     "quote": null,
+     "t": null,
+     "notes": "Price said as \"252\".",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Fresh juice stall",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Orange juice",
+     "price": "50 rupees",
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Savory dried snack shop (soya sticks, puffed rice mix)",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Puffed rice and nut mix",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": null,
+     "t": null,
+     "notes": "Eaten later in the hotel room.",
+     "verdict_unverified": true
+    },
+    {
+     "name": "Bombay mix",
+     "price": null,
+     "verdict": "Mixed",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    },
+    {
+     "name": "Potato sticks",
+     "price": null,
+     "verdict": "Not for me",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Kailash Parbat (since 1952)",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Dahi batata puri",
+     "price": "190",
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "Price of 190 covers the whole order, name garbled in the transcript as \"kyash parbat\".",
+     "verdict_unverified": true
+    },
+    {
+     "name": "Pattice with chickpeas",
+     "price": null,
+     "verdict": "Mixed",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  }
+ ]
+}

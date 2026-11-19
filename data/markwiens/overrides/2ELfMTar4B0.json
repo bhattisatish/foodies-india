@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Nagaland",
+ "summary": "Mark visits a friend in Nagaland and roasts fresh pig intestines over a fire with the friend's grandfather. He also mentions eating pork with dry bamboo shoots, rice, dal and chili pastes.",
+ "restaurants": [
+  {
+   "name": "Friend's grandfather's home in Nagaland",
+   "area": null,
+   "city": null,
+   "state": "Nagaland",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I had an incredible time visiting Nagaland, India, and roasting pig intestines the local Naga way",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fire roasted pig intestines",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "They were actually quite delicious, like naturally sausage that just oozed with porky grease and flavor.",
+     "t": null,
+     "notes": "He preferred the small intestines, slightly crunchy and less oily"
+    }
+   ]
+  }
+ ]
+}

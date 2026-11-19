@@ -1,0 +1,25 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max and Chris land in Delhi late at night and take a taxi to Rohini. They stop at Bikaner Sweet Shop for fresh jalebi, rabri, gulab jamun and milk cake, buying sweets for the driver's family too, and Max eats a piece of milk cake at the hotel before bed.",
+  "restaurants": [
+    {
+      "name": "Bikaner Sweet Shop",
+      "area": null,
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "that was a great stop For the jelabi",
+      "t": "13:16",
+      "dishes": [
+        {"name": "Jalebi", "price": null, "verdict": "Loved it", "quote": "oh so good so good feel so good to be back trying some sweets", "t": "07:47", "notes": "Eaten fresh and hot from the fryer."},
+        {"name": "Milk cake", "price": null, "verdict": "Good", "quote": "it's not caramelized as much but I do dig it", "t": "21:03", "notes": "Eaten later at the hotel; the whole shop bill for everything was 300 rupees."},
+        {"name": "Rabri", "price": null, "verdict": "Loved it", "quote": "Oh, it's nice very fragrant very nice", "t": "10:52", "notes": null},
+        {"name": "Imarti", "price": null, "verdict": "Good", "quote": "Oh, very nice", "t": "11:35", "notes": "Made from urad dal."}
+      ]
+    }
+  ]
+}

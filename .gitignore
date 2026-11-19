@@ -2,5 +2,6 @@
 .venv/
 __pycache__/
 data/*.log
-data/review/
-data/artifact.html
+data/_work/
+data/*/review/
+data/*/artifact.html

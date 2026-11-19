@@ -1,0 +1,113 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kochi",
+ "summary": "On his last day in Kerala, Mark does a street food tour of Kochi with snacks, goli soda, a 13 quail egg dosa at Sundarams Dosa and the city's drink magicians. He ends with fresh banana chips.",
+ "restaurants": [
+  {
+   "name": "Kerala snack stop in Kochi",
+   "area": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Vada, fried eggs and samosas with tea",
+     "price": "152 INR",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Total price for 5 people"
+    }
+   ]
+  },
+  {
+   "name": "Goli soda shop in Kochi",
+   "area": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Amazing place to see and drink sodas in Kochi, Kerala, India.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Goli (marble) soda with lime, salt and sugar syrup",
+     "price": "20 INR",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "About price per soda"
+    }
+   ]
+  },
+  {
+   "name": "Sundarams Dosa",
+   "area": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "One of the best dosas I’ve ever had in my life as well, so incredibly good!",
+   "t": null,
+   "dishes": [
+    {
+     "name": "13 quail egg dosa",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "One of the best dosas I’ve ever had in my life as well, so incredibly good!",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Drink magicians stall in Kochi",
+   "area": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Easily some of the best bartenders in the world",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chili and juice drink",
+     "price": "50 INR",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "About price per drink"
+    }
+   ]
+  },
+  {
+   "name": "Hot banana chips stall in Kochi",
+   "area": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fresh fried Kerala banana chips",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

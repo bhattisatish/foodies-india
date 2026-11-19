@@ -1,0 +1,37 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kannur",
+ "summary": "Mark attends a housewarming celebration in Kannur, Kerala, watching the biryani cooked for 2,000 or more guests. He eats a chicken parts curry breakfast and the Thalassery (Malabar) biryani.",
+ "restaurants": [
+  {
+   "name": "Housewarming celebration in Kannur",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Having the privilege to attend a housewarming Indian food celebration in Kerala was truly an honor.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kerala style chicken parts curry",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "it was outstanding",
+     "t": null,
+     "notes": "Includes chicken parts and ovary eggs; eaten at breakfast"
+    },
+    {
+     "name": "Thalassery biryani (Malabar biryani)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the rice in Thalassery Biryani just melts in your mouth and goes down so easily",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

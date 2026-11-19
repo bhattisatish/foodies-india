@@ -1,0 +1,38 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max takes a rickshaw to the 56 Dukan street food lane in Indore for breakfast at the original Johnny Hot Dog, trying an egg benjo and the famous veg hot dog. He then eats khopra patties and kachori at Vijay Chaat House, where the staff and a group of visitors would not let him pay.",
+  "restaurants": [
+    {
+      "name": "Johnny Hot Dog",
+      "area": "56 Dukan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh it's perfect when you get it all Sauced up yeah yeah veg hot dog that's what I would come here for",
+      "t": "08:52",
+      "dishes": [
+        {"name": "Egg benjo", "price": null, "verdict": "Good", "quote": "just a simple breakfast but delicious man that buttery toast up Bun a little bit", "t": "05:25", "notes": "Scrambled egg with coriander and onion on a soft buttered bun; he wanted more heat"},
+        {"name": "Veg hot dog", "price": null, "verdict": "Loved it", "quote": "oh it's perfect when you get it all Sauced up yeah yeah veg hot dog that's what I would come here for", "t": "08:52", "notes": "Potato patty in the unique bread with green chutney and a sweet red sauce"}
+      ]
+    },
+    {
+      "name": "Vijay Chaat House",
+      "area": "56 Dukan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "go ahead and put it in your top three go ahead and put it up there on top you need to come here and try the food",
+      "t": "16:05",
+      "dishes": [
+        {"name": "Khopra patties", "price": null, "verdict": "Highlight", "quote": "this is honestly one of the best textural dishes I've had in India beautiful", "t": "13:10", "notes": "Potato patties with sweet and spicy chutney and yogurt"},
+        {"name": "Batla kachori", "price": null, "verdict": "Loved it", "quote": "wow the kachori filled with peas but the thing gets me is the outer shell it's so heavily fried", "t": "16:05", "notes": null}
+      ]
+    }
+  ]
+}

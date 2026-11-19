@@ -1,0 +1,56 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max starts with a no-sign South Indian breakfast stall in Mumbai, then checks into the Taj Mahal Palace hotel for a tour of his upgraded suite. He has complimentary high tea in the Palace Lounge and a dosa breakfast at the Sea Lounge.",
+  "restaurants": [
+    {
+      "name": "South Indian breakfast stall (no sign, Mumbai)",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "one of the best breakfasts I've had it was so good wow I will come back every time Mumbai I'll come back here",
+      "t": "09:30",
+      "dishes": [
+        {"name": "Puri with potato bhaji", "price": null, "verdict": "Highlight", "quote": "that is delicious green chili mustard seed the puri not too heavy fried just light airy crispy", "t": "05:10", "notes": "He paid about 20 rupees in total for the plate of puri, potato, sweet and sabudana vada; stall is about 30 to 40 years old per the vendor."},
+        {"name": "Sabudana vada", "price": null, "verdict": "Loved it", "quote": "that is a textural overload it's like chewy gummy crunchy", "t": "07:17", "notes": null},
+        {"name": "Sweet jaggery-cardamom semolina", "price": null, "verdict": "Loved it", "quote": "oh wow that sweet one's perfect for breakfast", "t": "05:10", "notes": "Dish name not stated; he compared its texture to halwa or couscous."}
+      ]
+    },
+    {
+      "name": "Palace Lounge, Taj Mahal Palace",
+      "area": "Colaba",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "they don't look crazy but it tastes really good it's actually good",
+      "t": "36:26",
+      "dishes": [
+        {"name": "Avocado tea sandwich", "price": null, "verdict": "Good", "quote": "That is some buttery avocado though That is nice", "t": "35:28", "notes": "High tea was included with his AmEx hotel package."},
+        {"name": "Fruit tart", "price": null, "verdict": "Loved it", "quote": "that fruit tart is worth going back to get another one for them", "t": "37:17", "notes": "Only complaint was the small size."},
+        {"name": "Molasses date and nut cake", "price": null, "verdict": "Not for me", "quote": "Not quite what I wanted", "t": "37:17", "notes": null},
+        {"name": "Masala chai", "price": null, "verdict": "Loved it", "quote": "Masala chai that should be on your to-do list when you come to India", "t": "38:52", "notes": null}
+      ]
+    },
+    {
+      "name": "Sea Lounge, Taj Mahal Palace",
+      "area": "Colaba",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "you can't skip that dosa",
+      "t": "49:14",
+      "dishes": [
+        {"name": "Masala dosa", "price": null, "verdict": "Highlight", "quote": "that is a superb dosa I mean it is a little bit fermented it's crunchy", "t": "48:20", "notes": "Breakfast ordered a la carte; included with his hotel booking."},
+        {"name": "Samosa with coconut chutney", "price": null, "verdict": "Good", "quote": "that's actually pretty good Samosa", "t": "46:41", "notes": null}
+      ]
+    }
+  ]
+}

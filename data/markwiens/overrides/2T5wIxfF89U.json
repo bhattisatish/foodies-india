@@ -1,0 +1,103 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mangalore",
+ "summary": "Mark does a seafood tour of Mangalore on India's west coast. He eats fish fry at Hotel Narayana, a dozen dishes at Machali Seafood and the famous fish fry at Giri Manja's.",
+ "restaurants": [
+  {
+   "name": "Hotel Narayana",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/PzGqPqwgYESppMHX8",
+   "verdict": "Loved it",
+   "quote": "It’s something truly incredible, especially with the crispy fried masala.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fish fry (kingfish and pomfret in masala, fried in coconut oil)",
+     "price": "500 INR",
+     "verdict": "Loved it",
+     "quote": "It’s something truly incredible, especially with the crispy fried masala.",
+     "t": null,
+     "notes": "Price given as about 500 INR ($6 USD) for a meal"
+    }
+   ]
+  },
+  {
+   "name": "Machali Seafood",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/Wzo6xuT4GSKy71Nx7",
+   "verdict": "Loved it",
+   "quote": "known to be one of the best and most popular seafood restaurants in Mangalore",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Shell less crab ghee roast",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Pomfret green masala",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Crispy rava fish fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Giri Manja’s",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/HAfs3xNBezsDhv4CA",
+   "verdict": "Loved it",
+   "quote": "Another legendary seafood restaurant in Mangalore",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fish fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Golden prawns",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Extra spicy Indian mackerel",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "probably my favorite, the extra spicy Indian mackerel",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

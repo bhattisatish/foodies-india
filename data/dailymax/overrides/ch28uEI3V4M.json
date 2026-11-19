@@ -1,0 +1,51 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max drinks a saffron kaju (cashew) shake on a food street in Indore, then visits a four-generation family bakery for baked patties and cake rusk. He ends with a nitro coffee from a Shark Tank India brand, then shows his Airbnb.",
+  "restaurants": [
+    {
+      "name": "Kaju shake shop (food street, Indore)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "man that was so worth it",
+      "t": "04:50",
+      "dishes": [
+        {"name": "Kaju shake with saffron", "price": "125", "verdict": "Loved it", "quote": "oh that's delicious", "t": "03:26", "notes": "Price said as \"only like 125\"."}
+      ]
+    },
+    {
+      "name": "Old family bakery (patties and cake rusk, since 1975)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "this is a spot you've got to try",
+      "t": "19:30",
+      "dishes": [
+        {"name": "Baked patty samosa", "price": "12 rupees", "verdict": "Loved it", "quote": "that's delicious wow very special", "t": "15:04", "notes": null},
+        {"name": "Cake rusk", "price": "80 rupees for 250 gram", "verdict": "Loved it", "quote": "oh that rust with the chai It's Beautiful", "t": "20:08", "notes": null}
+      ]
+    },
+    {
+      "name": "Nitro coffee cafe (seen on Shark Tank India)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "that's actually the best coffee I've had in India probably",
+      "t": "24:06",
+      "dishes": [
+        {"name": "Nitro coffee with milk", "price": null, "verdict": "Loved it", "quote": "this is so thick so creamy this is good man", "t": "24:37", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Varanasi",
+ "summary": "Mark visits Kashi Chaat Bhandar in Varanasi, which opens in the late afternoon, and lets the owner choose his chaats. He tries the Kashi speciality chaat, dahi puri and palak chaat, and is given a free gulab jamun.",
+ "restaurants": [
+  {
+   "name": "Kashi Chaat Bhandar",
+   "area": "Across the Gondawar intersection",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "searching for some delicious Indian street food chaat, got to the Kashi Chaat (Chat) Bhandar",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kashi speciality chaat",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the flavor was insanely good",
+     "t": null,
+     "notes": "Found it very rich"
+    },
+    {
+     "name": "Dahi puri",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was basically a shot of flavorful yoghurt and I really loved it.",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Palak chaat",
+     "price": null,
+     "verdict": "Good",
+     "quote": "Each of these Indian street food chaat provided an explosion of flavor",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Gulab jamun",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It's intensely sweet, but wow is it fantastic.",
+     "t": null,
+     "notes": "Given free by the vendor"
+    }
+   ]
+  }
+ ]
+}

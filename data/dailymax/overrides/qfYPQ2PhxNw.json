@@ -1,0 +1,32 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max McFarlin dresses up in cheap flea-market clothes for the non-veg tasting menu at Masala Library by Jiggs Kalra in Mumbai. He finds it more of a relaxed after-work fine-dining spot than the intimate place he visited with Chris, and rates some courses highly and others not.",
+  "restaurants": [
+    {
+      "name": "Masala Library",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Perfect place beautiful food love the blending love the take on certain Indian dishes",
+      "t": "27:43",
+      "dishes": [
+        {"name": "Non-veg tasting menu", "price": "3100", "verdict": "Good", "quote": "some things were quite delicious and some things were not to me so all in all I think it was a nice seat", "t": "27:43", "notes": "Price as spoken for the non-veg menu; the veg menu is 2900. Individual courses below."},
+        {"name": "Pani puri (own take, with dahi puri)", "price": null, "verdict": "Mixed", "quote": "it's so weird", "t": "05:32", "notes": "Rose water, hibiscus and lemongrass water."},
+        {"name": "Chilli cheese toastie", "price": null, "verdict": "Loved it", "quote": "I'm impressed that last one was crazy I'm still thinking about it", "t": "08:37", "notes": "Maple glaze, purple chips."},
+        {"name": "Amritsari fish", "price": null, "verdict": "Good", "quote": "that is the salty heat with a touch of funk that I needed", "t": "12:23", "notes": null},
+        {"name": "Chicken croquette with gunpowder mayonnaise", "price": null, "verdict": "Loved it", "quote": "a beautiful croquette I don't know why I've never had croquette like this before in my life", "t": "14:14", "notes": "Chapter title calls it one of his favourites."},
+        {"name": "Seared scallop with peanut butter masala", "price": null, "verdict": "Mixed", "quote": "I don't know if this one's for me", "t": "15:25", "notes": null},
+        {"name": "Kimchi-marinated lobster", "price": null, "verdict": "Good", "quote": "can't really go wrong that way can you", "t": "16:58", "notes": "Served with a burning bhojpatra leaf."},
+        {"name": "Barley dish with chicken tikka", "price": null, "verdict": "Good", "quote": "this is food for your soul", "t": "18:56", "notes": null},
+        {"name": "Ghee roasted chicken with black garlic sauce", "price": null, "verdict": "Mixed", "quote": "I did not expect it to have that much bold Smoky earthy funky spicy flavor", "t": "20:32", "notes": null},
+        {"name": "Awadhi lamb nihari", "price": null, "verdict": "Good", "quote": "melt in your mouth lamb", "t": "23:47", "notes": "Served with laccha paratha, papadam and dal makhani."},
+        {"name": "Jalebi caviar with saffron foam", "price": null, "verdict": "Loved it", "quote": "I love these like just little balls almost like dippin dots ice cream", "t": "25:54", "notes": null}
+      ]
+    }
+  ]
+}

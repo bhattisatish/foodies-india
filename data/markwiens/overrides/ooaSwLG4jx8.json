@@ -1,0 +1,224 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Lucknow",
+ "summary": "Day 3 of a Lucknow food tour with local guides. Stops include Sharma Chai, Mubeen's, Idrees ki Biryani, Royal Cafe's basket chaat, Mughal Kakori Kabab, Azhar Paan, Chaap Wale and Sabir Kashmiri Tea.",
+ "restaurants": [
+  {
+   "name": "Sharma Chai",
+   "area": "Lalbagh",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Near Old LDA Office, Kaiserbagh Officers Colony, Lalbagh, Lucknow, Uttar Pradesh 226001, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Sharma+Chai+Lalbagh+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kulhad chai",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Bun makkhan",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Mubeen's",
+   "area": "Akbari Gate, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "334/37, Hakim Abdul Aziz Road, opposite Ek Minara Masjid, Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mubeen's+Akbari+Gate+Chowk+Lucknow",
+   "verdict": "Loved it",
+   "quote": "a breakfast of champions at Mubeen’s near Akbari Gate: mutton nihari and mutton korma",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mutton nihari",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Mutton korma",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Idrees ki Biryani",
+   "area": "Raja Bazar, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Opposite Pata Nala, Jauhari Mohalla, Raja Bazar, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Idrees+Biryani+Raja+Bazar+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Lucknowi mutton biryani",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Cooked in a deg; pots open at noon and sell out daily"
+    }
+   ]
+  },
+  {
+   "name": "Royal Cafe",
+   "area": "Hazratganj",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "9/7, Shahnajaf Road, opposite Sahara Ganj Mall, Hazratganj, Lucknow, Uttar Pradesh 226001, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Royal+Cafe+Shahnajaf+Road+Hazratganj+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Basket chaat (tokri chaat)",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Mughal Kakori Kabab",
+   "area": "Akbari Gate, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Chawal Wali Gali, Akbari Gate, Nakhas, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mughal+Kakori+Kabab+Akbari+Gate+Lucknow",
+   "verdict": "Loved it",
+   "quote": "Lucknow’s melt-in-your-mouth street kebabs",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kakori kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Dora kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Zafrani kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Azhar Paan",
+   "area": "Akbari Gate, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Azhar+Bhai+Paan+Akbari+Gate+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "One-bite paan",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Three generations at the same shop"
+    }
+   ]
+  },
+  {
+   "name": "Chaap Wale",
+   "area": "Kasturba Market, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Shop 11A, Kasturba Market, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Chaap+Wale+Kasturba+Market+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Vegetarian galouti kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Veg shami kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Soya chaap",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Sabir Kashmiri Tea",
+   "area": "Akbari Gate, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "299/5, Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Sabir+Kashmiri+Tea+Akbari+Gate+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kashmiri chai (pink noon chai)",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Salty and pink"
+    }
+   ]
+  }
+ ]
+}

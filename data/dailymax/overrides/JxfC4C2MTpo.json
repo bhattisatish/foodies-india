@@ -1,0 +1,53 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "On his last day in Chennai, Max has a light South Indian breakfast at the Leela Palace buffet and then walks to a row of seafood restaurants by the beach. He eats a large seafood meal at Meenavan Unavagam, where the owner looks after him, and cools off with a slap drink soda on the beach.",
+  "restaurants": [
+    {
+      "name": "Leela Palace breakfast buffet",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "to be fair I'm kind of like surprised how good this is",
+      "t": "02:47",
+      "dishes": [
+        {"name": "Pongal and masala vada with chutneys and sambar", "price": null, "verdict": "Good", "quote": "to be fair I'm kind of like surprised how good this is", "t": "02:47", "notes": "He says hotel breakfast buffets are usually just alright"}
+      ]
+    },
+    {
+      "name": "Meenavan Unavagam",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "some of the best fish I've had in a long time man really good seafood",
+      "t": "11:13",
+      "dishes": [
+        {"name": "Fried catfish (the big fish)", "price": "500 rupees", "verdict": "Highlight", "quote": "some of the best fish I've had in a long time man really good seafood", "t": "11:13", "notes": "The whole meal came to 900 rupees"},
+        {"name": "Dry fish gravy", "price": null, "verdict": "Loved it", "quote": "I love that gravy when you add that that dry fish gravy", "t": "09:25", "notes": null},
+        {"name": "Fried squid", "price": null, "verdict": "Loved it", "quote": "It's soft it's tender", "t": "11:36", "notes": "The video description calls the squid his favourite"},
+        {"name": "Fried small fish", "price": "100 rupees", "verdict": "Good", "quote": "look at this fried up crispy", "t": "08:05", "notes": null}
+      ]
+    },
+    {
+      "name": "Slap drink soda seller on the beach",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Very good after fish curry Very good Hits the spot",
+      "t": "15:54",
+      "dishes": [
+        {"name": "Blueberry slap drink soda", "price": "25", "verdict": "Good", "quote": "Very good after fish curry Very good Hits the spot", "t": "15:54", "notes": "Carbonated and sugary; he paid 20 after the seller refused extra"}
+      ]
+    }
+  ]
+}

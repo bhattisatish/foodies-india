@@ -20,8 +20,11 @@ from pathlib import Path
 
 import httpx
 
+from channels import CHANNELS, add_channel_arg, data_dir
+
 ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw"
+DATA = data_dir("foodloverstv")
+RAW = DATA / "raw"
 G_CACHE = RAW / "status_google.json"
 O_CACHE = RAW / "status_osm.json"
 FIELDS = ",".join(
@@ -196,13 +199,21 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--skip-google", action="store_true")
     ap.add_argument("--skip-osm", action="store_true")
+    add_channel_arg(ap)
     args = ap.parse_args()
-    items = json.loads((ROOT / "data" / "restaurants.json").read_text())
+    global DATA, RAW, G_CACHE, O_CACHE
+    DATA = data_dir(args.channel)
+    RAW, G_CACHE, O_CACHE = DATA / "raw", DATA / "raw" / "status_google.json", DATA / "raw" / "status_osm.json"
+    items = json.loads((DATA / "restaurants.json").read_text())
     links = json.loads((RAW / "maps_links.json").read_text()) if (RAW / "maps_links.json").exists() else {}
     for r in items:
         ml = links.get(r.get("maps_link") or "", {})
         r["lat"], r["lng"], r["gmaps_name"] = ml.get("lat"), ml.get("lng"), ml.get("gmaps_name")
     items = [r for r in items if r.get("name") or r.get("gmaps_name") or r.get("address")]
+    want = CHANNELS[args.channel]["site_country"]
+    if want:  # only places that will be published; the rest stay in the data without lookups
+        vcountry = {v["id"]: v.get("country") for v in json.loads((DATA / "videos.json").read_text())}
+        items = [r for r in items if (r.get("country") or vcountry.get(r["video_id"])) == want]
     headers = {"User-Agent": "foodlovers-tv-index/0.1 (personal research script)"}
     with httpx.Client(headers=headers, timeout=60) as client:
         key = os.environ.get("GOOGLE_MAPS_API_KEY")

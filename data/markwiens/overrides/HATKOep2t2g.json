@@ -1,0 +1,37 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kerala",
+ "summary": "Mark is invited to a family friend's home in Kerala, where the family makes a cassava and beef rib biryani and a fish curry from fish bought at the market. They also have a couple of local stews at lunch.",
+ "restaurants": [
+  {
+   "name": "Family friend's home meal (invited by Ebbin)",
+   "area": null,
+   "city": null,
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "What a lunch, with an incredible group of people, family, and friends.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Cassava biryani with beef ribs",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was incredibly delicious.",
+     "t": null,
+     "notes": "Biryani made with cassava instead of rice"
+    },
+    {
+     "name": "Kerala fish curry",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "a stunning Kerala fish curry",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

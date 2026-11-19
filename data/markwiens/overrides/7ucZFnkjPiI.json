@@ -1,0 +1,61 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kerala",
+ "summary": "Mark learns about coconut palm toddy in the Kerala backwaters, visiting a toddy tapper by boat. He then eats very spicy food with toddy at Rajapuram Kayal Shop, a toddy shop on its own island.",
+ "restaurants": [
+  {
+   "name": "Rajapuram Kayal Shop",
+   "area": null,
+   "city": null,
+   "state": "Kerala",
+   "address": null,
+   "maps_link": "https://goo.gl/maps/qczhVhpEFr8jnCLN7",
+   "verdict": "Loved it",
+   "quote": "The food was unbelievably spectacular",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fish head curry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Beef chili fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Pork chili fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Duck mappas",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "one of my favorite dishes of the day was the duck mappas",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Chili and ginger toddy",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "most importantly, and best of all, a chili and ginger toddy",
+     "t": null,
+     "notes": "Also had fresh, slightly fermented and grape infused toddy"
+    }
+   ]
+  }
+ ]
+}

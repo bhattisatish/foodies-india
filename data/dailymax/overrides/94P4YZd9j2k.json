@@ -1,0 +1,38 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max eats Indore's signature poha breakfast with an 18-year-old local student, then finds a sweet shop run by older women for rasgulla, rasmalai and gulab jamun. He calls the poha a hit and the sweet shop somewhere he would go every day.",
+  "restaurants": [
+    {
+      "name": "Poha stall (Indore)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "this is one of the things I was most excited about trying an indoor and it lives up to the hype I mean it is on point",
+      "t": "06:37",
+      "dishes": [
+        {"name": "Poha with sev and dahi", "price": "35 rupees", "verdict": "Loved it", "quote": "I love the way that that spicy mixture soaks into that flattened rice", "t": "04:37", "notes": "Sells out by around 11am; he said he expected it to be spicier."}
+      ]
+    },
+    {
+      "name": "Rasgulla house (sweet shop run by older women)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "that's where I would be going for sweets all day every day is right here so good",
+      "t": "19:03",
+      "dishes": [
+        {"name": "Rasgulla", "price": null, "verdict": "Highlight", "quote": "wow that is so delicious it was so awkward at first with just like the language but you know you work through it", "t": "12:36", "notes": null},
+        {"name": "Rasmalai", "price": "20 rupees", "verdict": "Good", "quote": "with it being milky and creamy slightly sweet and warm it's gonna put you night night so hard", "t": "16:31", "notes": "Price was 20 rupees each."},
+        {"name": "Gulab jamun", "price": null, "verdict": "Loved it", "quote": "everything's as soft but this is all the softest I've ever seen", "t": "17:38", "notes": null}
+      ]
+    }
+  ]
+}

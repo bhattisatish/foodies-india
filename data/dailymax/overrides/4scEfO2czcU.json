@@ -1,0 +1,52 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max buys a gold chain in Indore and fills the waiting time with Indore dates, a shikanji and rasmalai at Madhuram sweet shop, and fried kachori at a busy local stall. The shikanji and the kachori are his highlights of the day.",
+  "restaurants": [
+    {
+      "name": "Indore dates stall",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I could snack on these just all day",
+      "t": "00:38",
+      "dishes": [
+        {"name": "Indore dates", "price": "60 rupees", "verdict": "Good", "quote": "oh dates are really good I guess these are from Endora", "t": "01:21", "notes": null}
+      ]
+    },
+    {
+      "name": "Madhuram",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "I came back to the street just to try that and that might have been the best decision of the day",
+      "t": "20:13",
+      "dishes": [
+        {"name": "Shikanji", "price": null, "verdict": "Highlight", "quote": "this is delicious I have to get a second cup of this it's too good", "t": "15:24", "notes": "Thick milky dry-fruit and spice drink, unlike shikanji elsewhere."},
+        {"name": "Rasmalai", "price": null, "verdict": "Loved it", "quote": "wow that is a that is a combo right there", "t": "19:30", "notes": "Eaten with the shikanji."}
+      ]
+    },
+    {
+      "name": "Kachori stall (Indore)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "so glad I came out here for the good Jordy",
+      "t": "29:24",
+      "dishes": [
+        {"name": "Onion and potato kachori", "price": "20 rupees", "verdict": "Highlight", "quote": "that controller just blew my mind", "t": "28:47", "notes": "Transcript renders kachori as kajori/Jordy/controller; vendor said to be there 36 years."},
+        {"name": "Potato-only kachori", "price": null, "verdict": "Loved it", "quote": "that one is much more intense of a flavor but the other one's all about the Crunch and the dough this one's for the flavor I love that one", "t": "31:05", "notes": null}
+      ]
+    }
+  ]
+}

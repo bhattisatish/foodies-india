@@ -14,8 +14,10 @@ from urllib.parse import parse_qs, unquote_plus, urlparse
 
 import httpx
 
+from channels import add_channel_arg, data_dir
+
 ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / "data" / "raw" / "maps_links.json"
+CACHE = data_dir("foodloverstv") / "raw" / "maps_links.json"
 
 
 def parse_maps_url(url: str) -> dict:
@@ -99,7 +101,13 @@ def resolve(client: httpx.Client, link: str) -> dict:
 
 
 def main() -> None:
-    restaurants = json.loads((ROOT / "data" / "restaurants.json").read_text())
+    global CACHE
+    import argparse
+    ap = argparse.ArgumentParser()
+    add_channel_arg(ap)
+    data = data_dir(ap.parse_args().channel)
+    CACHE = data / "raw" / "maps_links.json"
+    restaurants = json.loads((data / "restaurants.json").read_text())
     links = sorted({r["maps_link"] for r in restaurants if r.get("maps_link")})
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     cache = {l: v for l, v in cache.items() if l in links}  # drop links no longer referenced

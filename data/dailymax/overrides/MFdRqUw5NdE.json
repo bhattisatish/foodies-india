@@ -1,0 +1,22 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "After parasailing on Juhu Beach, Max gets a beach head and foot massage in Mumbai. The only food is a hand-cranked cotton candy for 20 rupees, with a passing mention of chaat and bhel puri.",
+  "restaurants": [
+    {
+      "name": "Cotton candy seller on Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "it's good",
+      "t": "01:42",
+      "dishes": [
+        {"name": "Cotton candy", "price": "20 rupees", "verdict": "Good", "quote": "it's good", "t": "01:42", "notes": "Made by hand crank from rock sugar; he says it is nostalgic"}
+      ]
+    }
+  ]
+}

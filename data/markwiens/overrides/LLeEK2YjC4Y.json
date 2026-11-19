@@ -1,0 +1,61 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kolkata",
+ "summary": "Mark has a Bengali seafood feast at Bhojohori Manna in Kolkata, with dishes chosen by the staff. He calls it one of his favorite meals in all of India and singles out the crab curry.",
+ "restaurants": [
+  {
+   "name": "Bhojohori Manna",
+   "area": "Near Esplanade",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "one of my favorite meals in all of India",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Bhetki Kalia",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was insanely flavorful and extremely delicious.",
+     "t": null,
+     "notes": "Fish curry with potato in a sweet coconut based curry. Bill for 2 people was 700 Rupees (about $13) in total"
+    },
+    {
+     "name": "Mochar Ghonto",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was creamy and super delicious",
+     "t": null,
+     "notes": "Banana flower dish"
+    },
+    {
+     "name": "Jumbo Chingri Malaikari",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the meat just melted in my mouth and the sauce was beautiful",
+     "t": null,
+     "notes": "Huge prawn curry"
+    },
+    {
+     "name": "Murgir Jhol",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "it sure was wonderful too",
+     "t": null,
+     "notes": "Bengali chicken curry"
+    },
+    {
+     "name": "Medium Kankrajhai",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "I almost couldn't believe how good it was.",
+     "t": null,
+     "notes": "Crab curry; the dish that stuck out the most"
+    }
+   ]
+  }
+ ]
+}

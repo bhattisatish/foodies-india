@@ -1,0 +1,92 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Lucknow",
+ "summary": "Max McFarlin continues a day in Lucknow with kulfi falooda at Prakash Ki Mashoor Kulfi, a plate of khasta kachori chaat, and mutton biryani at Idrees. He ends the evening with chai in clay cups at a roadside stall.",
+ "restaurants": [
+  {
+   "name": "Prakash Ki Mashoor Kulfi",
+   "area": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "I would literally travel across the world to eat it",
+   "t": "04:51",
+   "dishes": [
+    {
+     "name": "Kulfi falooda (half plate)",
+     "price": "75",
+     "verdict": "Loved it",
+     "quote": "I could easily eat a plate of this",
+     "t": "02:42",
+     "notes": "Full plate 150, stick 70. Price spoken as 75 (rupees)."
+    }
+   ]
+  },
+  {
+   "name": "Khasta kachori chaat stall",
+   "area": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "This Chaat was so good, I would travel back to Lucknow just to eat this again.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Khasta kachori chaat",
+     "price": "20",
+     "verdict": "Highlight",
+     "quote": "that chaar was so delicious",
+     "t": "08:46",
+     "notes": "Price spoken as 20 (rupees). Quote for the verdict is from the description."
+    }
+   ]
+  },
+  {
+   "name": "Idrees Biryani",
+   "area": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I'm so like deeply encapsled and in love with this",
+   "t": "14:39",
+   "dishes": [
+    {
+     "name": "Mutton biryani",
+     "price": "about 150",
+     "verdict": "Loved it",
+     "quote": "that rice is light it's fluffy it's nutty and I mean it is a spot right here",
+     "t": "14:10",
+     "notes": "Heavy on black pepper. Price is the host's own estimate for the plate plus an extra mutton leg."
+    }
+   ]
+  },
+  {
+   "name": "Chai stall with clay cups, Lucknow",
+   "area": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "anytime you have chai or lassie or anything I swear it tastes better from a clay pot",
+   "t": "19:15",
+   "dishes": [
+    {
+     "name": "Chai in a clay cup",
+     "price": null,
+     "verdict": "Good",
+     "quote": "anytime you have chai or lassie or anything I swear it tastes better from a clay pot",
+     "t": "19:15",
+     "notes": "The stallholders refused payment."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kolkata",
+ "summary": "Mark eats street food on Deckers Lane (James Hickey Sarani) in Kolkata at lunchtime. He starts with a masala dosa, then has a rice, curry and tandoori roti meal from the busiest stall.",
+ "restaurants": [
+  {
+   "name": "Masala dosa stall on Deckers Lane",
+   "area": "Deckers Lane (James Hickey Sarani)",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Masala dosa",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Curry and roti stall on Deckers Lane",
+   "area": "Deckers Lane (James Hickey Sarani)",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "an absolutely delicious meal that I would eat over and over again if I lived in Kolkata",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Rice with potato curry, mixed vegetable curry and tandoori roti",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the curries were strong and absolutely flavorful",
+     "t": null,
+     "notes": "Entire meal cost 40 Indian Rupees"
+    }
+   ]
+  }
+ ]
+}

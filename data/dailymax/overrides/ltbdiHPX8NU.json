@@ -1,0 +1,106 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "Max's first evening in Chennai at Marina Beach, which is quieter than expected because of a festival. He eats grilled corn, spiral potato, chili prawns, chicken lollipop and bhel puri with mayonnaise, rides a horse and drinks a coconut.",
+  "restaurants": [
+    {
+      "name": "Corn seller at Marina Beach",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "corn very good Good corn",
+      "t": "07:56",
+      "dishes": [
+        {"name": "Grilled corn with lime, chili and salt", "price": "50", "verdict": "Good", "quote": "I actually thought the corn was gonna be sweeter It's actually kind of crunchy", "t": "07:31", "notes": null}
+      ]
+    },
+    {
+      "name": "Spiral potato stall at Marina Beach",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "That's pretty good actually like honestly it needs more Masala",
+      "t": "15:53",
+      "dishes": [
+        {"name": "Spiral potato", "price": "50", "verdict": "Mixed", "quote": "That's pretty good actually like honestly it needs more Masala", "t": "15:53", "notes": null}
+      ]
+    },
+    {
+      "name": "Coconut seller at Marina Beach",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Oh very sweet Yeah very sweet good job thank you very nice",
+      "t": "18:08",
+      "dishes": [
+        {"name": "Coconut water", "price": "50", "verdict": "Good", "quote": "Oh very sweet Yeah very sweet good job thank you very nice", "t": "18:08", "notes": null}
+      ]
+    },
+    {
+      "name": "Titanic",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "I wanted to like that dish but the prawns oh it tastes like rubber the sauce was nice though",
+      "t": "24:40",
+      "dishes": [
+        {"name": "Chili prawn", "price": "190 rupees", "verdict": "Mixed", "quote": "I wanted to like that dish but the prawns oh it tastes like rubber the sauce was nice though", "t": "24:40", "notes": null}
+      ]
+    },
+    {
+      "name": "Chicken lollipop stall at Marina Beach",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "I think they're the highlight from the night for me the chicken lollipops",
+      "t": "31:39",
+      "dishes": [
+        {"name": "Chicken lollipop", "price": "150", "verdict": "Highlight", "quote": "chicken lollipops where it's at This is fried chicken wings baby let's go", "t": "26:32", "notes": null}
+      ]
+    },
+    {
+      "name": "Bhel puri stall at Marina Beach",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "I've never seen Bel Puri with mayonnaise before nice guy though",
+      "t": "31:13",
+      "dishes": [
+        {"name": "Bhel puri with mayonnaise", "price": "40", "verdict": "Mixed", "quote": "it's nice at the top but actually when you dig down and get deeper it gets really nice", "t": "30:47", "notes": "The seller added mayonnaise because he thought Max did not like it plain."}
+      ]
+    },
+    {
+      "name": "Ice cream vendor at Marina Beach",
+      "area": "Marina Beach",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": null,
+      "dishes": [
+        {"name": "Ice cream", "price": "60 rupees", "verdict": null, "quote": null, "t": null, "notes": null}
+      ]
+    }
+  ]
+}

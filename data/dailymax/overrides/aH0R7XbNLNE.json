@@ -1,0 +1,24 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kolkata",
+  "summary": "Max and Chris meet fans in Kolkata, check into a heritage luxury hotel and tour the room, then try the hotel's breakfast buffet and a made-to-order masala dosa. Max rates the food and service as good, up to standard.",
+  "restaurants": [
+    {
+      "name": "Hotel breakfast buffet (Kolkata heritage hotel, name not stated)",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "it's nice like it's good food good service",
+      "t": "31:15",
+      "dishes": [
+        {"name": "Masala dosa with coconut chutney and sambar", "price": null, "verdict": "Mixed", "quote": "it's okay it's not bad", "t": "26:30", "notes": "Host would have liked it darker and wanted more chutney."},
+        {"name": "Hash browns", "price": null, "verdict": null, "quote": null, "t": null, "notes": null},
+        {"name": "Mishti doi", "price": null, "verdict": null, "quote": null, "t": null, "notes": "Host's first time trying it; called it sweet and tangy, like clotted cream and yogurt."}
+      ]
+    }
+  ]
+}

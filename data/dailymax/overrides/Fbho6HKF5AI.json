@@ -1,0 +1,44 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max and Chris Lewis fly business class from Bangkok to Delhi and check into The Oberoi for a luxury 24 hours. He has a room-dining lunch, then a seven-course tasting dinner at Dhilli, the restaurant overseen by chef Vineet Bhatia.",
+  "restaurants": [
+    {
+      "name": "The Oberoi, New Delhi (in-room dining)",
+      "area": null,
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": "https://g.co/kgs/gXvw5dj",
+      "verdict": "Good",
+      "quote": "Laccha paratha with that If you ain't if you ain't watching your calories If you ain't watching your weight or your diet I'm telling you something thick like this with Laccha paratha will change your life",
+      "t": "30:00",
+      "dishes": [
+        {"name": "Fried vegetable platter with chutneys", "price": null, "verdict": "Mixed", "quote": "It's okay I'm not crazy about how they just fried it I mean I like it", "t": "26:03", "notes": "Paneer, cauliflower and onion fried; the description puts the room-dining order at about $60"},
+        {"name": "Chaat", "price": null, "verdict": "Mixed", "quote": "That one's okay not quite what I want", "t": "26:52", "notes": null},
+        {"name": "Sabzi tikki trio", "price": null, "verdict": "Good", "quote": "I definitely think it's uh chickpea", "t": "28:00", "notes": "Corn, lentil and paneer tikkis; he preferred the corn one: \"I think I like the corn more though\" at 28:17"},
+        {"name": "Malai kofta with laccha paratha", "price": null, "verdict": "Loved it", "quote": "I'm telling you something thick like this with Laccha paratha will change your life", "t": "30:00", "notes": null}
+      ]
+    },
+    {
+      "name": "Dhilli",
+      "area": "The Oberoi",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": "https://g.co/kgs/7XJivXL",
+      "verdict": "Loved it",
+      "quote": "It's been a spectacular dinner",
+      "t": "52:05",
+      "dishes": [
+        {"name": "Chatak chena chaat and dahi bhalla ice cream", "price": null, "verdict": "Loved it", "quote": "Okay this is pretty cool I'm not gonna lie", "t": "39:39", "notes": "Yogurt parfait, cottage cheese dumplings and spicy dahi bhalla ice cream"},
+        {"name": "Paneer bhurjee potli", "price": null, "verdict": "Good", "quote": "Okay look I'll be honest with y'all that one's good", "t": "41:08", "notes": null},
+        {"name": "Tikki chawal rajma", "price": null, "verdict": "Good", "quote": "the jasmine rice with this is very nice Tastes like East Delhi", "t": "43:59", "notes": null},
+        {"name": "Tawa paneer with raita", "price": null, "verdict": "Good", "quote": "the paneer is just so quality", "t": "44:54", "notes": null},
+        {"name": "Malai kofta, dal makhani and assorted breads", "price": null, "verdict": "Loved it", "quote": "It's so good dude I like the innovation with the bread with all the pistachio", "t": "48:43", "notes": "Pista sheermal and a bell pepper naan"},
+        {"name": "Bibi ka gajrella", "price": null, "verdict": "Highlight", "quote": "Hyderabad had some of the best halwa I've ever had And this rivals it", "t": "50:57", "notes": "Carrot halwa, carrot cake and carrot ice cream"}
+      ]
+    }
+  ]
+}

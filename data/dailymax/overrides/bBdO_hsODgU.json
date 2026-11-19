@@ -1,0 +1,97 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Bengaluru",
+  "summary": "Max spends his first day in Bengaluru eating through the city's classic breakfast and tiffin spots: Taaza Thindi, a Davangere benne dosa shop, Vidyarthi Bhavan and an old tiffin restaurant. He also stops for sugarcane juice and fresh ice apple, then ends the day at a temple.",
+  "restaurants": [
+    {
+      "name": "Taaza Thindi",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "That's a must try place for sure!",
+      "t": "05:09",
+      "dishes": [
+        {"name": "Idli", "price": null, "verdict": "Loved it", "quote": "Dang, that's a really good idli!", "t": "02:44", "notes": null},
+        {"name": "Vada", "price": null, "verdict": "Highlight", "quote": "that's like one of the best Fried vada I've seen", "t": "03:08", "notes": null},
+        {"name": "Coffee", "price": null, "verdict": "Loved it", "quote": "that coffee Is so dark and chocolatey", "t": "04:24", "notes": "Host said it made his hotel's Bangalore coffee taste like water."}
+      ]
+    },
+    {
+      "name": "Dose of Davangere",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Definitely the top three dosas I would ever order",
+      "t": "10:34",
+      "dishes": [
+        {"name": "Benne masala dosa (butter dosa)", "price": null, "verdict": "Highlight", "quote": "This was a butter lover's dream!", "t": "09:36", "notes": "Price was unclear in the transcript (\"Rs 80 only? ... 90 plus ten\")."}
+      ]
+    },
+    {
+      "name": "Sugarcane juice stall (lemon sugarcane juice)",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "Cleanest, Most delicious sugarcane you’ll find",
+      "t": "19:32",
+      "dishes": [
+        {"name": "Lemon sugarcane juice", "price": "20 rupees", "verdict": "Highlight", "quote": "I love that little bit of lemon in there", "t": "17:42", "notes": "Host went back for a second cup."}
+      ]
+    },
+    {
+      "name": "Vidyarthi Bhavan",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I think I do like these like thicker ones that are just SO CRUNCHY AND BUTTERY",
+      "t": "33:48",
+      "dishes": [
+        {"name": "Masala dosa", "price": "RS 70", "verdict": "Loved it", "quote": "Has an unbelievable Crunch to it", "t": "31:31", "notes": "Host found the yellow chutney different from true coconut chutney."},
+        {"name": "Coffee", "price": "RS 22", "verdict": "Good", "quote": "It's not as good as the one in uh Taaza Thindi but It's still nice", "t": "32:22", "notes": null}
+      ]
+    },
+    {
+      "name": "Old Bangalore tiffin restaurant (Paddu and Tambuli, upstairs)",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "That is something I could eat very very very often",
+      "t": "37:50",
+      "dishes": [
+        {"name": "Paddu", "price": null, "verdict": "Highlight", "quote": "I do have a really hard time believing they get much better than this", "t": "37:29", "notes": "Served with two chutneys."},
+        {"name": "Tambuli (green buttermilk drink)", "price": null, "verdict": "Mixed", "quote": "No wonder this drink is used as an appetizer It is so spicy", "t": "35:56", "notes": "Compliment from the house."},
+        {"name": "Coffee", "price": "60 rupees", "verdict": "Good", "quote": "It's really good coffee", "t": "39:45", "notes": "House-roasted; the staff did not charge him."}
+      ]
+    },
+    {
+      "name": "Ice apple street seller",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "It's actually very nice and refreshing!",
+      "t": "42:55",
+      "dishes": [
+        {"name": "Ice apple", "price": "Rs 50", "verdict": "Good", "quote": "It's actually nice and watery- Kind of like a coconut!", "t": "42:35", "notes": "Rs 50 for 3 pieces."}
+      ]
+    }
+  ]
+}

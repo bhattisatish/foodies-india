@@ -1,0 +1,37 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kannur",
+ "summary": "Mark spends a day in the Kannur countryside in Kerala making chutneys with the Queen of Chutney. He has a local Kerala lunch at Seashell Haris Beach Home and a whole masala goat prepared Malabar style.",
+ "restaurants": [
+  {
+   "name": "Seashell Haris Beach Home",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": "https://goo.gl/maps/csSupN9Jj9aC7omeA",
+   "verdict": "Loved it",
+   "quote": "an outstanding local Kerala lunch of a variety of different dishes",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kerala lunch with fried pomfret",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "an outstanding local Kerala lunch of a variety of different dishes, all together with fried pomfret",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Whole masala goat (Malabar style)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was delicious and a perfect way to end this amazing day",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

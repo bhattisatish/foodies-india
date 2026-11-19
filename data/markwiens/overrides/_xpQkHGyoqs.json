@@ -1,0 +1,61 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Varanasi",
+ "summary": "Mark samples a mixed box of North Indian sweets from a vendor in the lanes near the Main Ghat in Varanasi, while cows nearly stampede past. He finds them good but very rich and sweet.",
+ "restaurants": [
+  {
+   "name": "Sweets vendor near the Main Ghat",
+   "area": "Main Ghat lanes",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Mixed",
+   "quote": "the Indian desserts weren't my favorite as they were so incredibly rich and sweet. However, they were good",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Laddu",
+     "price": null,
+     "verdict": null,
+     "quote": "The laddu was very nutty and a little sweet",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Lal peda",
+     "price": null,
+     "verdict": null,
+     "quote": "It was very creamy and not quite as sweet as the previous.",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Kalakand",
+     "price": null,
+     "verdict": null,
+     "quote": "I thought it was still a little rich",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Sandesh",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Peda",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

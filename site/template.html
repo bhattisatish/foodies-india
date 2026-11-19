@@ -1,4 +1,4 @@
-<title>Rated Eats Index</title>
+<title>__TITLE__</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
@@ -53,6 +53,14 @@ a { color: var(--leaf); text-underline-offset: 2px; }
 .num { font-family: var(--f-data); font-variant-numeric: tabular-nums; }
 
 header.top { padding-block: var(--s6) var(--s5); display: grid; gap: var(--s3); }
+.chnav { font-size: 13px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.chnav a { text-decoration: none; }
+.chnav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.vword { color: var(--turmeric); font-weight: 600; }
+.vq { color: var(--ink-2); font-size: 13px; margin-top: 3px; font-style: italic; }
+.vq a { font-style: normal; font-family: var(--f-data); font-size: 12px; }
+.vpill { font: 600 11.5px var(--f-body); color: var(--turmeric); background: var(--turmeric-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.stamp.word b { font: 700 10px/1.05 var(--f-body); letter-spacing: 0; padding: 0 3px; overflow-wrap: anywhere; }
 .eyebrow { font: 600 12px/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 h1 { font: 800 clamp(30px, 5vw, 48px)/1.02 var(--f-display); letter-spacing: -.02em; margin: 0; text-wrap: balance; }
 h1 em { font-style: normal; color: var(--leaf); }
@@ -164,9 +172,10 @@ mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
 
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow">Unofficial index of Food Lovers TV reviews</div>
-    <h1>Every eatery Kripal rated, <em>searchable</em>.</h1>
-    <p class="lede">Each eatery reviewed on the Food Lovers TV YouTube channel, with the dishes rated out of 10 and the prices quoted in the video. Every entry links to its episode. Open status comes from Google Places and OpenStreetMap.</p>
+    <!--NAV-->
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
     <div class="stats" id="stats"></div>
   </header>
 
@@ -187,7 +196,7 @@ mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
       <select id="city" aria-label="City"><option value="">All cities</option></select>
       <select id="year" aria-label="Year"><option value="">All years</option></select>
       <label class="range">Min rating <input id="minr" type="range" min="0" max="10" step="0.5" value="0"><span class="num" id="minr-v">any</span></label>
-      <label class="chk"><input id="rated" type="checkbox" checked> Has ratings</label>
+      <label class="chk"><input id="rated" type="checkbox" checked> <span id="rated-l">Has ratings</span></label>
       <select id="sort" aria-label="Sort"></select>
       <button class="reset" id="reset">Reset</button>
       <span class="count" id="count"></span>
@@ -205,9 +214,16 @@ mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
 <script>
 const DATA = /*__DATA__*/null;
 const R = DATA.restaurants, V = DATA.videos;
+const VERDICT = DATA.mode === "verdict";
+const LV = DATA.levels || {};
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const fmtR = (r) => r == null ? "–" : (Number.isInteger(r) ? r : r.toFixed(1).replace(/\.0$/, ""));
+const fmtR = (r) => r == null ? "–" : VERDICT ? (LV[r] || r) : (Number.isInteger(r) ? r : r.toFixed(1).replace(/\.0$/, ""));
+const tsLink = (vid, ts) => {
+  if (!ts) return "";
+  const p = String(ts).split(":").map(Number); const sec = p.reduce((a, x) => a * 60 + x, 0);
+  return ` <a href="${ytUrl(vid)}&t=${sec}s" target="_blank" rel="noopener">${esc(ts)}</a>`;
+};
 const fmtDate = (d) => d ? new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";
 const fmtViews = (n) => n == null ? "" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M views" : n >= 1e3 ? Math.round(n / 1e3) + "K views" : n + " views";
 const STATUS = {
@@ -239,6 +255,22 @@ const SORTS = {
   eat: [["date", "Newest episode"], ["old", "Oldest episode"], ["best", "Highest-rated dish"], ["avg", "Best average rating"], ["dishes", "Most dishes rated"], ["views", "Most viewed episode"], ["grating", "Google rating"], ["name", "Name A–Z"]],
 };
 
+function initCopy() {
+  const host = DATA.host, name = DATA.channel_name;
+  if (VERDICT) {
+    $("#eyebrow").textContent = `Unofficial index of ${name} videos${DATA.country ? " · " + DATA.country : ""}`;
+    $("#h1").innerHTML = `Every ${DATA.country === "India" ? "Indian " : ""}eatery ${esc(host)} visited, <em>searchable</em>.`;
+    $("#lede").textContent = `Eateries from ${name}'s YouTube videos${DATA.country ? " filmed in " + DATA.country : ""}, with the dishes, the prices mentioned and ${host}'s verdict in his own words. Every quote links to that moment in the video. Open status comes from Google Places.`;
+    $("#minr").max = 5; $("#minr").step = 1;
+    document.querySelector('label.range').firstChild.textContent = "Min verdict ";
+    $("#rated-l").textContent = "Has dishes";
+  } else {
+    $("#eyebrow").textContent = "Unofficial index of Food Lovers TV reviews";
+    $("#h1").innerHTML = "Every eatery Kripal rated, <em>searchable</em>.";
+    $("#lede").textContent = "Each eatery reviewed on the Food Lovers TV YouTube channel, with the dishes rated out of 10 and the prices quoted in the video. Every entry links to its episode. Open status comes from Google Places and OpenStreetMap.";
+  }
+}
+
 function initControls() {
   const counts = {};
   for (const r of R) counts[r.status] = (counts[r.status] || 0) + 1;
@@ -256,11 +288,13 @@ function initControls() {
 
   const nd = DISHES.length, open = counts.OPERATIONAL || 0, closed = (counts.CLOSED_PERMANENTLY || 0);
   $("#stats").innerHTML = [
-    [R.length, "eateries"], [nd, "rated dishes"], [cities.length, "cities"], [Object.keys(stCount).length, "states"], [Object.keys(V).length, "episodes"],
+    [R.length, "eateries"], [nd, VERDICT ? "dishes" : "rated dishes"], [cities.length, "cities"], [Object.keys(stCount).length, "states"], [Object.keys(V).length, "episodes"],
     [open, "open now"], [closed, "closed for good"],
     [`${R.reduce((m, r) => r._year && r._year < m ? r._year : m, "9999")}–${R.reduce((m, r) => r._year > m ? r._year : m, "")}`, "reviews published"],
   ].map(([n, l]) => `<span><b>${typeof n === "number" ? n.toLocaleString("en-IN") : n}</b> ${l}</span>`).join("");
-  $("#foot").innerHTML = `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap. This is an independent fan index, not affiliated with Food Lovers TV.`;
+  $("#foot").innerHTML = VERDICT
+    ? `Eateries, dishes and prices come from the <a href="${DATA.channel}" target="_blank" rel="noopener">${esc(DATA.channel_name)}</a> video descriptions and English captions. Verdicts are a summary of what ${esc(DATA.host)} says on camera (Highlight, Loved it, Good, Mixed, Not for me); read the quote and watch the moment before relying on one. Prices are as mentioned when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. This is an independent fan index, not affiliated with ${esc(DATA.channel_name)}.`
+    : `Ratings, prices and descriptions are Kripal Amanna's, from the <a href="${DATA.channel}" target="_blank" rel="noopener">Food Lovers TV</a> video descriptions and pinned comments; prices are as quoted when filmed. ${DATA.n_videos_scanned.toLocaleString("en-IN")} videos scanned; data built ${fmtDate(DATA.generated)}. "Status unknown" means no confident match on Google Places or OpenStreetMap. This is an independent fan index, not affiliated with Food Lovers TV.`;
 }
 
 function fillCities() {
@@ -301,21 +335,23 @@ function hl(text) {
   const re = new RegExp("(" + terms.map((t) => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
   return s.replace(re, "<mark>$1</mark>");
 }
-const score = (r) => r == null ? "" : `<span class="score"><i style="--w:${r * 10}%"></i><b>${fmtR(r)}</b></span>`;
+const score = (r) => r == null ? "" : VERDICT ? `<span class="vpill">${esc(fmtR(r))}</span>`
+  : `<span class="score"><i style="--w:${r * 10}%"></i><b>${fmtR(r)}</b></span>`;
 
 function eateryRow(r) {
   const v = V[r.v] || {};
   const top = [...r.dishes].sort((a, b) => (b.r ?? 0) - (a.r ?? 0)).slice(0, 3);
   const stamp = r.best != null
-    ? `<div class="stamp" title="Highest-rated dish"><div><b>${fmtR(r.best)}</b><small>/10</small></div></div>`
+    ? VERDICT ? `<div class="stamp word" title="Best verdict"><div><b>${esc(fmtR(r.best))}</b></div></div>`
+      : `<div class="stamp" title="Highest-rated dish"><div><b>${fmtR(r.best)}</b><small>/10</small></div></div>`
     : `<div class="stamp none"><div><small>no<br>rating</small></div></div>`;
   return `<details class="eat" data-id="${r.id}">
   <summary>
     ${stamp}
     <div>
       <h2>${hl(r.name || "Unnamed eatery")}</h2>
-      <div class="meta">${r.city ? `<span>${hl(r.city)}${r.state && r.state !== r.city ? `, ${esc(r.state)}` : ""}</span><span class="sep">·</span>` : ""}<span>${r.dishes.length} dish${r.dishes.length === 1 ? "" : "es"} rated</span>${r.avg != null ? `<span class="sep">·</span><span>avg <span class="num">${fmtR(r.avg)}</span></span>` : ""}${r.grating ? `<span class="sep">·</span><span>Google <span class="num">${r.grating}</span>★ (${r.gcount?.toLocaleString("en-IN")})</span>` : ""}</div>
-      ${top.length ? `<div class="topdish">${top.map((d) => `${hl(d.n)} <span class="num">${fmtR(d.r)}</span>`).join(" · ")}</div>` : ""}
+      <div class="meta">${r.city ? `<span>${hl(r.city)}${r.state && r.state !== r.city ? `, ${esc(r.state)}` : ""}</span><span class="sep">·</span>` : ""}${r.area ? `<span>${hl(r.area)}</span><span class="sep">·</span>` : ""}<span>${r.dishes.length} dish${r.dishes.length === 1 ? "" : "es"}${VERDICT ? "" : " rated"}</span>${r.avg != null && !VERDICT ? `<span class="sep">·</span><span>avg <span class="num">${fmtR(r.avg)}</span></span>` : ""}${r.grating ? `<span class="sep">·</span><span>Google <span class="num">${r.grating}</span>★ (${r.gcount?.toLocaleString("en-IN")})</span>` : ""}</div>
+      ${top.length ? `<div class="topdish">${top.map((d) => `${hl(d.n)} <span class="${VERDICT ? "vword" : "num"}">${esc(fmtR(d.r))}</span>`).join(" · ")}</div>` : ""}
     </div>
     <div class="side"><span class="status st-${r.status}">${STATUS[r.status]}</span><span class="date" title="Published ${fmtDate(r._date)}">${fmtDate(r._date)} · ${ago(r._date)}</span>${filmedNote(v) ? `<span class="date flag">${filmedNote(v)}</span>` : ""}</div>
   </summary>
@@ -325,13 +361,14 @@ function eateryRow(r) {
 function eateryBody(r) {
   const v = V[r.v] || {};
   const dishes = r.dishes.length ? `<table class="dishes"><tbody>${r.dishes.map((d) => `<tr>
-      <td class="dn">${hl(d.n)}${d.p ? `<div class="price">${esc(d.p)}</div>` : ""}${d.t ? `<div class="note">${hl(d.t)}</div>` : ""}</td>
-      <td class="dr">${score(d.r)}</td></tr>`).join("")}</tbody></table>` : `<p class="note">No ratings were posted for this eatery.</p>`;
+      <td class="dn">${hl(d.n)}${d.p ? `<div class="price">${esc(d.p)}</div>` : ""}${d.t ? `<div class="note">${hl(d.t)}</div>` : ""}${d.q ? `<div class="vq">“${hl(d.q)}”${tsLink(r.v, d.ts)}</div>` : ""}</td>
+      <td class="dr">${score(d.r)}</td></tr>`).join("")}</tbody></table>` : `<p class="note">${VERDICT ? "No dishes were identified for this eatery." : "No ratings were posted for this eatery."}</p>`;
   const sum = v.s ? `<div><h3>From the episode</h3><div class="summary clip">${hl(v.s)}</div><button class="more" data-more>Read all</button></div>` : "";
   const statusLine = r.status === "UNKNOWN" ? "Not confirmed" : `${STATUS[r.status]} <span style="color:var(--ink-3)">(${r.status_src === "osm" ? "OpenStreetMap" : "Google Places"})</span>`;
   return `<div class="body">
     <div style="display:grid;gap:var(--s5);align-content:start">
-      <div><h3>What was rated${v.src === "pinned_comment" ? " (from pinned comment)" : ""}</h3>${v.note ? `<p class="caveat">${esc(v.note)}</p>` : ""}${dishes}</div>
+      ${r.verdict ? `<div><h3>${esc(DATA.host)}'s verdict</h3><span class="vpill">${esc(r.verdict)}</span>${r.q ? `<div class="vq">“${hl(r.q)}”${tsLink(r.v, r.ts)}</div>` : ""}</div>` : ""}
+      <div><h3>${VERDICT ? "What was eaten" : "What was rated"}${v.src === "pinned_comment" ? " (from pinned comment)" : ""}</h3>${v.note ? `<p class="caveat">${esc(v.note)}</p>` : ""}${dishes}</div>
       ${sum}
     </div>
     <div style="display:grid;gap:var(--s4);align-content:start">
@@ -404,7 +441,7 @@ $("#city").addEventListener("change", (e) => { state.city = e.target.value; stat
 $("#year").addEventListener("change", (e) => { state.year = e.target.value; state.limit = 40; render(); });
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
 $("#rated").addEventListener("change", (e) => { state.rated = e.target.checked; state.limit = 40; render(); });
-$("#minr").addEventListener("input", (e) => { state.minr = +e.target.value; $("#minr-v").textContent = state.minr ? "≥ " + state.minr : "any"; state.limit = 40; render(); });
+$("#minr").addEventListener("input", (e) => { state.minr = +e.target.value; $("#minr-v").textContent = state.minr ? "≥ " + fmtR(state.minr) : "any"; state.limit = 40; render(); });
 $("#more").addEventListener("click", () => { state.limit += 40; render(); });
 function setView(v) {
   state.view = v; state.limit = 40;
@@ -438,6 +475,7 @@ $("#out").addEventListener("toggle", (e) => {
   d.insertAdjacentHTML("beforeend", eateryBody(R.find((x) => x.id === d.dataset.id)));
 }, true);
 
+initCopy();
 initControls();
 render();
 </script>

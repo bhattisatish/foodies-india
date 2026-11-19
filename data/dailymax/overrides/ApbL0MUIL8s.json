@@ -1,0 +1,42 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max flies Emirates business class from the US to Mumbai via Dubai and checks into the Four Seasons Hotel Mumbai. He eats room service and breakfast there, then has a Kingdoms-themed tasting menu with wine pairing at the fine-dining restaurant Ekaa, where the Marathi and Rajasthani courses stand out.",
+  "restaurants": [
+    {
+      "name": "Four Seasons Hotel Mumbai (room service and breakfast)",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Y'all make the best cappuccinos- It's so good here!",
+      "t": "57:20",
+      "dishes": [
+        {"name": "Chocolate tart (welcome dessert)", "price": null, "verdict": "Loved it", "quote": "Absolutely delicious!", "t": "20:20", "notes": "Compared to uncooked brownie batter in a tart shell."},
+        {"name": "Butter paneer with phulka (room service)", "price": null, "verdict": "Mixed", "quote": "It's not bad- I think the thing I like most- Maybe it'll be this phulka", "t": "24:11", "notes": "Half portion; he found it not very spicy."},
+        {"name": "Puri bhaji (breakfast)", "price": null, "verdict": "Loved it", "quote": "Beautifully done dish!", "t": "59:04", "notes": "Said the lemon achaar served with it rocked his world."}
+      ]
+    },
+    {
+      "name": "Ekaa",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Great bang for your buck",
+      "t": "53:17",
+      "dishes": [
+        {"name": "Kingdom of the Tzars: eggs on eggs with caramelized leeks and caviar", "price": null, "verdict": "Highlight", "quote": "That is a- Going to be up there for “Best Bite” for me already", "t": "32:38", "notes": "Tasting menu 5.0 Kingdoms with wine pairing; total bill with bar drink and pairing was 14,676 rupees after a 1,000 discount."},
+        {"name": "Crusty bread with date palm sugar butter", "price": null, "verdict": "Loved it", "quote": "That's a damn near perper- Perfect piece of bread", "t": "36:09", "notes": null},
+        {"name": "Marathi course: rice porridge with Malvani sprouts and lamb sweetbreads", "price": null, "verdict": "Highlight", "quote": "That is crazy! That is insanely- Delicious!", "t": "45:21", "notes": "Named it, with the Rajasthani course, his favourite of the night."},
+        {"name": "Rajputana course: sangri with fried pasta sheet and chili ghee", "price": null, "verdict": "Loved it", "quote": "“Italian pasta who?” I would take this any day!", "t": "48:53", "notes": null},
+        {"name": "Mochi dessert", "price": null, "verdict": "Mixed", "quote": "I'm not crazy about the mochi, but...", "t": "49:37", "notes": null}
+      ]
+    }
+  ]
+}

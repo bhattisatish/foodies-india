@@ -1,0 +1,37 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Gangtok",
+ "summary": "Mark Wiens visits Ranka Monastery near Gangtok, Sikkim. He then eats Sikkimese Tibetan food at the unnamed restaurant next to it.",
+ "restaurants": [
+  {
+   "name": "Restaurant next to Ranka Monastery",
+   "area": "Ranka Monastery",
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "a restaurant that serves excellent Sikkimese Tibetan food",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Momos",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "you'll find great momos",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Thukpa",
+     "price": null,
+     "verdict": "Good",
+     "quote": "good bowls of thukpa noodle soup",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

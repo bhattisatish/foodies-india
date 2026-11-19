@@ -1,0 +1,92 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Indore",
+ "summary": "Max arrives in Indore at night and heads to Sarafa Bazaar, where he finds Joshi ki Dahi Bhalla, famous for the vendor throwing the dahi in the air, then drinks chai, eats a sago khichri chaat and tries saffron chai. The locals refuse his money again and again.",
+ "restaurants": [
+  {
+   "name": "Joshi ki Dahi Bhalla",
+   "area": "Sarafa Bazaar",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "I have the highest hopes for this places and it's already just surpassed it",
+   "t": "16:36",
+   "dishes": [
+    {
+     "name": "Dahi bhalla (five masala)",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "His five spice one finger is more flavorful than most people's shops just saying",
+     "t": "16:36",
+     "notes": "Vendor would not accept payment."
+    }
+   ]
+  },
+  {
+   "name": "88-year-old chai shop (Sarafa Bazaar area)",
+   "area": "Sarafa Bazaar",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "now this chai so good I love your chai",
+   "t": "26:42",
+   "dishes": [
+    {
+     "name": "Chai",
+     "price": "12",
+     "verdict": "Loved it",
+     "quote": "uh very fragrant very good thank you so much sir",
+     "t": "20:00",
+     "notes": "Shop run by the founder's grandson; price seen on the sign, 12 rupees."
+    }
+   ]
+  },
+  {
+   "name": "Sago khichri chaat stall",
+   "area": "Sarafa Bazaar",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "I'm not much of a sago person but I like the texture with all the crunchy bits",
+   "t": "25:09",
+   "dishes": [
+    {
+     "name": "Sago khichri chaat",
+     "price": null,
+     "verdict": "Good",
+     "quote": "So delicious",
+     "t": "17:19",
+     "notes": "Made for him with lemon, chaat masala, peanuts and onions."
+    }
+   ]
+  },
+  {
+   "name": "Kesar chai stall",
+   "area": null,
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "the saffron in the chai It's game changing",
+   "t": "28:44",
+   "dishes": [
+    {
+     "name": "Kesar (saffron) chai",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "California so good it's so good with the saffron with the kesar so strong",
+     "t": "28:44",
+     "notes": "Owner would not accept payment and invited him to sit."
+    }
+   ]
+  }
+ ]
+}

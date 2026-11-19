@@ -1,0 +1,103 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mumbai",
+ "summary": "Day 3 in Mumbai: Mark Wiens eats Bombay duck fry at Gomantak Boarding House, vada pav at Ashok Vada Pav, and Mughlai dinner at Bagdadi Restaurant. He also visits the Elephanta Caves and a museum.",
+ "restaurants": [
+  {
+   "name": "Gomantak Boarding House",
+   "area": "Dadar West",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "this amazing Mumbai restaurant",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Bombay duck fry thali",
+     "price": "710 INR ($10.60) total for the whole meal",
+     "verdict": "Highlight",
+     "quote": "The highlight of the day was the Bombay duck fry and the Mumbai street food vada pav.",
+     "t": null,
+     "notes": "Fried lizardfish with rice, curries and chutneys"
+    },
+    {
+     "name": "Pomfret masala",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Side dish"
+    },
+    {
+     "name": "Solkadhi",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Coconut milk and kokum drink, first time trying it"
+    }
+   ]
+  },
+  {
+   "name": "Ashok Vada Pav",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "at Ashok vada pav you’ll find one of the best in Mumbai",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Vada pav",
+     "price": "20 INR ($0.30)",
+     "verdict": "Highlight",
+     "quote": "It was absolutely sensationally delicious.",
+     "t": null,
+     "notes": "A little on the salty side"
+    }
+   ]
+  },
+  {
+   "name": "Bagdadi Restaurant",
+   "area": "Colaba",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "it was incredibly delicious",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken masala fry",
+     "price": "515 INR ($7.70) total for the meal",
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Buttery and oily side"
+    },
+    {
+     "name": "Daal",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Palak paneer",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

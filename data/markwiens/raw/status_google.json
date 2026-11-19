@@ -1,0 +1,2348 @@
+{
+ "kodava home meal with shelly and subbu|": {
+  "match": {
+   "place_id": "ChIJryzkR6pNpDsRmelsXjIBPXs",
+   "name": "Kabbe Holidays",
+   "business_status": "OPERATIONAL",
+   "address": "Cheyandane P.O, SH 90, Chelavara Village, Chelavara, Karnataka 571212, India",
+   "rating": 4.7,
+   "rating_count": 158,
+   "maps_uri": "https://maps.google.com/?cid=8880255356088674713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Homestay",
+   "distance_m": null,
+   "lat": 12.2003372,
+   "lng": 75.6652654,
+   "name_similarity": 0.35
+  },
+  "confidence": "low"
+ },
+ "wedding reception in kannur|": {
+  "match": {
+   "place_id": "ChIJ4___P28jpDsR9zgoEzCI88Y",
+   "name": "Wasava Wedding Planners",
+   "business_status": "OPERATIONAL",
+   "address": "Beside - DSC House, Baby Beach Road, Kannur- 670003, 9037386205, Burnacherry, Kannur, Keralam 670013, India",
+   "rating": 4.9,
+   "rating_count": 1932,
+   "maps_uri": "https://maps.google.com/?cid=14335951778911631607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 11.8605884,
+   "lng": 75.3574683,
+   "name_similarity": 0.52
+  },
+  "confidence": "low"
+ },
+ "masala dosa stall on deckers lane|": {
+  "match": {
+   "place_id": "ChIJWe0qFzh3AjoRX2m0MuRZOyk",
+   "name": "Idli Dosa Tiffin Centre",
+   "business_status": "OPERATIONAL",
+   "address": "9B, Esplanade, Esplanade, Chowringhee North, Bow Barracks, Kolkata, West Bengal 700069, India",
+   "rating": 4.4,
+   "rating_count": 9,
+   "maps_uri": "https://maps.google.com/?cid=2971067215819073887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 22.5658842,
+   "lng": 88.35105399999999,
+   "name_similarity": 0.5
+  },
+  "confidence": "low"
+ },
+ "curry and roti stall on deckers lane|": {
+  "match": {
+   "place_id": "ChIJwV9u76Z3AjoR4M6quaxM2ug",
+   "name": "Deckers Corner",
+   "business_status": "OPERATIONAL",
+   "address": "16/1/H, Dacers Lane, Esplanade, Esplanade, Chowringhee North, Bow Barracks, Kolkata, West Bengal 700069, India",
+   "rating": 4.4,
+   "rating_count": 170,
+   "maps_uri": "https://maps.google.com/?cid=16778807666455269088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 22.5675581,
+   "lng": 88.3498418,
+   "name_similarity": 0.4
+  },
+  "confidence": "low"
+ },
+ "friend's grandfather's home in nagaland|": {
+  "match": {
+   "place_id": "ChIJH9ZkcQAhRjcRZa97_nu52TQ",
+   "name": "Friend's place",
+   "business_status": "OPERATIONAL",
+   "address": "M454+9C6, A.G. Colony, Kohima, Nagaland 797001, India",
+   "rating": null,
+   "rating_count": null,
+   "maps_uri": "https://maps.google.com/?cid=3808278902120099685&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Apartment Building",
+   "distance_m": null,
+   "lat": 25.658424399999998,
+   "lng": 94.1060067,
+   "name_similarity": 0.42
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/PzGqPqwgYESppMHX8": {
+  "match": {
+   "place_id": "ChIJQ8olMKFQozsRnt6bkn1xCFo",
+   "name": "Hotel Narayana",
+   "business_status": "OPERATIONAL",
+   "address": "At, Azizuddin Rd, near Badriya high school, behind Indian Overseas Bank, Bunder, Mangaluru, Karnataka 575001, India",
+   "rating": 4.3,
+   "rating_count": 6552,
+   "maps_uri": "https://maps.google.com/?cid=6487560047371738782&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Seafood Restaurant",
+   "distance_m": 10,
+   "lat": 12.861980899999999,
+   "lng": 74.8334645,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/Wzo6xuT4GSKy71Nx7": {
+  "match": {
+   "place_id": "ChIJIRLA809aozsRvCk7pBH7tNY",
+   "name": "Machali",
+   "business_status": "OPERATIONAL",
+   "address": "Sharada Vidyalaya Rd, behind Ocean Pearl, Kodailbail, Mangaluru, Karnataka 575003, India",
+   "rating": 4.4,
+   "rating_count": 25881,
+   "maps_uri": "https://maps.google.com/?cid=15471266673112852924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Seafood Restaurant",
+   "distance_m": 5,
+   "lat": 12.8757372,
+   "lng": 74.8402831,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/HAfs3xNBezsDhv4CA": {
+  "match": {
+   "place_id": "ChIJHWDgwlNaozsRcz97DY5cNUo",
+   "name": "GiriManja’s",
+   "business_status": "OPERATIONAL",
+   "address": "Kalikamba Temple, Azizuddin Cross Rd, Bhavathi, Bunder, Mangaluru, Karnataka 575001, India",
+   "rating": 4.4,
+   "rating_count": 9169,
+   "maps_uri": "https://maps.google.com/?cid=5347281897753624435&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Seafood Restaurant",
+   "distance_m": 0,
+   "lat": 12.8694838,
+   "lng": 74.83470969999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://goo.gl/maps/csSupN9Jj9aC7omeA": {
+  "match": {
+   "place_id": "ChIJ3zAQCxkjpDsRLN5sQ3nft54",
+   "name": "Haris Beach Home",
+   "business_status": "OPERATIONAL",
+   "address": "Seashell Haris Beach Home Adi Kadalayi Nada PO Kadalayi, Kannur, Keralam 670007, India",
+   "rating": 4.4,
+   "rating_count": 1126,
+   "maps_uri": "https://maps.google.com/?cid=11436855490645909036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Homestay",
+   "distance_m": 71,
+   "lat": 11.843752799999999,
+   "lng": 75.3968739,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "babu ram paranthe wale|1984 gali paranthe wali, chandni chowk, delhi": {
+  "match": {
+   "place_id": "ChIJMyxNTxr9DDkRTVSzvYEgpFs",
+   "name": "Pt. Babu Ram Paranthe Wala",
+   "business_status": "OPERATIONAL",
+   "address": "1984 -1985 , Gali Parnthewali, Old Delhi, Chandni Chowk, New Delhi, Delhi, 110006, India",
+   "rating": 3.5,
+   "rating_count": 3274,
+   "maps_uri": "https://maps.google.com/?cid=6603438695237506125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 28.656145799999997,
+   "lng": 77.2305729,
+   "name_similarity": 0.88
+  },
+  "confidence": "high"
+ },
+ "baati chokha vendor on the burning ghat lane|": {
+  "match": {
+   "place_id": "ChIJsVGD7QoujjkR0wdXqrKYMRw",
+   "name": "Baati Chokha Restaurant",
+   "business_status": "OPERATIONAL",
+   "address": "Aanand Mandir Cinema Hall, Raja Bazar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002, India",
+   "rating": 4.2,
+   "rating_count": 17631,
+   "maps_uri": "https://maps.google.com/?cid=2031572800050235347&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fine Dining Restaurant",
+   "distance_m": null,
+   "lat": 25.328339,
+   "lng": 82.995413,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://goo.gl/maps/qczhVhpEFr8jnCLN7": {
+  "match": {
+   "place_id": "ChIJsQOFToWCCDsRvDGFx7KvRpE",
+   "name": "Rajapuram Kayal Shaap (Toddy parlour)",
+   "business_status": "OPERATIONAL",
+   "address": "FCRW+496, Kuttanad Taluk, Kunnumma, Keralam 688506, India",
+   "rating": 4.2,
+   "rating_count": 2592,
+   "maps_uri": "https://maps.google.com/?cid=10468247566255731132&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 29,
+   "lat": 9.4903125,
+   "lng": 76.4459375,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "anand stall|": {
+  "match": {
+   "place_id": "ChIJv_oVTgDJ5zsRlhpy_r3eaXY",
+   "name": "Anand Stall",
+   "business_status": "OPERATIONAL",
+   "address": "VM Road, Opposite to Options Mall, JVPD Scheme, Juhu, JVPD Scheme, Vile Parle West, Mumbai, Maharashtra 400049, India",
+   "rating": 4.2,
+   "rating_count": 9105,
+   "maps_uri": "https://maps.google.com/?cid=8532595876629191318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": null,
+   "lat": 19.103888299999998,
+   "lng": 72.8316596,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "street food stalls at juhu beach|": {
+  "match": {
+   "place_id": "ChIJDaZAhTLJ5zsRFrGXooHV7Rg",
+   "name": "Juhu Beach",
+   "business_status": "OPERATIONAL",
+   "address": "Airport Area, Juhu, Mumbai, Maharashtra 400049, India",
+   "rating": 4.2,
+   "rating_count": 16648,
+   "maps_uri": "https://maps.google.com/?cid=1796326579146043670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Tourist Attraction",
+   "distance_m": null,
+   "lat": 19.0977745,
+   "lng": 72.82623579999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "6th road sev puri|": {
+  "match": {
+   "place_id": "ChIJn8OYcjDB5zsRt2WRPnn9aHY",
+   "name": "Om Sai Sevpuri",
+   "business_status": "OPERATIONAL",
+   "address": "Shop No.4, Shivpooja CHS LTD, Plot No, 100, Sector 29 Vashi Rd, Sector 29, Vashi, Navi Mumbai, Maharashtra 400703, India",
+   "rating": 4.3,
+   "rating_count": 1354,
+   "maps_uri": "https://maps.google.com/?cid=8532348191235990967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 19.0864085,
+   "lng": 73.0068665,
+   "name_similarity": 0.65
+  },
+  "confidence": "medium"
+ },
+ "homely restaurant in the jungle near kozhikode|": {
+  "match": {
+   "place_id": "ChIJo-VobjlbpjsRZEvtgvgLlsM",
+   "name": "Kozhikoden Kitchen",
+   "business_status": "OPERATIONAL",
+   "address": "Kozhikode Bypass, Nellikkode, Kozhikode, Keralam 673016, India",
+   "rating": 3.4,
+   "rating_count": 2755,
+   "maps_uri": "https://maps.google.com/?cid=14093465245878930276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": null,
+   "lat": 11.2555851,
+   "lng": 75.82417199999999,
+   "name_similarity": 0.37
+  },
+  "confidence": "low"
+ },
+ "taste of tibet|": {
+  "match": {
+   "place_id": "ChIJJ1xDegC75jkR6S7xSaObWBk",
+   "name": "Taste of Tibet",
+   "business_status": "OPERATIONAL",
+   "address": "Bojoghari, Indira Bypass Rd, Gangtok, Sikkim 737103, India",
+   "rating": null,
+   "rating_count": null,
+   "maps_uri": "https://maps.google.com/?cid=1826380774521253609&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Chinese Restaurant",
+   "distance_m": null,
+   "lat": 27.370098799999997,
+   "lng": 88.6020084,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "bhape da hotel|75 municipal market, connaught place, new delhi, india": {
+  "match": {
+   "place_id": "ChIJjYqdXjf9DDkR8FpIwQbNPKo",
+   "name": "Bhape Da Hotel",
+   "business_status": "OPERATIONAL",
+   "address": "75, Municipal Market, Connaught Cir, Connaught Lane, Barakhamba, New Delhi, Delhi 110001, India",
+   "rating": 3.8,
+   "rating_count": 1428,
+   "maps_uri": "https://maps.google.com/?cid=12266904913946630896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 28.634746699999997,
+   "lng": 77.2222714,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "family friend's home meal (invited by ebbin)|": {
+  "match": {
+   "place_id": "ChIJ1zeVd1kVrjsR1EnHttsKsjw",
+   "name": "Family Home Made Foods",
+   "business_status": "OPERATIONAL",
+   "address": "09/1, 3rd main, 16th Cross Rd, Popular Colony, Mangammanapalya, Bengaluru, Karnataka 560068, India",
+   "rating": 4.8,
+   "rating_count": 21,
+   "maps_uri": "https://maps.google.com/?cid=4373570126910802388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Family Restaurant",
+   "distance_m": null,
+   "lat": 12.902319199999999,
+   "lng": 77.6370239,
+   "name_similarity": 0.48
+  },
+  "confidence": "low"
+ },
+ "housewarming celebration in kannur|": {
+  "match": {
+   "place_id": "ChIJ4___P28jpDsR9zgoEzCI88Y",
+   "name": "Wasava Wedding Planners",
+   "business_status": "OPERATIONAL",
+   "address": "Beside - DSC House, Baby Beach Road, Kannur- 670003, 9037386205, Burnacherry, Kannur, Keralam 670013, India",
+   "rating": 4.9,
+   "rating_count": 1932,
+   "maps_uri": "https://maps.google.com/?cid=14335951778911631607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 11.8605884,
+   "lng": 75.3574683,
+   "name_similarity": 0.39
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/9KuqQerGdcuTyk8D7": {
+  "match": {
+   "place_id": "ChIJ0RRpG48FrjsRRpVkmiZXbFc",
+   "name": "Mani Biryani Hotel, Hoskote",
+   "business_status": "OPERATIONAL",
+   "address": "Hoskote Malur Rd, next to Sri Satya Convention Hall, Santegate, Dandupalya, Hoskote, Bengaluru, Karnataka 562114, India",
+   "rating": 4.1,
+   "rating_count": 17048,
+   "maps_uri": "https://maps.google.com/?cid=6299505802095138118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 12,
+   "lat": 13.0748375,
+   "lng": 77.80474260000001,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/4DuCEPVGVDbBbNhr7": {
+  "match": {
+   "place_id": "ChIJs0LbooAWrjsReeRA5nHypkw",
+   "name": "Vivanta Bengaluru, Residency Road",
+   "business_status": "OPERATIONAL",
+   "address": "66, Residency Rd, Ashok Nagar, Bengaluru, Karnataka 560025, India",
+   "rating": 4.4,
+   "rating_count": 7177,
+   "maps_uri": "https://maps.google.com/?cid=5523368564024730745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Hotel",
+   "distance_m": 1451,
+   "lat": 12.9722428,
+   "lng": 77.6086284,
+   "name_similarity": 0.11
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/bvJu1YdnTvxeJnGL8": {
+  "match": {
+   "place_id": "ChIJqW0KBHcVrjsR6ZxxwAWap8U",
+   "name": "Shivaji Military Hotel",
+   "business_status": "OPERATIONAL",
+   "address": "718, 1st C, Main, 45th Cross Rd, 8th Block, Jayanagar, Bengaluru, Karnataka 560070, India",
+   "rating": 3.8,
+   "rating_count": 24750,
+   "maps_uri": "https://maps.google.com/?cid=14242521696076668137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 0,
+   "lat": 12.9180061,
+   "lng": 77.5739663,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "bhojohori manna|": {
+  "match": {
+   "place_id": "ChIJP0tRvKd3AjoRW9Y_w9c4zk0",
+   "name": "Bhojohori Manna",
+   "business_status": "OPERATIONAL",
+   "address": "11A, Esplanade East, beside KC Das, Maidan, Esplanade, Chowringhee North, Bow Barracks, Kolkata, West Bengal 700069, India",
+   "rating": 3.7,
+   "rating_count": 3698,
+   "maps_uri": "https://maps.google.com/?cid=5606481085467711067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": null,
+   "lat": 22.5655397,
+   "lng": 88.3513614,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "alleppey houseboat|": {
+  "match": {
+   "place_id": "ChIJr2kgBhiECDsR008WUMr-uGk",
+   "name": "Waves and Dales Alleppey Houseboats",
+   "business_status": "OPERATIONAL",
+   "address": "Finishing Point, near Boat Jetty Road, Mullakkal, Alappuzha, Keralam 688001, India",
+   "rating": 4.7,
+   "rating_count": 2430,
+   "maps_uri": "https://maps.google.com/?cid=7618118914577682387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Services",
+   "distance_m": null,
+   "lat": 9.5004923,
+   "lng": 76.338949,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "dumpling vendor at territy bazar|": {
+  "match": {
+   "place_id": "ChIJzw9Vz0B6AjoRTs8yxHaCiqw",
+   "name": "Tirreti Bazaar",
+   "business_status": "OPERATIONAL",
+   "address": "H9F3+JJR, Terita Bazar, Tangra, Kolkata, West Bengal 700073, India",
+   "rating": 4.1,
+   "rating_count": 15677,
+   "maps_uri": "https://maps.google.com/?cid=12432893167919091534&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Market",
+   "distance_m": null,
+   "lat": 22.5741048,
+   "lng": 88.3540245,
+   "name_similarity": 0.43
+  },
+  "confidence": "low"
+ },
+ "fish ball soup stall at territy bazar|": {
+  "match": {
+   "place_id": "ChIJacyiGi92AjoRRQ7BYQOY80E",
+   "name": "Neelachal Restaurant Bagbazar",
+   "business_status": "OPERATIONAL",
+   "address": "65/5A, Bagbazar St, Bag Bazar Colony, Baghbazar, Kolkata, West Bengal 700003, India",
+   "rating": 4.1,
+   "rating_count": 1977,
+   "maps_uri": "https://maps.google.com/?cid=4752309172098371141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 22.6036157,
+   "lng": 88.37058619999999,
+   "name_similarity": 0.33
+  },
+  "confidence": "low"
+ },
+ "daryaganj|": {
+  "match": {
+   "place_id": "ChIJI-J1Dd_8DDkRBfKom8aB724",
+   "name": "Daryaganj",
+   "business_status": null,
+   "address": "Daryaganj, Delhi, India",
+   "rating": null,
+   "rating_count": null,
+   "maps_uri": "https://maps.google.com/?cid=7993750553620967941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 28.6448474,
+   "lng": 77.24037729999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "kashi chaat bhandar|": {
+  "match": {
+   "place_id": "ChIJzVJsDh0ujjkRNgOkrotno6g",
+   "name": "Kashi Chat Bhandar",
+   "business_status": "OPERATIONAL",
+   "address": "D, 37/49, Godowlia Rd, Harha, Varanasi, Uttar Pradesh 221001, India",
+   "rating": 4.1,
+   "rating_count": 27899,
+   "maps_uri": "https://maps.google.com/?cid=12151670069203829558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 25.309439599999997,
+   "lng": 83.00606599999999,
+   "name_similarity": 0.97
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/MXyLtSQguXx84P698": {
+  "match": {
+   "place_id": "ChIJ44pbo_AVrjsRZLlc5NF2IcA",
+   "name": "Brahmins' Coffee Bar",
+   "business_status": "OPERATIONAL",
+   "address": "Pushp Kiran, 19, Ranga Rao Rd, near Shankar Mutt Road, Shankarapura, Bengaluru, Karnataka 560004, India",
+   "rating": 4.5,
+   "rating_count": 23585,
+   "maps_uri": "https://maps.google.com/?cid=13844477373365139812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 10,
+   "lat": 12.953972499999999,
+   "lng": 77.56884699999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/765rR92cZZev3VUXA": {
+  "match": {
+   "place_id": "ChIJNdCK6PIVrjsR3I4feeftf-0",
+   "name": "Vidyarthi Bhavan",
+   "business_status": "OPERATIONAL",
+   "address": "32, Gandhi Bazaar Main Rd, Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004, India",
+   "rating": 4.2,
+   "rating_count": 58991,
+   "maps_uri": "https://maps.google.com/?cid=17113658687456513756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 3,
+   "lat": 12.945046099999999,
+   "lng": 77.57138069999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/zxZRdHFifEV2gvjD6": {
+  "match": {
+   "place_id": "ChIJZT91C_E_rjsRNv2_ujBFGw4",
+   "name": "Gowdara Mudde Mane",
+   "business_status": "OPERATIONAL",
+   "address": "24, 1st Cross, Kanakapura Main Rd, Manjunatha nagar, Raghuvanahalli, Subramanyapura, Bengaluru, Karnataka 560109, India",
+   "rating": 4,
+   "rating_count": 3441,
+   "maps_uri": "https://maps.google.com/?cid=1016482216496069942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 69,
+   "lat": 12.882862000000001,
+   "lng": 77.54632819999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/bFcsPKT6CHtn12kh8": {
+  "match": {
+   "place_id": "ChIJ34R85_kVrjsRB-y-6nmx6y0",
+   "name": "Aralimara Panipuri",
+   "business_status": "OPERATIONAL",
+   "address": "Appu Rao Rd, Vinayaka Extension, Kempegowda Nagar, Bengaluru, Karnataka 560018, India",
+   "rating": 4.2,
+   "rating_count": 3831,
+   "maps_uri": "https://maps.google.com/?cid=3308933488421301255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 6,
+   "lat": 12.9549691,
+   "lng": 77.56634919999999,
+   "name_similarity": 0.97
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/LELanmHgwPfYEJpk6": {
+  "match": {
+   "place_id": "ChIJa7s9RksVrjsRzacWxVmsgCY",
+   "name": "Namma Filter Coffee @ Jayanagar",
+   "business_status": "OPERATIONAL",
+   "address": "No. 176/42, Dinakaran Complex, 22nd Cross, near NMKRV College, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "rating": 4.3,
+   "rating_count": 3112,
+   "maps_uri": "https://maps.google.com/?cid=2774406872018888653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Cafe",
+   "distance_m": 0,
+   "lat": 12.932867199999999,
+   "lng": 77.5827814,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "noor mohammadi hotel|": {
+  "match": {
+   "place_id": "ChIJfcEkXTzO5zsRBiHWlbSfQ_A",
+   "name": "Noor Mohammadi Hotel & Restaurant",
+   "business_status": "OPERATIONAL",
+   "address": "Abdul Hakim, Noor Mohammadi Chowk, 181-183, I R Road, Bhendi Bazaar, Mandvi, Mumbai, Maharashtra 400003, India",
+   "rating": 4,
+   "rating_count": 11754,
+   "maps_uri": "https://maps.google.com/?cid=17312856990499086598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 18.9578906,
+   "lng": 72.8322293,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "bombay sandwich stall near bhendi bazaar|": {
+  "match": {
+   "place_id": "ChIJu6_VliHP5zsRsSbut7IzW3g",
+   "name": "Bombay Sandwich Stall",
+   "business_status": "OPERATIONAL",
+   "address": "78, Badruddin Tayabji Marg, Dhobi Talao, Chhatrapati Shivaji Terminus Area, Fort, Mumbai, Maharashtra 400001, India",
+   "rating": 4.3,
+   "rating_count": 11,
+   "maps_uri": "https://maps.google.com/?cid=8672582350115055281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 18.94316,
+   "lng": 72.8309603,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "haji ali juice center|": {
+  "match": {
+   "place_id": "ChIJ2S-cy3vO5zsRuRz1Y7XPXO8",
+   "name": "Haji Ali Juice Centre",
+   "business_status": "OPERATIONAL",
+   "address": "Lala Lajpatrai Marg, Haji Ali junction, Near the entrance to Haji Ali durgah, Dargah Rd, Haji Ali, Cumballa Hill, Mumbai, Maharashtra 400026, India",
+   "rating": 4,
+   "rating_count": 30068,
+   "maps_uri": "https://maps.google.com/?cid=17247889050895195321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Dessert Restaurant",
+   "distance_m": null,
+   "lat": 18.9783974,
+   "lng": 72.8111114,
+   "name_similarity": 0.95
+  },
+  "confidence": "high"
+ },
+ "elco restaurant|": {
+  "match": {
+   "place_id": "ChIJ1U95pj_J5zsRToEuuaEdY0Q",
+   "name": "Elco Veg Restaurant",
+   "business_status": "OPERATIONAL",
+   "address": "46, Hill Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+   "rating": 3.9,
+   "rating_count": 1527,
+   "maps_uri": "https://maps.google.com/?cid=4927814997707227470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Vegetarian Restaurant",
+   "distance_m": null,
+   "lat": 19.0558826,
+   "lng": 72.8332005,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "jai jawan (khar branch)|": {
+  "match": {
+   "place_id": "ChIJQfZBShHJ5zsR4HwUTfyarBw",
+   "name": "Jai Jawan",
+   "business_status": "OPERATIONAL",
+   "address": "Linking Rd, opp. National College, Khar, Bandra West, Mumbai, Maharashtra 400050, India",
+   "rating": 4.4,
+   "rating_count": 2119,
+   "maps_uri": "https://maps.google.com/?cid=2066196737471839456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 19.0642569,
+   "lng": 72.83467999999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "golden temple langar (sri harmandir sahib gurdwara)|": {
+  "match": {
+   "place_id": "ChIJQQlo5ah8GTkR9gkwAm6lnkg",
+   "name": "Guru Ka Langar",
+   "business_status": "OPERATIONAL",
+   "address": "JV9H+Q4M, Atta Mandi, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "rating": 4.8,
+   "rating_count": 485,
+   "maps_uri": "https://maps.google.com/?cid=5232801708952783350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Place of Worship",
+   "distance_m": null,
+   "lat": 31.619452900000002,
+   "lng": 74.8777971,
+   "name_similarity": 0.28
+  },
+  "confidence": "low"
+ },
+ "sita ram diwan chand|2246, chuna mandi, paharganj, new delhi": {
+  "match": {
+   "place_id": "ChIJqc6dwT79DDkRIs9uMKmNMhY",
+   "name": "Sita Ram Diwan Chand",
+   "business_status": "OPERATIONAL",
+   "address": "2243, Rajguru Marg, Chuna Mandi, Paharganj, New Delhi, Delhi 110055, India",
+   "rating": 4.2,
+   "rating_count": 19183,
+   "maps_uri": "https://maps.google.com/?cid=1599496575471505186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 28.642377699999997,
+   "lng": 77.21035499999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "onakkan bharathi (puttu restaurant)|": {
+  "match": {
+   "place_id": "ChIJb1QvEDU9pDsRA8dzVtiPYkQ",
+   "name": "Onakkan Bharathi",
+   "business_status": "OPERATIONAL",
+   "address": "MA Rd, Kannur, Keralam 670001, India",
+   "rating": 4.1,
+   "rating_count": 994,
+   "maps_uri": "https://maps.google.com/?cid=4927659101622880003&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 11.8708338,
+   "lng": 75.3665717,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "kerala crunchy snack shop|": {
+  "match": {
+   "place_id": "ChIJmdId0Q09pDsRZgJpGFRBKNw",
+   "name": "R.K BANANA CHIPS MANUFACTURERS",
+   "business_status": "OPERATIONAL",
+   "address": "Padanappalam, Kannur, Keralam 670001, India",
+   "rating": 3.8,
+   "rating_count": 13,
+   "maps_uri": "https://maps.google.com/?cid=15864001516855165542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Manufacturer",
+   "distance_m": null,
+   "lat": 11.8770189,
+   "lng": 75.3590511,
+   "name_similarity": 0.4
+  },
+  "confidence": "low"
+ },
+ "street mussels stall|": {
+  "match": {
+   "place_id": "ChIJtTTdIEU9pDsR0Lxxl46FVjw",
+   "name": "Chalad Fish Market and store",
+   "business_status": "OPERATIONAL",
+   "address": "V9J3+XF6, Alavil - Azhikode Rd, Chalad, Kannur, Keralam 670014, India",
+   "rating": 3.6,
+   "rating_count": 72,
+   "maps_uri": "https://maps.google.com/?cid=4347809337745456336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Market",
+   "distance_m": null,
+   "lat": 11.882419899999999,
+   "lng": 75.3536491,
+   "name_similarity": 0.33
+  },
+  "confidence": "low"
+ },
+ "chili soda stall|": {
+  "match": {
+   "place_id": "ChIJPfSgVPZJpDsR94fqeZrimpg",
+   "name": "Chilly Hut",
+   "business_status": "OPERATIONAL",
+   "address": "SH59, Chemperi, Keralam 670632, India",
+   "rating": 4,
+   "rating_count": 70,
+   "maps_uri": "https://maps.google.com/?cid=10996350593276741623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Coffee Shop",
+   "distance_m": null,
+   "lat": 12.0961865,
+   "lng": 75.5467688,
+   "name_similarity": 0.38
+  },
+  "confidence": "low"
+ },
+ "jama masjid iftar|": {
+  "match": {
+   "place_id": "ChIJFbKJ3xj9DDkRlp2_KZ42V90",
+   "name": "Jama Masjid",
+   "business_status": "OPERATIONAL",
+   "address": "Old Delhi, Jama Masjid, Chandni Chowk, Delhi, 110006, India",
+   "rating": 4.5,
+   "rating_count": 72234,
+   "maps_uri": "https://maps.google.com/?cid=15949276658289057174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Mosque",
+   "distance_m": null,
+   "lat": 28.650679200000003,
+   "lng": 77.23344209999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "qureshi kabab corner|": {
+  "match": {
+   "place_id": "ChIJH6bjkaf9DDkRX0TnriOAHYw",
+   "name": "Qureshi Kabab Corner",
+   "business_status": "OPERATIONAL",
+   "address": "3943, Kasturba Hospital Marg, Old Delhi, Kalan Mahal, Daryaganj, New Delhi, Delhi, 110006, India",
+   "rating": 4.3,
+   "rating_count": 9827,
+   "maps_uri": "https://maps.google.com/?cid=10096366830381122655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Kebab Shop",
+   "distance_m": null,
+   "lat": 28.649780699999997,
+   "lng": 77.2349482,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "karim hotel|": {
+  "match": {
+   "place_id": "ChIJyy_Vxxj9DDkRPXF11X7EfT0",
+   "name": "Karim Hotel",
+   "business_status": "OPERATIONAL",
+   "address": "16, Gali Kababian, Old Delhi, Jama Masjid, Daryaganj, Delhi, 110006, India",
+   "rating": 3.7,
+   "rating_count": 21571,
+   "maps_uri": "https://maps.google.com/?cid=4430913657428603197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 28.6494961,
+   "lng": 77.2337642,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "aslam chicken|": {
+  "match": {
+   "place_id": "ChIJN8YOUgD9DDkReuJtbe9QZ6U",
+   "name": "Aslam Chicken",
+   "business_status": "OPERATIONAL",
+   "address": "972, 973, Ground Floor and First Floor, 985, Bazar Matia Mahal, Jama Masjid, Chandni Chowk, New Delhi, Delhi, 110006, India",
+   "rating": 3.2,
+   "rating_count": 428,
+   "maps_uri": "https://maps.google.com/?cid=11918583928122630778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Family Restaurant",
+   "distance_m": null,
+   "lat": 28.6490877,
+   "lng": 77.23355169999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "haji mohd. hussain|": {
+  "match": {
+   "place_id": "ChIJV73_oxj9DDkR9qHe1CkHWh4",
+   "name": "Haji Mohd. Hussain",
+   "business_status": "OPERATIONAL",
+   "address": "113, Matia Mahal Rd, Bazar Matia Mahal, Jama Masjid, Daryaganj, Delhi, 110006, India",
+   "rating": 4.1,
+   "rating_count": 3229,
+   "maps_uri": "https://maps.google.com/?cid=2187068445288210934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Chicken Restaurant",
+   "distance_m": null,
+   "lat": 28.6490146,
+   "lng": 77.2336376,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "taufiq biryani|": {
+  "match": {
+   "place_id": "ChIJG2-ObLP9DDkR8pY1BcyeLQg",
+   "name": "Taufiq Biryani",
+   "business_status": "OPERATIONAL",
+   "address": "SHOP NO. 7, Netaji Subhash Marg, Old Delhi, Daryaganj, New Delhi, Delhi, 110002, India",
+   "rating": 3.7,
+   "rating_count": 673,
+   "maps_uri": "https://maps.google.com/?cid=589301725353318130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": null,
+   "lat": 28.6474889,
+   "lng": 77.2404281,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "meetha samosa vendor in old delhi|": {
+  "match": {
+   "place_id": "ChIJSetio7ADDTkRrnVfbj516y0",
+   "name": "Mehta Samose Wale",
+   "business_status": "OPERATIONAL",
+   "address": "E-31-32, Hill Marg, Block E, West Patel Nagar, Patel Nagar, New Delhi, Delhi, 110008, India",
+   "rating": 4.3,
+   "rating_count": 63,
+   "maps_uri": "https://maps.google.com/?cid=3308867262233933230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": null,
+   "lat": 28.652310899999996,
+   "lng": 77.16460239999999,
+   "name_similarity": 0.56
+  },
+  "confidence": "low"
+ },
+ "tribal community cooking in ponmudi|": {
+  "match": {
+   "place_id": "ChIJVVVVVcTNBTsRR2w3sW7pHdU",
+   "name": "Hill Station, ponmudi",
+   "business_status": "OPERATIONAL",
+   "address": "Q486+F7M, Ponmudi, Keralam 695551, India",
+   "rating": 4.7,
+   "rating_count": 427,
+   "maps_uri": "https://maps.google.com/?cid=15356686966032133191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Tourist Attraction",
+   "distance_m": null,
+   "lat": 8.7662192,
+   "lng": 77.1106737,
+   "name_similarity": 0.5
+  },
+  "confidence": "low"
+ },
+ "sweets vendor near the main ghat|": {
+  "match": {
+   "place_id": "ChIJYyJqaSIujjkRGzY7Bi0zx38",
+   "name": "Shreeji - Sweets & Milk",
+   "business_status": "OPERATIONAL",
+   "address": "k 26, 17, choukhamba, Ghasi Tola, Varanasi, Uttar Pradesh 221001, India",
+   "rating": 4.5,
+   "rating_count": 2622,
+   "maps_uri": "https://maps.google.com/?cid=9207384231653357083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Buffet Restaurant",
+   "distance_m": null,
+   "lat": 25.315778500000004,
+   "lng": 83.0157299,
+   "name_similarity": 0.37
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/73Mks2QgFTGMLSHE9": {
+  "match": {
+   "place_id": "ChIJDWn8FgBxrzsRQqYYX3EgYFc",
+   "name": "Hotel old vinayak mylari dosa & idli - new branch",
+   "business_status": "OPERATIONAL",
+   "address": "69, Nazarbad, Mysuru, Karnataka 570010, India",
+   "rating": 3.4,
+   "rating_count": 50,
+   "maps_uri": "https://maps.google.com/?cid=6296067950362797634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Breakfast Restaurant",
+   "distance_m": 5,
+   "lat": 12.308539699999999,
+   "lng": 76.6656768,
+   "name_similarity": 0.57
+  },
+  "confidence": "medium"
+ },
+ "https://maps.app.goo.gl/CHxfQHSGbwr3nTK99": {
+  "match": {
+   "place_id": "ChIJr-criG1wrzsRxkXJSQy-9OE",
+   "name": "Hotel Hanumanthu original since 1930",
+   "business_status": "OPERATIONAL",
+   "address": "1720, Akbar Rd, opposite Venus Egg centre, Mandi Mohalla, Mysuru, Karnataka 570001, India",
+   "rating": 3.9,
+   "rating_count": 12724,
+   "maps_uri": "https://maps.google.com/?cid=16281847512837998022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Chicken Restaurant",
+   "distance_m": 8,
+   "lat": 12.318024,
+   "lng": 76.652585,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/ujwxXfnbsA4ujSQW8": {
+  "match": {
+   "place_id": "ChIJqSF1iQ1wrzsRuaudNJ3D9hE",
+   "name": "Guru Sweet Mart",
+   "business_status": "OPERATIONAL",
+   "address": "Shop No: 1, Devaraja Market Building, Near K.R. Circle, Sayyaji Rao Rd, Devaraja Mohalla, Shivarampet, Mysuru, Karnataka 570001, India",
+   "rating": 4.1,
+   "rating_count": 15404,
+   "maps_uri": "https://maps.google.com/?cid=1294437022875626425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Candy Store",
+   "distance_m": 8,
+   "lat": 12.3099709,
+   "lng": 76.65257559999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/HjprgEzcZ5P23jyU8": {
+  "match": {
+   "place_id": "ChIJ9xYcoQ5wrzsR_WRSPdlFOLI",
+   "name": "ಉಸ್ಮಾನ್ ಡ್ರೈ ಗೋಬಿ",
+   "business_status": "OPERATIONAL",
+   "address": "Ward No, 36, Krishna Vilas Rd, Devaraja Mohalla, Chamrajpura, Mysuru, Karnataka 570004, India",
+   "rating": 3.8,
+   "rating_count": 4256,
+   "maps_uri": "https://maps.google.com/?cid=12842091136785999101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 12.307685099999999,
+   "lng": 76.6479414,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "annapoorneshwari fast food|": {
+  "match": {
+   "place_id": "ChIJj5rnePBxrzsRQ9AQjAT7dLQ",
+   "name": "Annapoorneshwari Fast Food",
+   "business_status": "OPERATIONAL",
+   "address": "338, NS Road, Subbarayanakere, Chamrajpura, Mysuru, Karnataka 570004, India",
+   "rating": 4.5,
+   "rating_count": 57,
+   "maps_uri": "https://maps.google.com/?cid=13003294021073817667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": null,
+   "lat": 12.307706,
+   "lng": 76.6477932,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "masala puri and badam shake stop in mysore|": {
+  "match": {
+   "place_id": "ChIJsRPTWG1lrzsRB4-0RwfrGJ4",
+   "name": "Home Made Pani Puri and Chat Center",
+   "business_status": "OPERATIONAL",
+   "address": "#173, 2nd Main Road, 13th Cross Road, Jayanagara, Mysore - 570014, Jayanagar, Kuvempu Nagara, Mysuru, Karnataka 570014, India",
+   "rating": 4.7,
+   "rating_count": 27,
+   "maps_uri": "https://maps.google.com/?cid=11392113673933983495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 12.2877946,
+   "lng": 76.63630789999999,
+   "name_similarity": 0.47
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/3uSRd44Y1yahgTQ69": {
+  "match": {
+   "place_id": "ChIJVVVp2BqkpDsR_eL58y_yqyg",
+   "name": "Lakshmi Nivas KT Hotel",
+   "business_status": "OPERATIONAL",
+   "address": "G1201, Bengaluru - Mangaluru Hwy, Balthila, Karnataka 574222, India",
+   "rating": 4.4,
+   "rating_count": 4841,
+   "maps_uri": "https://maps.google.com/?cid=2930702270305264381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 11,
+   "lat": 12.8457372,
+   "lng": 75.07009610000001,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/VrvGRHcF3JxqJH1h8": {
+  "match": {
+   "place_id": "ChIJPxXiZ0JbozsRL0Ww2csz6h0",
+   "name": "Sitharam Chat Charmuri Corner",
+   "business_status": "OPERATIONAL",
+   "address": "VRCV+RW7, St Aloysius College Rd, Hampankatta, Mangaluru, Karnataka 575001, India",
+   "rating": 4.3,
+   "rating_count": 49,
+   "maps_uri": "https://maps.google.com/?cid=2155592322273789231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Snack Bar",
+   "distance_m": 5,
+   "lat": 12.8720392,
+   "lng": 74.8447983,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/BYtxC8UnobE7AdXD8": {
+  "match": {
+   "place_id": "ChIJ99zmN11aozsRH3s1WZmdze8",
+   "name": "PABBA'S",
+   "business_status": "OPERATIONAL",
+   "address": "Lalbagh, Mangaluru, Karnataka 575003, India",
+   "rating": 4.6,
+   "rating_count": 46526,
+   "maps_uri": "https://maps.google.com/?cid=17279640627242695455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Ice Cream Shop",
+   "distance_m": 0,
+   "lat": 12.8864517,
+   "lng": 74.8383582,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "mirchi bajji stall at ksrtc bus stand|": {
+  "match": {
+   "place_id": "ChIJAQAAAFmmpDsRHDDBXHnbVIE",
+   "name": "B C Road, KSRTC Bus Stand",
+   "business_status": "OPERATIONAL",
+   "address": "V2JH+V24, B.C Road, Jodumarga, Bantwal, Karnataka 574219, India",
+   "rating": 4,
+   "rating_count": 1986,
+   "maps_uri": "https://maps.google.com/?cid=9319314843230089244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Transportation Service",
+   "distance_m": null,
+   "lat": 12.882145,
+   "lng": 75.0275683,
+   "name_similarity": 0.65
+  },
+  "confidence": "medium"
+ },
+ "https://maps.app.goo.gl/nNGbskPGVnf66CDw8": {
+  "match": {
+   "place_id": "ChIJN6dj1ktaozsRzOU65zbXf5Q",
+   "name": "SHETTY LUNCH HOME(R) ESTD. 1957",
+   "business_status": "OPERATIONAL",
+   "address": "Don Bosco Hall Cross Rd, Hampankatta, Mangaluru, Karnataka 575001, India",
+   "rating": 4,
+   "rating_count": 10414,
+   "maps_uri": "https://maps.google.com/?cid=10700507870463190476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 34,
+   "lat": 12.8708136,
+   "lng": 74.8473698,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "amma hotel|": {
+  "match": {
+   "place_id": "ChIJ1T7_HUVZpjsRHgc490B4rCg",
+   "name": "Amma Hotel",
+   "business_status": "OPERATIONAL",
+   "address": "Puthiyara Rd, Puthiyara, Kozhikode, Keralam 673004, India",
+   "rating": 4.1,
+   "rating_count": 3583,
+   "maps_uri": "https://maps.google.com/?cid=2930849677932234526&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Seafood Restaurant",
+   "distance_m": null,
+   "lat": 11.257223,
+   "lng": 75.792648,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "zain’s hotel|": {
+  "match": {
+   "place_id": "ChIJp4zmGDtZpjsRI0aIkqBlVlU",
+   "name": "Zain's Hotel",
+   "business_status": "CLOSED_TEMPORARILY",
+   "address": "Convent Cross Road Behind Fire Station, 7Q3F+RG6, Mananchira, Kozhikode, Keralam 673032, India",
+   "rating": 3.9,
+   "rating_count": 2364,
+   "maps_uri": "https://maps.google.com/?cid=6149214081548568099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": null,
+   "lat": 11.254534099999999,
+   "lng": 75.7737528,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "soy protein street vendor|": {
+  "match": {
+   "place_id": "ChIJmZujIMZZpjsR1rYJl8nFEp0",
+   "name": "Spice Nutrition",
+   "business_status": "OPERATIONAL",
+   "address": "Mavoor Rd, opposite Baby Memorial Hospital, Arayidathupalam, Kozhikode, Keralam 673004, India",
+   "rating": 4.9,
+   "rating_count": 550,
+   "maps_uri": "https://maps.google.com/?cid=11318326283148572374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Food Store",
+   "distance_m": null,
+   "lat": 11.258875100000001,
+   "lng": 75.79124,
+   "name_similarity": 0.4
+  },
+  "confidence": "low"
+ },
+ "fruit snack stall at calicut beach|": {
+  "match": {
+   "place_id": "ChIJ_aVTWidfpjsR4gJsHM6t_eQ",
+   "name": "Calicut Beach",
+   "business_status": "OPERATIONAL",
+   "address": "7Q49+RJ2, Vellayil, Kozhikode, Keralam 673032, India",
+   "rating": 4.5,
+   "rating_count": 2715,
+   "maps_uri": "https://maps.google.com/?cid=16500535710507074274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 11.2570135,
+   "lng": 75.7690023,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "shave ice stall at calicut beach|": {
+  "match": {
+   "place_id": "ChIJ_aVTWidfpjsR4gJsHM6t_eQ",
+   "name": "Calicut Beach",
+   "business_status": "OPERATIONAL",
+   "address": "7Q49+RJ2, Vellayil, Kozhikode, Keralam 673032, India",
+   "rating": 4.5,
+   "rating_count": 2715,
+   "maps_uri": "https://maps.google.com/?cid=16500535710507074274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 11.2570135,
+   "lng": 75.7690023,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "fried snack stall in kozhikode|": {
+  "match": {
+   "place_id": "ChIJt-o18zlZpjsRWly9-9CFXkw",
+   "name": "Kumari Banana Chips",
+   "business_status": "OPERATIONAL",
+   "address": "6/1044 Kannur Road Opp To Paragon Hotel, Kozhikode, Keralam 673001, India",
+   "rating": 4.4,
+   "rating_count": 1024,
+   "maps_uri": "https://maps.google.com/?cid=5502982927316507738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Confectionery store",
+   "distance_m": null,
+   "lat": 11.2566896,
+   "lng": 75.7782522,
+   "name_similarity": 0.37
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/jmYu27ACMKpU4F7NA": {
+  "match": {
+   "place_id": "ChIJdbhMCKd8GTkRyOFxr4dW57w",
+   "name": "Pehalwan Kulcha",
+   "business_status": "OPERATIONAL",
+   "address": "Lakshmanser Rd, inside Chatiwind Gate Roundabout, near Isckon Temple, Nimak Mandi, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "rating": 4.3,
+   "rating_count": 3707,
+   "maps_uri": "https://maps.google.com/?cid=13611943539514663368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": 2,
+   "lat": 31.614369899999996,
+   "lng": 74.8761985,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/1qj1uuxdeGjuSQxUA": {
+  "match": {
+   "place_id": "ChIJxSwgaal8GTkR6Fes36NwS7k",
+   "name": "Gurdass Ram Jalebian Wala",
+   "business_status": "OPERATIONAL",
+   "address": "Near Golden Temple, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "rating": 4.5,
+   "rating_count": 2815,
+   "maps_uri": "https://maps.google.com/?cid=13351889369404561384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 31.622254399999996,
+   "lng": 74.8782088,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/GD6fy4D3KQgx7WoJ6": {
+  "match": {
+   "place_id": "ChIJH5Qnd6p8GTkRFk76a4hv3vw",
+   "name": "Kesar Da Dhaba",
+   "business_status": "OPERATIONAL",
+   "address": "Chowk Passian, gali rajpura, near Telephone Exchange, Shastri Market, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "rating": 4,
+   "rating_count": 27700,
+   "maps_uri": "https://maps.google.com/?cid=18221123774105406998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": 0,
+   "lat": 31.6242351,
+   "lng": 74.87299809999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "tara chand paneer bhurji wala|": {
+  "match": {
+   "place_id": "ChIJdfopewB9GTkRSnPwWNtvjHw",
+   "name": "Tara Chand Paneer Bhurji",
+   "business_status": "OPERATIONAL",
+   "address": "JVGF+3X8, Telephone Exchange, Katra Jaimal Singh, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "rating": 4.8,
+   "rating_count": 9,
+   "maps_uri": "https://maps.google.com/?cid=8974671145323230026&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Point of interest",
+   "distance_m": null,
+   "lat": 31.625160500000003,
+   "lng": 74.8749607,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/4Xic6W5JNJavz2Au7": {
+  "match": {
+   "place_id": "ChIJPcFN8V1lGTkRoEYEEvnLqyA",
+   "name": "Chache Da Dhaba",
+   "business_status": "OPERATIONAL",
+   "address": "T12/290, Near DAV School, Hathi Gate, Katra Ahluwalia, Amritsar, Punjab 143006, India",
+   "rating": 3.9,
+   "rating_count": 53,
+   "maps_uri": "https://maps.google.com/?cid=2354199500840781472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 0,
+   "lat": 31.6276613,
+   "lng": 74.8708844,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/4UK1CXb8nQ1a2WMU6": {
+  "match": {
+   "place_id": "ChIJayA5bVZjGTkR3a0e6cFKzmY",
+   "name": "Giani Tea Stall",
+   "business_status": "OPERATIONAL",
+   "address": "JVMG+R5V, Cooper Rd, near Giani Tea Stall, opposite Inderpuri Foods, Crystal Chowk, Near, INA Colony, Amritsar, Punjab 143001, India",
+   "rating": 4,
+   "rating_count": 5020,
+   "maps_uri": "https://maps.google.com/?cid=7407940633771290077&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Tea House",
+   "distance_m": 0,
+   "lat": 31.634624,
+   "lng": 74.875427,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/sL1La5gacnsD4FNq7": {
+  "match": {
+   "place_id": "ChIJO1-Z7FpjGTkRnBYUNlv7Iqk",
+   "name": "Beera Chicken House",
+   "business_status": "OPERATIONAL",
+   "address": "Shop - 100, Majitha Rd, opposite Bhandari hospital, Bhawani Nagar, Amritsar, Punjab 143001, India",
+   "rating": 3.9,
+   "rating_count": 4024,
+   "maps_uri": "https://maps.google.com/?cid=12187579910785865372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Chicken Restaurant",
+   "distance_m": 0,
+   "lat": 31.642248699999996,
+   "lng": 74.8840353,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/JvULGZw2tkeWt4vG6": {
+  "match": {
+   "place_id": "ChIJob_mIVtjGTkRkiENRipBOxU",
+   "name": "Makhan Fish and Chicken Corner Amritsar SINCE 1962 - Best Restaurant In Amritsar",
+   "business_status": "OPERATIONAL",
+   "address": "Makhan Chowk, 21A, Majitha Rd, near Madaan Hospital, Sehaj Avenue, Amritsar, Punjab 143001, India",
+   "rating": 4,
+   "rating_count": 13954,
+   "maps_uri": "https://maps.google.com/?cid=1529888148242112914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Family Restaurant",
+   "distance_m": 0,
+   "lat": 31.643461099999996,
+   "lng": 74.8844794,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "kerala snack stop in kochi|": {
+  "match": {
+   "place_id": "ChIJd7kA-8BtCDsRsyKfs7KvMDQ",
+   "name": "PAIKARS SNACKS",
+   "business_status": "OPERATIONAL",
+   "address": "Brindhavan's 4, 1376, Dr JA Bhatt Rd, Cherlai Bazar, Mattancherry, Kochi, Keralam 682002, India",
+   "rating": 4.9,
+   "rating_count": 264,
+   "maps_uri": "https://maps.google.com/?cid=3760698870906954419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Caterer",
+   "distance_m": null,
+   "lat": 9.9608311,
+   "lng": 76.2496215,
+   "name_similarity": 0.45
+  },
+  "confidence": "low"
+ },
+ "goli soda shop in kochi|": {
+  "match": {
+   "place_id": "ChIJLUS-8C0NCDsRYFvKFKhDnDo",
+   "name": "CHAI KOCHI",
+   "business_status": "OPERATIONAL",
+   "address": "NH66, CHERANELLORE, Edappally, Kochi, Keralam 682034, India",
+   "rating": 4.3,
+   "rating_count": 303,
+   "maps_uri": "https://maps.google.com/?cid=4223324939749055328&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Cafe",
+   "distance_m": null,
+   "lat": 10.052755699999999,
+   "lng": 76.2928543,
+   "name_similarity": 0.48
+  },
+  "confidence": "low"
+ },
+ "sundarams dosa|": {
+  "match": {
+   "place_id": "ChIJRTrMZVENCDsRjA2uCUYYYCM",
+   "name": "Sundaram Fast Food",
+   "business_status": "OPERATIONAL",
+   "address": "X7HH+MG6, Market Rd, Cloth Bazar, Marine Drive, Ernakulam, Kochi, Keralam 682035, India",
+   "rating": 4.3,
+   "rating_count": 152,
+   "maps_uri": "https://maps.google.com/?cid=2549064078180879756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": null,
+   "lat": 9.979158499999999,
+   "lng": 76.27876359999999,
+   "name_similarity": 0.62
+  },
+  "confidence": "medium"
+ },
+ "drink magicians stall in kochi|": {
+  "match": {
+   "place_id": "ChIJ4wMHY1JzCDsRfnp_DeHfEQI",
+   "name": "Magic Man of Kochi - Sethumadhavan",
+   "business_status": "OPERATIONAL",
+   "address": "Manakunnam, Thrippunithura, Udayamperoor, Kochi, Keralam 682307, India",
+   "rating": 4.9,
+   "rating_count": 67,
+   "maps_uri": "https://maps.google.com/?cid=149146420367030910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 9.9138945,
+   "lng": 76.3624202,
+   "name_similarity": 0.44
+  },
+  "confidence": "low"
+ },
+ "hot banana chips stall in kochi|": {
+  "match": {
+   "place_id": "ChIJ1T7pIz0PCDsRuHVjoJxvtDk",
+   "name": "5 Star Hot Chips & Spices since 1970",
+   "business_status": "OPERATIONAL",
+   "address": "5star Building, Paravoor Junction, Thottakkattukara, Aluva, Kochi, Keralam 683102, India",
+   "rating": 4.6,
+   "rating_count": 4080,
+   "maps_uri": "https://maps.google.com/?cid=4158071074466264504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Food Store",
+   "distance_m": null,
+   "lat": 10.120220699999999,
+   "lng": 76.3424074,
+   "name_similarity": 0.46
+  },
+  "confidence": "low"
+ },
+ "relax he relax|": {
+  "match": {
+   "place_id": "ChIJCRyqNxlxdDkRsbF6_4iAoN0",
+   "name": "Relax He Relax Restaurant",
+   "business_status": "CLOSED_PERMANENTLY",
+   "address": "21/110B, Opp . Hotel Taj Khema, Of Taj Mahal, Eastern Gate, Paktola, Tajganj, Agra, Uttar Pradesh 282001, India",
+   "rating": 4.2,
+   "rating_count": 196,
+   "maps_uri": "https://maps.google.com/?cid=15969905604545917361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": null,
+   "lat": 27.1704312,
+   "lng": 78.04644859999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "bhelpuri stall at juhu beach|": {
+  "match": {
+   "place_id": "ChIJvcJb3ZXJ5zsR6Z7XxyNaXRU",
+   "name": "Food Stalls On Juhu Chowpatty",
+   "business_status": "OPERATIONAL",
+   "address": "1-62, Juhu Tara Rd, Airport Area, Juhu, Mumbai, Maharashtra 400049, India",
+   "rating": 4.1,
+   "rating_count": 3771,
+   "maps_uri": "https://maps.google.com/?cid=1539485757353729769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 19.098044599999998,
+   "lng": 72.82642129999999,
+   "name_similarity": 0.53
+  },
+  "confidence": "low"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Raheem's+Kulcha+Nahari+Akbari+Gate+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJNePdHuf9mzkRr8bGp6c0dOo",
+   "name": "Akbari Gate",
+   "business_status": null,
+   "address": "Akbari Gate, 10, Chawal Wali Gali, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": null,
+   "rating_count": null,
+   "maps_uri": "https://maps.google.com/?cid=16894185996852577967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Building",
+   "distance_m": null,
+   "lat": 26.8594385,
+   "lng": 80.9057643,
+   "name_similarity": 0.3
+  },
+  "confidence": "low"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Ali+Hussain+Sheermal+Nakhas+Lucknow": {
+  "match": {
+   "place_id": "ChIJScg4I-f9mzkRXXvpnbvv0Ak",
+   "name": "Ali Hussain Sheermal",
+   "business_status": "OPERATIONAL",
+   "address": "Chawalwali Gali, Near Nakkhas Police Chowki, Old, Nakkhas, Shahganj, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.8,
+   "rating_count": 28,
+   "maps_uri": "https://maps.google.com/?cid=707328730584415069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Wholesaler",
+   "distance_m": null,
+   "lat": 26.859027599999997,
+   "lng": 80.90529959999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Kareem+Kababi+Aminabad+Lucknow": {
+  "match": {
+   "place_id": "ChIJlWE_i7j9mzkRwQuVQvk_6Uc",
+   "name": "Kareem Kababi",
+   "business_status": "OPERATIONAL",
+   "address": "Ganga Prasad Rd, Maulviganj, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "rating": 4.3,
+   "rating_count": 2861,
+   "maps_uri": "https://maps.google.com/?cid=5181743186062937025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Kebab Shop",
+   "distance_m": null,
+   "lat": 26.849482,
+   "lng": 80.92201469999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Lalla+Biryani+Chaupatiyan+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJF3ECXOL9mzkRfctbbVoIGsI",
+   "name": "Lalla Biryani",
+   "business_status": "OPERATIONAL",
+   "address": "Bal Mukund Bajpai Marg, Tambaque Mandi, Chaupatiyan, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 3.9,
+   "rating_count": 4350,
+   "maps_uri": "https://maps.google.com/?cid=13986500777227307901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 26.865031799999997,
+   "lng": 80.9004562,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Dastarkhwan+Wala+Qadar+Road+Kaiserbagh+Lucknow": {
+  "match": {
+   "place_id": "ChIJV2VXqqn9mzkRsk0eIGhLbj0",
+   "name": "The Mughal's Dastarkhwan",
+   "business_status": "OPERATIONAL",
+   "address": "First Floor, Novelty Cinema Building, Kaiserbagh Officer's Colony, Lalbagh, Lucknow, Uttar Pradesh 226001, India",
+   "rating": 4.2,
+   "rating_count": 11247,
+   "maps_uri": "https://maps.google.com/?cid=4426558394339315122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 26.847925399999998,
+   "lng": 80.9396005,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "hira lal chaat wala|": {
+  "match": {
+   "place_id": "ChIJIyYFgRf9DDkRNvb--HeXJR4",
+   "name": "Hira Lal Chat Corner",
+   "business_status": "OPERATIONAL",
+   "address": "Shop No 3636 Gali Lohe Wali, Hira lal Chat wale, Chat, Goode Wali Gali, Old Delhi, Chawri Bazar, Chandni Chowk, Delhi, 110006, India",
+   "rating": 3.8,
+   "rating_count": 502,
+   "maps_uri": "https://maps.google.com/?cid=2172308936810493494&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 28.6498907,
+   "lng": 77.2287751,
+   "name_similarity": 0.72
+  },
+  "confidence": "medium"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Sharma+Chai+Lalbagh+Lucknow": {
+  "match": {
+   "place_id": "ChIJT_nsBRL9mzkR4oy-fVL43F8",
+   "name": "Sharma Chai",
+   "business_status": "OPERATIONAL",
+   "address": "6/A, Balmiki Marg, near Old L.D.A. office, Kaiserbagh Officer's Colony, Lalbagh, Lucknow, Uttar Pradesh 226001, India",
+   "rating": 4.1,
+   "rating_count": 2033,
+   "maps_uri": "https://maps.google.com/?cid=6907668961660144866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Tea Store",
+   "distance_m": null,
+   "lat": 26.848649299999998,
+   "lng": 80.93635859999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Mubeen's+Akbari+Gate+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJNxi0Hef9mzkR9T4BxXVfpa4",
+   "name": "Mubeen's",
+   "business_status": "OPERATIONAL",
+   "address": "Opposite Ek Minara Masjid, Akbari Gate, Akbari Gate, 334/37, Hakim Abdul Aziz Rd, Jhawai Tola, Sarai bans, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.2,
+   "rating_count": 6911,
+   "maps_uri": "https://maps.google.com/?cid=12584569693177724661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 26.859583399999998,
+   "lng": 80.9062154,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Idrees+Biryani+Raja+Bazar+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJ198FU-_9mzkRBwCMZThzcaM",
+   "name": "Idrees Biryani",
+   "business_status": "OPERATIONAL",
+   "address": "opposite Pata Nala, Jauhari Mohalla, Raja Bazar, Police Chowki, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4,
+   "rating_count": 10446,
+   "maps_uri": "https://maps.google.com/?cid=11777321186609594375&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 26.862894899999997,
+   "lng": 80.91015999999999,
+   "name_similarity": 0.9
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Royal+Cafe+Shahnajaf+Road+Hazratganj+Lucknow": {
+  "match": {
+   "place_id": "ChIJYVVVVQr9mzkR-zx_WpFKdyw",
+   "name": "Royal Cafe",
+   "business_status": "OPERATIONAL",
+   "address": "Shahnajaf Rd, Prem Nagar, Hazratganj, Lucknow, Uttar Pradesh 226001, India",
+   "rating": 4.1,
+   "rating_count": 4585,
+   "maps_uri": "https://maps.google.com/?cid=3204111648046398715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Cafe",
+   "distance_m": null,
+   "lat": 26.856318299999998,
+   "lng": 80.94548759999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Mughal+Kakori+Kabab+Akbari+Gate+Lucknow": {
+  "match": {
+   "place_id": "ChIJgaIUZCT9mzkRj8YbDoQNs04",
+   "name": "مغل کاکوری کباب Mughal Kakori Kabab",
+   "business_status": "OPERATIONAL",
+   "address": "oppsite to umar roti wala, Chawal Wali Gali, Shahganj, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.4,
+   "rating_count": 77,
+   "maps_uri": "https://maps.google.com/?cid=5670891216613131919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Kebab Shop",
+   "distance_m": null,
+   "lat": 26.8595211,
+   "lng": 80.90569810000001,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Azhar+Bhai+Paan+Akbari+Gate+Lucknow": {
+  "match": {
+   "place_id": "ChIJY192OuX9mzkRTKO_oiZSQeI",
+   "name": "Lucknow Ki Shaan Azhar Bhai Ka Paan",
+   "business_status": "OPERATIONAL",
+   "address": "Akbari Gate, Nakhas, Nakkhas, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.3,
+   "rating_count": 121,
+   "maps_uri": "https://maps.google.com/?cid=16303402451950609228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Food Store",
+   "distance_m": null,
+   "lat": 26.8595755,
+   "lng": 80.9058853,
+   "name_similarity": 0.44
+  },
+  "confidence": "low"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Chaap+Wale+Kasturba+Market+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJv9Qxi1r9mzkR6iYrjiwnD3M",
+   "name": "Chap Wale",
+   "business_status": "OPERATIONAL",
+   "address": "Kasturbha Market, kasturbha market, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 2.4,
+   "rating_count": 29,
+   "maps_uri": "https://maps.google.com/?cid=8290888511329609450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Grocery Store",
+   "distance_m": null,
+   "lat": 26.866215,
+   "lng": 80.9094934,
+   "name_similarity": 0.95
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Sabir+Kashmiri+Tea+Akbari+Gate+Lucknow": {
+  "match": {
+   "place_id": "ChIJB3tJQwD9mzkRfynZ57xu7lw",
+   "name": "Sabir Kashmiri Tea (Akbari Gate)",
+   "business_status": "OPERATIONAL",
+   "address": "Akbari Gate, 334/37, Hakim Abdul Aziz Rd, Jhawai Tola, Sarai bans, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 3.6,
+   "rating_count": 5,
+   "maps_uri": "https://maps.google.com/?cid=6696411453569182079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Snack Bar",
+   "distance_m": null,
+   "lat": 26.8598148,
+   "lng": 80.90586379999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "kerala traditional restaurant|": {
+  "match": {
+   "place_id": "ChIJy1zNcgC7BTsRV0QSwmrqQtE",
+   "name": "Restaurant Chef Pillai Trivandrum",
+   "business_status": "OPERATIONAL",
+   "address": "Panachamoottil square, near Bypass Road, Enchakkal, Vallakkadavu, Thiruvananthapuram, Keralam 695008, India",
+   "rating": 4.5,
+   "rating_count": 2947,
+   "maps_uri": "https://maps.google.com/?cid=15078872246633251927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": null,
+   "lat": 8.480338999999999,
+   "lng": 76.9353374,
+   "name_similarity": 0.4
+  },
+  "confidence": "low"
+ },
+ "meat curry and dosa stop|": {
+  "match": {
+   "place_id": "ChIJ90QdWG27BTsRfTTFMl7_m4c",
+   "name": "Dosa Wala Dosa Kada",
+   "business_status": "OPERATIONAL",
+   "address": "Kuravankonam, Thiruvananthapuram, Keralam 695003, India",
+   "rating": 3.8,
+   "rating_count": 82,
+   "maps_uri": "https://maps.google.com/?cid=9771684596554216573&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": null,
+   "lat": 8.5238861,
+   "lng": 76.9533075,
+   "name_similarity": 0.33
+  },
+  "confidence": "low"
+ },
+ "irani fast food and catering|": {
+  "match": {
+   "place_id": "ChIJeYvPmKawBTsRJf2tWJT5Mn0",
+   "name": "Irani Fast Food Peyad",
+   "business_status": "OPERATIONAL",
+   "address": "Peyad, Keralam 695573, India",
+   "rating": 4,
+   "rating_count": 334,
+   "maps_uri": "https://maps.google.com/?cid=9021547419114798373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 8.5131955,
+   "lng": 77.01578930000001,
+   "name_similarity": 0.69
+  },
+  "confidence": "medium"
+ },
+ "vada stall|": {
+  "match": {
+   "place_id": "ChIJ_0vlfQO9BTsRF8enFhKNiNA",
+   "name": "KUMAR TEA STALL",
+   "business_status": "OPERATIONAL",
+   "address": "Shop No 1, Kumar Tea Stall, Venpalavattom Road, near Yahoo Super Market, Oruvathilkotta, Venpalavattom, Thiruvananthapuram, Keralam 695029, India",
+   "rating": 4.2,
+   "rating_count": 380,
+   "maps_uri": "https://maps.google.com/?cid=15026415265550681879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Tea Store",
+   "distance_m": null,
+   "lat": 8.510952,
+   "lng": 76.9052045,
+   "name_similarity": 0.64
+  },
+  "confidence": "medium"
+ },
+ "omelet stall|": {
+  "match": {
+   "place_id": "ChIJczBs4pC7BTsR9a_mSpgXoBw",
+   "name": "OMLE Hut",
+   "business_status": "OPERATIONAL",
+   "address": "Sastha Nagar Rd, Thirumala, Pangodu, Thiruvananthapuram, Keralam 695006, India",
+   "rating": 4.9,
+   "rating_count": 24,
+   "maps_uri": "https://maps.google.com/?cid=2062674572194787317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 8.5042169,
+   "lng": 76.9716598,
+   "name_similarity": 0.6
+  },
+  "confidence": "medium"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Ratti+Lal's+Aminabad+Lucknow": {
+  "match": {
+   "place_id": "ChIJsauikLH9mzkRp4jwe7_P4bE",
+   "name": "Rattilal's",
+   "business_status": "OPERATIONAL",
+   "address": "Jadunath Sanyal Road, Shivaji Marg, rattilal crossing, Ghasyari Mandi, Naka Hindola, Lucknow, Uttar Pradesh 226001, India",
+   "rating": 4.1,
+   "rating_count": 4477,
+   "maps_uri": "https://maps.google.com/?cid=12817754435798206631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 26.841815699999998,
+   "lng": 80.92978819999999,
+   "name_similarity": 0.95
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Netram+Sweets+Shri+Ram+Road+Aminabad+Lucknow": {
+  "match": {
+   "place_id": "ChIJKQ0NpbD9mzkRvuS9Xwt2yIw",
+   "name": "Netram",
+   "business_status": "OPERATIONAL",
+   "address": "Shri Ram Rd, Mohan Market, Kamla Market, Swadeshi Market, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "rating": 4.2,
+   "rating_count": 2578,
+   "maps_uri": "https://maps.google.com/?cid=10144487951875040446&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Candy Store",
+   "distance_m": null,
+   "lat": 26.8459415,
+   "lng": 80.92687529999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Pandit+Raja+Thandai+Gol+Darwaza+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJW2Z0loz9mzkRqVgVkJ65LBQ",
+   "name": "Raja Thandai (राजा ठंडाई)",
+   "business_status": "OPERATIONAL",
+   "address": "Gole Darwaza Chowk, opposite Santoshi Mata Mandir, Machchhi Bhavan, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 3.9,
+   "rating_count": 726,
+   "maps_uri": "https://maps.google.com/?cid=1453740870407116969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 26.8661761,
+   "lng": 80.9094777,
+   "name_similarity": 0.55
+  },
+  "confidence": "low"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Ram+Asrey+Banwali+Gali+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJXe-B7-T9mzkR-5PIRfWizL4",
+   "name": "Ram Asrey",
+   "business_status": "OPERATIONAL",
+   "address": "Banwali Gali, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.4,
+   "rating_count": 1603,
+   "maps_uri": "https://maps.google.com/?cid=13748542936776741883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Candy Store",
+   "distance_m": null,
+   "lat": 26.8664979,
+   "lng": 80.90639709999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Shree+Lassi+Corner+and+Company+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJ38LXC3L9mzkRTdzxHkrzvB8",
+   "name": "Shree lassi corner and company (old shop)",
+   "business_status": "OPERATIONAL",
+   "address": "Shop no. 5, 311/11/19, Kamla Nehru Marg, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.1,
+   "rating_count": 358,
+   "maps_uri": "https://maps.google.com/?cid=2286970210469665869&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 26.8655029,
+   "lng": 80.91072919999999,
+   "name_similarity": 0.78
+  },
+  "confidence": "medium"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Tunday+Kababi+Akbari+Gate+Chowk+Lucknow": {
+  "match": {
+   "place_id": "ChIJWdnLNwD9mzkR2w4hMrYLdt4",
+   "name": "Tunday Kababi Chowk टुंडे कबाबी, चौक",
+   "business_status": "OPERATIONAL",
+   "address": "VW64+7HG, near izharson perfumes, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "rating": 4.3,
+   "rating_count": 348,
+   "maps_uri": "https://maps.google.com/?cid=16030012800824839899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 26.860764000000003,
+   "lng": 80.9065054,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Prakash+Kulfi+Aminabad+Lucknow": {
+  "match": {
+   "place_id": "ChIJS6bkFrr9mzkRF-bmz8cK9jU",
+   "name": "Prakash Ki Mashoor Kulfi",
+   "business_status": "OPERATIONAL",
+   "address": "Shop No 12, Prakash Kulfi Chaurah, 13, Fruit Ln, Mohan Market, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "rating": 4.2,
+   "rating_count": 7106,
+   "maps_uri": "https://maps.google.com/?cid=3888307181583787543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Ice Cream Shop",
+   "distance_m": null,
+   "lat": 26.847628999999998,
+   "lng": 80.9272517,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Sakhawat+Restaurant+Kaiserbagh+Lucknow": {
+  "match": {
+   "place_id": "ChIJM6M9gKP9mzkR0puvW6V747Y",
+   "name": "Sakhawat Restaurant",
+   "business_status": "OPERATIONAL",
+   "address": "Avenue, near Oudh Gymkhana Club, Kaiserbagh Officer's Colony, Kaiser Bagh, Lucknow, Uttar Pradesh 226018, India",
+   "rating": 4,
+   "rating_count": 1442,
+   "maps_uri": "https://maps.google.com/?cid=13178512884754258898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Kebab Shop",
+   "distance_m": null,
+   "lat": 26.8525258,
+   "lng": 80.9340718,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/jFHspcpsbW2ScDZM7": {
+  "match": {
+   "place_id": "ChIJ80zeKIn9DDkRuw5l-gynNbo",
+   "name": "Old Fateh Chand ki Kachori",
+   "business_status": "OPERATIONAL",
+   "address": "1, Raj Niwas Marg, near Shree Shree Laxminarayan Trust Gujarat senior secondary school, Ludlow Castle, Civil Lines, Delhi, 110054, India",
+   "rating": 4.1,
+   "rating_count": 76,
+   "maps_uri": "https://maps.google.com/?cid=13417814339002633915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 28.672724400000003,
+   "lng": 77.224329,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/UdTXRYDUnKNuuBh87": {
+  "match": {
+   "place_id": "ChIJtfzyEW79DDkRTLKe_Sp0sKk",
+   "name": "Ashok And Ashok Meat Dhaba",
+   "business_status": "OPERATIONAL",
+   "address": "5826, 42, Basti Harphool Singh, Ahata Kidara, Sadar Bazar, New Delhi, Delhi, 110006, India",
+   "rating": 3.7,
+   "rating_count": 1066,
+   "maps_uri": "https://maps.google.com/?cid=12227400716303381068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 0,
+   "lat": 28.656276199999997,
+   "lng": 77.2106484,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/7NsvD277NSuRkp686": {
+  "match": {
+   "place_id": "ChIJO7v6b239DDkREmpRFijX5u8",
+   "name": "Nand Di Hatti",
+   "business_status": "OPERATIONAL",
+   "address": "829, Pan Mandi Old Delhi, Chandni Chowk, Pan Mandi, near Gulati Sports, Narain Market, Sadar Bazar, Delhi, 110006, India",
+   "rating": 4.1,
+   "rating_count": 1971,
+   "maps_uri": "https://maps.google.com/?cid=17286740786881325586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": 12,
+   "lat": 28.656907199999996,
+   "lng": 77.21528959999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/JozuxpVWio9QDLxm9": {
+  "match": {
+   "place_id": "ChIJ1f8SN779DDkRCsFTGRtNo-U",
+   "name": "Shivram's 232",
+   "business_status": "OPERATIONAL",
+   "address": "232, gali toliyewali, Narain Market, Sadar Bazar, Delhi, 110006, India",
+   "rating": 4.4,
+   "rating_count": 34,
+   "maps_uri": "https://maps.google.com/?cid=16547154234673709322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 0,
+   "lat": 28.657812999999997,
+   "lng": 77.21502079999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/ji4NoDZ2eV9fi4ue7": {
+  "match": {
+   "place_id": "ChIJAQAAQN_8DDkRiIRN-IubsQo",
+   "name": "Kallu Nihari",
+   "business_status": "OPERATIONAL",
+   "address": "180, Chatta Lal Main Rd, behind Delite Cinema, Old Delhi, Chatta lal Miya, Chandni Mahal, Daryaganj, New Delhi, Delhi, 110002, India",
+   "rating": 4.3,
+   "rating_count": 1416,
+   "maps_uri": "https://maps.google.com/?cid=770568036725654664&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 0,
+   "lat": 28.642163099999998,
+   "lng": 77.2373418,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/SeN5WKLCL4vx5VjW6": {
+  "match": {
+   "place_id": "ChIJE3BgTxEVrjsR2v1NmmKKKq0",
+   "name": "Raja Gobi JP Nagar",
+   "business_status": "OPERATIONAL",
+   "address": "17th Cross Rd, 5th Phase, J P Nagar Phase 5, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+   "rating": 4,
+   "rating_count": 5212,
+   "maps_uri": "https://maps.google.com/?cid=12477937873683611098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 5,
+   "lat": 12.9055243,
+   "lng": 77.5916201,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/4MycMXHyWqSqD6De6": {
+  "match": {
+   "place_id": "ChIJTcY4h70VrjsRjzhYZ0MBHyg",
+   "name": "Madhavan Park Bajji Shop",
+   "business_status": "OPERATIONAL",
+   "address": "WHPP+C2J, 10th Main Rd, Jaya Nagar 1st Block, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "rating": 4.2,
+   "rating_count": 780,
+   "maps_uri": "https://maps.google.com/?cid=2891030874803419279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 0,
+   "lat": 12.936082599999999,
+   "lng": 77.58502969999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/NpXWa5aRseQewE1Y8": {
+  "match": {
+   "place_id": "ChIJVfp9gnQ_rjsR3uDxvZquSWA",
+   "name": "Uncle Egg Rice Corner",
+   "business_status": "OPERATIONAL",
+   "address": "30/8, 22nd Main Rd, near PES Degree College, Mysore Bank Colony, Nagendra Block, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560050, India",
+   "rating": 3.5,
+   "rating_count": 4326,
+   "maps_uri": "https://maps.google.com/?cid=6938268680575901918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 838,
+   "lat": 12.9409495,
+   "lng": 77.55349609999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "medium"
+ },
+ "https://maps.app.goo.gl/fyFw4VMcweg7sm6d7": {
+  "match": {
+   "place_id": "ChIJGzjadqcVrjsRChTAxBu2SFk",
+   "name": "Taaza Thindi",
+   "business_status": "OPERATIONAL",
+   "address": "1004, 26th Main Rd, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041, India",
+   "rating": 4.6,
+   "rating_count": 37878,
+   "maps_uri": "https://maps.google.com/?cid=6433592298080048138&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 3443,
+   "lat": 12.9228411,
+   "lng": 77.5932826,
+   "name_similarity": 0.61
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/dkkkdUugXXbKSDwu5": {
+  "match": {
+   "place_id": "ChIJX8BTlvIVrjsRYlQpIYSaNr4",
+   "name": "Shree Vasavi Condiments",
+   "business_status": "OPERATIONAL",
+   "address": "13, Old Market Rd, Vishweshwarapura, Shankarapura, Bengaluru, Karnataka 560004, India",
+   "rating": 4.4,
+   "rating_count": 215,
+   "maps_uri": "https://maps.google.com/?cid=13706312408231400546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Suppliers",
+   "distance_m": 62,
+   "lat": 12.9510471,
+   "lng": 77.5778096,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "kusum rolls and kebabs|21, park street, kolkata, 700016": {
+  "match": {
+   "place_id": "ChIJbZnc2JB3AjoRunallsrKo68",
+   "name": "Kusum rolls",
+   "business_status": "OPERATIONAL",
+   "address": "No 3A, SHOP, 21a, Park St, near Olypub resturant, Taltala, Kolkata, West Bengal 700016, India",
+   "rating": 3.4,
+   "rating_count": 36,
+   "maps_uri": "https://maps.google.com/?cid=12656182349300856506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Snack Bar",
+   "distance_m": null,
+   "lat": 22.553567899999997,
+   "lng": 88.3521382,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "restaurant next to ranka monastery|": {
+  "match": {
+   "place_id": "ChIJY2o5QxWl5jkRfqv6cnDQc14",
+   "name": "Doma Restaurant Since 1963",
+   "business_status": "OPERATIONAL",
+   "address": "Doma Residency, Mahatma Gandhi Marg, Vishal Gaon, Gangtok, Sikkim 737101, India",
+   "rating": 4.6,
+   "rating_count": 136,
+   "maps_uri": "https://maps.google.com/?cid=6806012643270896510&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 27.326332999999998,
+   "lng": 88.61188,
+   "name_similarity": 0.26
+  },
+  "confidence": "low"
+ },
+ "gomantak boarding house|": {
+  "match": {
+   "place_id": "ChIJp9p499rO5zsRD4HahGGklMg",
+   "name": "Gomantak Boarding House",
+   "business_status": "OPERATIONAL",
+   "address": "Kasaravadi, Dadar West, Dadar, Mumbai, Maharashtra 400028, India",
+   "rating": 3.9,
+   "rating_count": 5631,
+   "maps_uri": "https://maps.google.com/?cid=14453357842886459663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 19.023195599999998,
+   "lng": 72.8423679,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "ashok vada pav|": {
+  "match": {
+   "place_id": "ChIJ5ebcV8bO5zsRdGIdm6KiUSo",
+   "name": "Ashok Vada Pav",
+   "business_status": "OPERATIONAL",
+   "address": "Kashinath Dhuru Marg, Chandrakant Dhuru Wadi, Dadar West, Dadar, Mumbai, Maharashtra 400028, India",
+   "rating": 4.1,
+   "rating_count": 19026,
+   "maps_uri": "https://maps.google.com/?cid=3049397241977332340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Point of interest",
+   "distance_m": null,
+   "lat": 19.0205108,
+   "lng": 72.8314394,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "bagdadi restaurant|": {
+  "match": {
+   "place_id": "ChIJVzbyPMHR5zsRigj3gnKgMsI",
+   "name": "Bagdadi Restaurant",
+   "business_status": "OPERATIONAL",
+   "address": "Inter Continental Hotel, Tulloch Rd, behind The Taj Mahal Palace Hotel, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+   "rating": 4,
+   "rating_count": 10403,
+   "maps_uri": "https://maps.google.com/?cid=13993423405877495946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 18.9228806,
+   "lng": 72.83239,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/9zFvBQjbTCxwBePV9": {
+  "match": {
+   "place_id": "ChIJMxSNHWQVrjsRK96Rf6pQuqk",
+   "name": "Davanagere Hot Masala Mandakki Mirchi",
+   "business_status": "OPERATIONAL",
+   "address": "WHG9+JQ4, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070, India",
+   "rating": 4.4,
+   "rating_count": 129,
+   "maps_uri": "https://maps.google.com/?cid=12230176431292931627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 0,
+   "lat": 12.9265066,
+   "lng": 77.5694482,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/C7QMqgrQvH8w8k3u7": {
+  "match": {
+   "place_id": "ChIJW_JtSyoVrjsR7DZyn-c85dY",
+   "name": "Ravi Bhelpuri",
+   "business_status": "OPERATIONAL",
+   "address": "No. 33, 30th Cross Rd, 7th Block, Jayanagar, Bengaluru, Karnataka 560070, India",
+   "rating": 4.6,
+   "rating_count": 65,
+   "maps_uri": "https://maps.google.com/?cid=15484849859293492972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 28,
+   "lat": 12.9288359,
+   "lng": 77.57949099999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/kwju2jwxB3BNEjNJ7": {
+  "match": {
+   "place_id": "ChIJ0X__7pUVrjsRQMKU3ykW3zk",
+   "name": "Bengaluru Cafe",
+   "business_status": "OPERATIONAL",
+   "address": "9th Main Rd, 2nd Block, Jaya Nagar East, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "rating": 4.4,
+   "rating_count": 15307,
+   "maps_uri": "https://maps.google.com/?cid=4170076149068907072&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 4,
+   "lat": 12.9392634,
+   "lng": 77.5838986,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/iMZ1BNycnLSMC7yUA": {
+  "match": {
+   "place_id": "ChIJY7xNEJYVrjsRKTVIiB8AaQU",
+   "name": "VEG DOSA CAMP (Krishna Cart)",
+   "business_status": "OPERATIONAL",
+   "address": "456, 9th Main Rd, 2nd Block, Jaya Nagar East, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "rating": 4.4,
+   "rating_count": 808,
+   "maps_uri": "https://maps.google.com/?cid=389842978174678313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 12.9368284,
+   "lng": 77.5841494,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "chai stall near chhatrapati shivaji terminus (cst)|": {
+  "match": {
+   "place_id": "ChIJuS7ykRPJ5zsRkAznErMrVuY",
+   "name": "Chai Point - Chhatrapati Shivaji Airport Terminal 2",
+   "business_status": "OPERATIONAL",
+   "address": "Level P6 - Arrivals, Chhatrapati Shivaji Maharaj International Airport Mumbai, Terminal 2, Chhatrapati Shivaji Maharaj Int'l Airport Rd, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099, India",
+   "rating": 3.9,
+   "rating_count": 254,
+   "maps_uri": "https://maps.google.com/?cid=16597501524836813968&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Cafe",
+   "distance_m": null,
+   "lat": 19.097427,
+   "lng": 72.8744701,
+   "name_similarity": 0.67
+  },
+  "confidence": "medium"
+ },
+ "britannia and co. restaurant|": {
+  "match": {
+   "place_id": "ChIJcTsfbNDR5zsRwCCT7zSkrO8",
+   "name": "Britannia Street",
+   "business_status": null,
+   "address": "Britannia St, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
+   "rating": null,
+   "rating_count": null,
+   "maps_uri": "https://maps.google.com/?cid=17270359218323660992&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": null,
+   "lat": 18.934308,
+   "lng": 72.8406929,
+   "name_similarity": 0.62
+  },
+  "confidence": "medium"
+ },
+ "badshah stall, chowpatty beach|": {
+  "match": {
+   "place_id": "ChIJPYy66g_O5zsRzMpPyVv1rCU",
+   "name": "Badshah Pani Puri",
+   "business_status": "OPERATIONAL",
+   "address": "Chowpatty, Girgaon, Mumbai, Maharashtra 400007, India",
+   "rating": 3.9,
+   "rating_count": 106,
+   "maps_uri": "https://maps.google.com/?cid=2714814449965845196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 18.953985700000004,
+   "lng": 72.8146702,
+   "name_similarity": 0.47
+  },
+  "confidence": "low"
+ },
+ "bademiya|": {
+  "match": {
+   "place_id": "ChIJcWY5IsHR5zsR8eiB31_ePFo",
+   "name": "Bademiya - Colaba",
+   "business_status": "OPERATIONAL",
+   "address": "Bademiya, Tulloch Rd, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+   "rating": 3.7,
+   "rating_count": 25287,
+   "maps_uri": "https://maps.google.com/?cid=6502316465369245937&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Kebab Shop",
+   "distance_m": null,
+   "lat": 18.923235899999998,
+   "lng": 72.83252259999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "puchka (pani puri) vendor in kolkata|": {
+  "match": {
+   "place_id": "ChIJpQZSDlt3AjoRfsrh7hk2UOI",
+   "name": "Pravesh Pani Puri",
+   "business_status": "OPERATIONAL",
+   "address": "G8JJ+PM4, Woodland Rd, Alipore, Kolkata, West Bengal 700027, India",
+   "rating": 4.1,
+   "rating_count": 833,
+   "maps_uri": "https://maps.google.com/?cid=16307593735718423166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Food Store",
+   "distance_m": null,
+   "lat": 22.5317629,
+   "lng": 88.331711,
+   "name_similarity": 0.45
+  },
+  "confidence": "low"
+ },
+ "santosh bhojnalaya|": {
+  "match": {
+   "place_id": "ChIJ9W1VGPmzbTkR1gCUT1nDB9g",
+   "name": "Santosh Bhojnalaya",
+   "business_status": "OPERATIONAL",
+   "address": "D-377, Station Rd, Near Over Bridge, Kanti Nagar, Sindhi Camp, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302006, India",
+   "rating": 3.4,
+   "rating_count": 1105,
+   "maps_uri": "https://maps.google.com/?cid=15566625425384014038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": null,
+   "lat": 26.922689199999997,
+   "lng": 75.7993619,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ }
+}

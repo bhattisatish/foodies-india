@@ -1,0 +1,61 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kannur",
+ "summary": "Mark attends a wedding reception in Kannur, Kerala, watching a chef and his team cook for over 3,000 guests, including 1,200 chickens and a dozen pots of biryani. He then eats the wedding feast.",
+ "restaurants": [
+  {
+   "name": "Wedding reception in Kannur",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "The food was spectacular",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Lollipop chicken",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Fried chicken in spices and chili",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Chicken curry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Biryani",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "South Indian dosa",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

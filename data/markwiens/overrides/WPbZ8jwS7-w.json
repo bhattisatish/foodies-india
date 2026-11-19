@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Delhi",
+ "summary": "Mark eats chole bhature at Sita Ram Diwan Chand in Paharganj, Delhi. He calls it the best version he had in the city.",
+ "restaurants": [
+  {
+   "name": "Sita Ram Diwan Chand",
+   "area": "Chuna Mandi, Paharganj",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "address": "2246, Chuna Mandi, Paharganj, New Delhi",
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "this was by far the best and tastiest version I had",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chole bhature",
+     "price": "30 INR",
+     "verdict": "Highlight",
+     "quote": "It was actually luscious, so creamy and rich that it melted in my mouth",
+     "t": null,
+     "notes": "Bhature is flat and stuffed with paneer"
+    }
+   ]
+  }
+ ]
+}

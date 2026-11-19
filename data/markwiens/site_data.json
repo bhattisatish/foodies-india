@@ -1,0 +1,5590 @@
+{
+ "generated": "2026-11-20",
+ "slug": "markwiens",
+ "mode": "verdict",
+ "levels": {
+  "5": "Highlight",
+  "4": "Loved it",
+  "3": "Good",
+  "2": "Mixed",
+  "1": "Not for me"
+ },
+ "channel": "https://www.youtube.com/@MarkWiens",
+ "channel_name": "Mark Wiens",
+ "host": "Mark Wiens",
+ "country": "India",
+ "n_videos_scanned": 1422,
+ "restaurants": [
+  {
+   "id": "11etedD1TNU-0",
+   "v": "11etedD1TNU",
+   "name": "Kodava home meal with Shelly and Subbu",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Coorg",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "the flavors were totally different from any other meal in India I’ve ever had!",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Pandi curry with rice balls",
+     "r": 4,
+     "q": "an insanely delicious pork curry"
+    },
+    {
+     "n": "Black pepper chicken"
+    },
+    {
+     "n": "Jackfruit"
+    },
+    {
+     "n": "Pork fry",
+     "r": 4,
+     "t": "Eaten at dinner",
+     "q": "an equally magnificent local meal, with pork fry and unbelievable flavor profiles"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "1b4F4o7pPog-0",
+   "v": "1b4F4o7pPog",
+   "name": "Wedding reception in Kannur",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "The food was spectacular",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Lollipop chicken"
+    },
+    {
+     "n": "Fried chicken in spices and chili"
+    },
+    {
+     "n": "Chicken curry"
+    },
+    {
+     "n": "Biryani"
+    },
+    {
+     "n": "South Indian dosa"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "24Yci74WGfo-0",
+   "v": "24Yci74WGfo",
+   "name": "Masala dosa stall on Deckers Lane",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Deckers Lane (James Hickey Sarani)",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Masala dosa"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "24Yci74WGfo-1",
+   "v": "24Yci74WGfo",
+   "name": "Curry and roti stall on Deckers Lane",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Deckers Lane (James Hickey Sarani)",
+   "verdict": "Loved it",
+   "q": "an absolutely delicious meal that I would eat over and over again if I lived in Kolkata",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Rice with potato curry, mixed vegetable curry and tandoori roti",
+     "r": 4,
+     "t": "Entire meal cost 40 Indian Rupees",
+     "q": "the curries were strong and absolutely flavorful"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "2ELfMTar4B0-0",
+   "v": "2ELfMTar4B0",
+   "name": "Friend's grandfather's home in Nagaland",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Nagaland",
+   "state": "Nagaland",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "I had an incredible time visiting Nagaland, India, and roasting pig intestines the local Naga way",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fire roasted pig intestines",
+     "r": 4,
+     "t": "He preferred the small intestines, slightly crunchy and less oily",
+     "q": "They were actually quite delicious, like naturally sausage that just oozed with porky grease and flavor."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "2T5wIxfF89U-0",
+   "v": "2T5wIxfF89U",
+   "name": "Hotel Narayana",
+   "gname": null,
+   "address": "At, Azizuddin Rd, near Badriya high school, behind Indian Overseas Bank, Bunder, Mangaluru, Karnataka 575001, India",
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It’s something truly incredible, especially with the crispy fried masala.",
+   "ts": null,
+   "lat": 12.861958,
+   "lng": 74.8333739,
+   "maps": "https://maps.app.goo.gl/PzGqPqwgYESppMHX8",
+   "gmaps": "https://maps.google.com/?cid=6487560047371738782&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 6552,
+   "gtype": "Seafood Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fish fry (kingfish and pomfret in masala, fried in coconut oil)",
+     "r": 4,
+     "p": "500 INR",
+     "t": "Price given as about 500 INR ($6 USD) for a meal",
+     "q": "It’s something truly incredible, especially with the crispy fried masala."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "2T5wIxfF89U-1",
+   "v": "2T5wIxfF89U",
+   "name": "Machali Seafood",
+   "gname": "Machali",
+   "address": "Sharada Vidyalaya Rd, behind Ocean Pearl, Kodailbail, Mangaluru, Karnataka 575003, India",
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "known to be one of the best and most popular seafood restaurants in Mangalore",
+   "ts": null,
+   "lat": 12.8757313,
+   "lng": 74.8402391,
+   "maps": "https://maps.app.goo.gl/Wzo6xuT4GSKy71Nx7",
+   "gmaps": "https://maps.google.com/?cid=15471266673112852924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 25881,
+   "gtype": "Seafood Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Shell less crab ghee roast"
+    },
+    {
+     "n": "Pomfret green masala"
+    },
+    {
+     "n": "Crispy rava fish fry"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "2T5wIxfF89U-2",
+   "v": "2T5wIxfF89U",
+   "name": "Giri Manja’s",
+   "gname": "GiriManja’s",
+   "address": "Kalikamba Temple, Azizuddin Cross Rd, Bhavathi, Bunder, Mangaluru, Karnataka 575001, India",
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Another legendary seafood restaurant in Mangalore",
+   "ts": null,
+   "lat": 12.8694838,
+   "lng": 74.8347097,
+   "maps": "https://maps.app.goo.gl/HAfs3xNBezsDhv4CA",
+   "gmaps": "https://maps.google.com/?cid=5347281897753624435&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 9169,
+   "gtype": "Seafood Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fish fry"
+    },
+    {
+     "n": "Golden prawns"
+    },
+    {
+     "n": "Extra spicy Indian mackerel",
+     "r": 4,
+     "q": "probably my favorite, the extra spicy Indian mackerel"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "3MuPIZHxF2c-0",
+   "v": "3MuPIZHxF2c",
+   "name": "Seashell Haris Beach Home",
+   "gname": "Haris Beach Home",
+   "address": "Seashell Haris Beach Home Adi Kadalayi Nada PO Kadalayi, Kannur, Keralam 670007, India",
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "an outstanding local Kerala lunch of a variety of different dishes",
+   "ts": null,
+   "lat": 11.8440792,
+   "lng": 75.3963086,
+   "maps": "https://goo.gl/maps/csSupN9Jj9aC7omeA",
+   "gmaps": "https://maps.google.com/?cid=11436855490645909036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 1126,
+   "gtype": "Homestay",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kerala lunch with fried pomfret",
+     "r": 4,
+     "q": "an outstanding local Kerala lunch of a variety of different dishes, all together with fried pomfret"
+    },
+    {
+     "n": "Whole masala goat (Malabar style)",
+     "r": 4,
+     "q": "It was delicious and a perfect way to end this amazing day"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "5PjBJfT6VN4-0",
+   "v": "5PjBJfT6VN4",
+   "name": "Babu Ram Paranthe Wale",
+   "gname": "Pt. Babu Ram Paranthe Wala",
+   "address": "1984 Gali Paranthe Wali, Chandni Chowk, Delhi",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Paranthe Wali Gali, Chandni Chowk",
+   "verdict": "Loved it",
+   "q": "they were super tasty and any visit to Delhi should include a visit to Paranthe Gali Wali",
+   "ts": null,
+   "lat": 28.656145799999997,
+   "lng": 77.2305729,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=6603438695237506125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.5,
+   "gcount": 3274,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mixed paratha",
+     "r": 4,
+     "p": "around 40 Rupees",
+     "t": "Description gives 30 - 40 INR per paratha; served with pumpkin curry, peas curry and a red sauce",
+     "q": "Although they were extremely delicious, if you can't handle the grease, it's not for you - these are greasy!"
+    },
+    {
+     "n": "Peas paratha",
+     "r": 4,
+     "p": "around 40 Rupees",
+     "q": "they were super tasty"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "7WjU3U939L8-0",
+   "v": "7WjU3U939L8",
+   "name": "Baati chokha vendor on the burning ghat lane",
+   "gname": "Baati Chokha Restaurant",
+   "address": "Aanand Mandir Cinema Hall, Raja Bazar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002, India",
+   "phone": null,
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "area": "Burning ghat funeral lane",
+   "verdict": "Loved it",
+   "q": "I really enjoyed these baati chokha's so much that I ended up eating a few of them",
+   "ts": null,
+   "lat": 25.328339,
+   "lng": 82.995413,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2031572800050235347&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 17631,
+   "gtype": "Fine Dining Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Baati chokha (round roti)",
+     "r": 4,
+     "t": "Served with green chili sauce, green chili and red onion",
+     "q": "I was actually surprised at just how good these little roti balls were"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "7ucZFnkjPiI-0",
+   "v": "7ucZFnkjPiI",
+   "name": "Rajapuram Kayal Shop",
+   "gname": "Rajapuram Kayal Shaap (Toddy parlour)",
+   "address": "FCRW+496, Kuttanad Taluk, Kunnumma, Keralam 688506, India",
+   "phone": null,
+   "city": "Kerala",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "The food was unbelievably spectacular",
+   "ts": null,
+   "lat": 9.490357,
+   "lng": 76.4456794,
+   "maps": "https://goo.gl/maps/qczhVhpEFr8jnCLN7",
+   "gmaps": "https://maps.google.com/?cid=10468247566255731132&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 2592,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fish head curry"
+    },
+    {
+     "n": "Beef chili fry"
+    },
+    {
+     "n": "Pork chili fry"
+    },
+    {
+     "n": "Duck mappas",
+     "r": 4,
+     "q": "one of my favorite dishes of the day was the duck mappas"
+    },
+    {
+     "n": "Chili and ginger toddy",
+     "r": 4,
+     "t": "Also had fresh, slightly fermented and grape infused toddy",
+     "q": "most importantly, and best of all, a chili and ginger toddy"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "8ciYEuU2NM4-0",
+   "v": "8ciYEuU2NM4",
+   "name": "Anand Stall",
+   "gname": null,
+   "address": "VM Road, Opposite to Options Mall, JVPD Scheme, Juhu, JVPD Scheme, Vile Parle West, Mumbai, Maharashtra 400049, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Near Juhu Beach",
+   "verdict": "Highlight",
+   "q": "one of the best street food dosas in Mumbai",
+   "ts": null,
+   "lat": 19.103888299999998,
+   "lng": 72.8316596,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=8532595876629191318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 9105,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Paneer tikka dosa",
+     "r": 5,
+     "q": "It was incredibly delicious, one of the best street foods I ate in Mumbai."
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "8ciYEuU2NM4-1",
+   "v": "8ciYEuU2NM4",
+   "name": "Street food stalls at Juhu Beach",
+   "gname": "Juhu Beach",
+   "address": "Airport Area, Juhu, Mumbai, Maharashtra 400049, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Juhu Beach",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 19.0977745,
+   "lng": 72.82623579999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=1796326579146043670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 16648,
+   "gtype": "Tourist Attraction",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Pav bhaji"
+    },
+    {
+     "n": "Bhel puri",
+     "r": 4,
+     "q": "It was awesome, and made a fantastic beach snack."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "8ciYEuU2NM4-2",
+   "v": "8ciYEuU2NM4",
+   "name": "6th Road Sev Puri",
+   "gname": "Om Sai Sevpuri",
+   "address": "Shop No.4, Shivpooja CHS LTD, Plot No, 100, Sector 29 Vashi Rd, Sector 29, Vashi, Navi Mumbai, Maharashtra 400703, India",
+   "phone": null,
+   "city": "Navi Mumbai",
+   "state": "Maharashtra",
+   "area": "6th Road, near Juhu Beach",
+   "verdict": "Highlight",
+   "q": "It’s the best sev puri I’ve ever had.",
+   "ts": null,
+   "lat": 19.0864085,
+   "lng": 73.0068665,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=8532348191235990967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 1354,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Sev puri",
+     "r": 5,
+     "q": "It’s the best sev puri I’ve ever had. The combination of chutneys and the toppings were sensational."
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "CVLuzxqyyLU-0",
+   "v": "CVLuzxqyyLU",
+   "name": "Homely restaurant in the jungle near Kozhikode",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Eating on a banana leaf, in the jungle of Kerala, with great friends, and amazing hosts, made the experience even better.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Rice flour pancake",
+     "t": "Fried on a clay pan over a coconut shell fire. Total price - 460 INR ($6.45) for everything (6 people)"
+    },
+    {
+     "n": "Cassava mash with beans and coconut"
+    },
+    {
+     "n": "Fish fry",
+     "r": 4,
+     "q": "another astoundingly delicious fish fry"
+    },
+    {
+     "n": "Fish curry"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "ENbqxmM3on0-0",
+   "v": "ENbqxmM3on0",
+   "name": "Taste of Tibet",
+   "gname": null,
+   "address": "Bojoghari, Indira Bypass Rd, Gangtok, Sikkim 737103, India",
+   "phone": null,
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "area": "MG Marg",
+   "verdict": "Loved it",
+   "q": "my favorite was a Taste of Tibet",
+   "ts": null,
+   "lat": 27.370098799999997,
+   "lng": 88.6020084,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=1826380774521253609&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": null,
+   "gcount": null,
+   "gtype": "Chinese Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Momo dumplings",
+     "r": 4,
+     "t": "Total price of the meal about $5",
+     "q": "each dumpling was super flavorful and wonderful"
+    },
+    {
+     "n": "Shapale",
+     "r": 3,
+     "q": "They were delicious, but again, they needed quite a lot of chili sauce"
+    },
+    {
+     "n": "Thenthuk",
+     "r": 2,
+     "q": "The soup wasn't all that flavorful, but it needed to be enhanced with soy sauce and chili sauce"
+    }
+   ],
+   "best": 4,
+   "avg": 3.0
+  },
+  {
+   "id": "FrgsKXJLHhA-0",
+   "v": "FrgsKXJLHhA",
+   "name": "Bhape Da Hotel",
+   "gname": null,
+   "address": "75 Municipal Market, Connaught Place, New Delhi, India",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Municipal Market, Connaught Place",
+   "verdict": "Highlight",
+   "q": "Bhape Da Hotel is just about everything I look for in a restaurant",
+   "ts": null,
+   "lat": 28.634746699999997,
+   "lng": 77.2222714,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=12266904913946630896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.8,
+   "gcount": 1428,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Saag mutton",
+     "r": 4,
+     "t": "Recommended by the owner",
+     "q": "It was heavenly."
+    },
+    {
+     "n": "Chicken curry",
+     "r": 4,
+     "q": "equally rich and superbly flavored with an array of spices"
+    },
+    {
+     "n": "Tandoori roti"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "HATKOep2t2g-0",
+   "v": "HATKOep2t2g",
+   "name": "Family friend's home meal (invited by Ebbin)",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kerala",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "What a lunch, with an incredible group of people, family, and friends.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Cassava biryani with beef ribs",
+     "r": 4,
+     "t": "Biryani made with cassava instead of rice",
+     "q": "It was incredibly delicious."
+    },
+    {
+     "n": "Kerala fish curry",
+     "r": 4,
+     "q": "a stunning Kerala fish curry"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "Hbl-lGJORkw-0",
+   "v": "Hbl-lGJORkw",
+   "name": "Housewarming celebration in Kannur",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Having the privilege to attend a housewarming Indian food celebration in Kerala was truly an honor.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kerala style chicken parts curry",
+     "r": 4,
+     "t": "Includes chicken parts and ovary eggs; eaten at breakfast",
+     "q": "it was outstanding"
+    },
+    {
+     "n": "Thalassery biryani (Malabar biryani)",
+     "r": 4,
+     "q": "the rice in Thalassery Biryani just melts in your mouth and goes down so easily"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "KpW5MANmX4Y-0",
+   "v": "KpW5MANmX4Y",
+   "name": "Mani Biryani Hotel",
+   "gname": "Mani Biryani Hotel, Hoskote",
+   "address": "Hoskote Malur Rd, next to Sri Satya Convention Hall, Santegate, Dandupalya, Hoskote, Bengaluru, Karnataka 562114, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": "Hoskote",
+   "verdict": "Highlight",
+   "q": "Their Hoskote mutton dum biryani is one of the best plates of biryani I’ve ever had.",
+   "ts": null,
+   "lat": 13.0748022,
+   "lng": 77.8048443,
+   "maps": "https://maps.app.goo.gl/9KuqQerGdcuTyk8D7",
+   "gmaps": "https://maps.google.com/?cid=6299505802095138118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 17048,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Hoskote mutton dum biryani",
+     "r": 5,
+     "q": "one of the best plates of biryani I’ve ever had"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "KpW5MANmX4Y-1",
+   "v": "KpW5MANmX4Y",
+   "name": "Taj Hotel",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "The result is spectacular, extremely fluffy rice",
+   "ts": null,
+   "lat": 12.9852018,
+   "lng": 77.6070597,
+   "maps": "https://maps.app.goo.gl/4DuCEPVGVDbBbNhr7",
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Bengaluru Muslim style biryani",
+     "r": 4,
+     "q": "The result is spectacular, extremely fluffy rice, rich from the yogurt and ghee"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "KpW5MANmX4Y-2",
+   "v": "KpW5MANmX4Y",
+   "name": "Shivaji Military Hotel",
+   "gname": null,
+   "address": "718, 1st C, Main, 45th Cross Rd, 8th Block, Jayanagar, Bengaluru, Karnataka 560070, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "it’s one of the best restaurants in all of Bengaluru",
+   "ts": null,
+   "lat": 12.9180061,
+   "lng": 77.5739663,
+   "maps": "https://maps.app.goo.gl/bvJu1YdnTvxeJnGL8",
+   "gmaps": "https://maps.google.com/?cid=14242521696076668137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.8,
+   "gcount": 24750,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Donne biryani",
+     "r": 4,
+     "t": "Served in a leaf",
+     "q": "It’s astoundingly delicious"
+    },
+    {
+     "n": "Meatballs"
+    },
+    {
+     "n": "Peppery masala fry"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "LLeEK2YjC4Y-0",
+   "v": "LLeEK2YjC4Y",
+   "name": "Bhojohori Manna",
+   "gname": null,
+   "address": "11A, Esplanade East, beside KC Das, Maidan, Esplanade, Chowringhee North, Bow Barracks, Kolkata, West Bengal 700069, India",
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Near Esplanade",
+   "verdict": "Highlight",
+   "q": "one of my favorite meals in all of India",
+   "ts": null,
+   "lat": 22.5655397,
+   "lng": 88.3513614,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=5606481085467711067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.7,
+   "gcount": 3698,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Bhetki Kalia",
+     "r": 4,
+     "t": "Fish curry with potato in a sweet coconut based curry. Bill for 2 people was 700 Rupees (about $13) in total",
+     "q": "It was insanely flavorful and extremely delicious."
+    },
+    {
+     "n": "Mochar Ghonto",
+     "r": 4,
+     "t": "Banana flower dish",
+     "q": "It was creamy and super delicious"
+    },
+    {
+     "n": "Jumbo Chingri Malaikari",
+     "r": 4,
+     "t": "Huge prawn curry",
+     "q": "the meat just melted in my mouth and the sauce was beautiful"
+    },
+    {
+     "n": "Murgir Jhol",
+     "r": 4,
+     "t": "Bengali chicken curry",
+     "q": "it sure was wonderful too"
+    },
+    {
+     "n": "Medium Kankrajhai",
+     "r": 5,
+     "t": "Crab curry; the dish that stuck out the most",
+     "q": "I almost couldn't believe how good it was."
+    }
+   ],
+   "best": 5,
+   "avg": 4.2
+  },
+  {
+   "id": "N-DN34Zdvo8-0",
+   "v": "N-DN34Zdvo8",
+   "name": "Alleppey Houseboat",
+   "gname": "Waves and Dales Alleppey Houseboats",
+   "address": "Finishing Point, near Boat Jetty Road, Mullakkal, Alappuzha, Keralam 688001, India",
+   "phone": null,
+   "city": "Alappuzha",
+   "state": "Kerala",
+   "area": "Backwaters",
+   "verdict": "Loved it",
+   "q": "The meal was absolutely incredible",
+   "ts": null,
+   "lat": 9.5004923,
+   "lng": 76.338949,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=7618118914577682387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.7,
+   "gcount": 2430,
+   "gtype": "Services",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kerala seafood meal (over a dozen dishes)",
+     "r": 4,
+     "q": "The meal was absolutely incredible"
+    },
+    {
+     "n": "Rice porridge with chutneys and green gram",
+     "t": "Simple dinner"
+    },
+    {
+     "n": "Egg curry",
+     "r": 5,
+     "t": "Breakfast",
+     "q": "one of the best egg curries I’ve ever had in my life"
+    }
+   ],
+   "best": 5,
+   "avg": 4.5
+  },
+  {
+   "id": "N1ge8MiSnlI-0",
+   "v": "N1ge8MiSnlI",
+   "name": "Dumpling vendor at Territy Bazar",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Territy Bazar, Sun Yat Sen street",
+   "verdict": "Good",
+   "q": "Both of what he was serving that day came piping hot and were served with a lovely chili sauce that was delicious.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fish balls"
+    },
+    {
+     "n": "Fried pork momos"
+    }
+   ],
+   "best": 3,
+   "avg": null
+  },
+  {
+   "id": "N1ge8MiSnlI-1",
+   "v": "N1ge8MiSnlI",
+   "name": "Fish ball soup stall at Territy Bazar",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Territy Bazar, Sun Yat Sen street",
+   "verdict": "Loved it",
+   "q": "Since it was a cold morning in Kolkata, the soup was incredible!",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fish ball soup",
+     "r": 4,
+     "q": "the soup was incredible!"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "NER60w9HiuA-0",
+   "v": "NER60w9HiuA",
+   "name": "Daryaganj",
+   "gname": null,
+   "address": "Daryaganj, Delhi, India",
+   "phone": null,
+   "city": "Daryaganj",
+   "state": "Delhi",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 28.6448474,
+   "lng": 77.24037729999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=7993750553620967941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "UNKNOWN",
+   "status_src": "google",
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Original 1947 butter chicken"
+    },
+    {
+     "n": "Today's butter chicken"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "REyKzHuoNH8-0",
+   "v": "REyKzHuoNH8",
+   "name": "Kashi Chaat Bhandar",
+   "gname": "Kashi Chat Bhandar",
+   "address": "D, 37/49, Godowlia Rd, Harha, Varanasi, Uttar Pradesh 221001, India",
+   "phone": null,
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "area": "Across the Gondawar intersection",
+   "verdict": "Loved it",
+   "q": "searching for some delicious Indian street food chaat, got to the Kashi Chaat (Chat) Bhandar",
+   "ts": null,
+   "lat": 25.309439599999997,
+   "lng": 83.00606599999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=12151670069203829558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 27899,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kashi speciality chaat",
+     "r": 4,
+     "t": "Found it very rich",
+     "q": "the flavor was insanely good"
+    },
+    {
+     "n": "Dahi puri",
+     "r": 4,
+     "q": "It was basically a shot of flavorful yoghurt and I really loved it."
+    },
+    {
+     "n": "Palak chaat",
+     "r": 3,
+     "q": "Each of these Indian street food chaat provided an explosion of flavor"
+    },
+    {
+     "n": "Gulab jamun",
+     "r": 4,
+     "t": "Given free by the vendor",
+     "q": "It's intensely sweet, but wow is it fantastic."
+    }
+   ],
+   "best": 4,
+   "avg": 3.75
+  },
+  {
+   "id": "ToSJ1Xfw_PE-0",
+   "v": "ToSJ1Xfw_PE",
+   "name": "Brahmins' Coffee Bar",
+   "gname": null,
+   "address": "Pushp Kiran, 19, Ranga Rao Rd, near Shankar Mutt Road, Shankarapura, Bengaluru, Karnataka 560004, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.9538942,
+   "lng": 77.5688858,
+   "maps": "https://maps.app.goo.gl/MXyLtSQguXx84P698",
+   "gmaps": "https://maps.google.com/?cid=13844477373365139812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 23585,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Idli and vada with coconut chutney"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ToSJ1Xfw_PE-1",
+   "v": "ToSJ1Xfw_PE",
+   "name": "Vidyarthi Bhavan",
+   "gname": null,
+   "address": "32, Gandhi Bazaar Main Rd, Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Perhaps the most famous restaurant in Bengaluru",
+   "ts": null,
+   "lat": 12.9450757,
+   "lng": 77.5713896,
+   "maps": "https://maps.app.goo.gl/765rR92cZZev3VUXA",
+   "gmaps": "https://maps.google.com/?cid=17113658687456513756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 58991,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Masala dosa",
+     "r": 5,
+     "t": "Cooked pancake style and fried in ghee until unbelievably crispy",
+     "q": "The masala dosa here is a must eat!"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "ToSJ1Xfw_PE-2",
+   "v": "ToSJ1Xfw_PE",
+   "name": "Gowdara Mudde Mane",
+   "gname": null,
+   "address": "24, 1st Cross, Kanakapura Main Rd, Manjunatha nagar, Raghuvanahalli, Subramanyapura, Bengaluru, Karnataka 560109, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "If you love all things meat, eat at Gowdara Mudde Mane when you’re in Bangalore is a must.",
+   "ts": null,
+   "lat": 12.8829664,
+   "lng": 77.5457053,
+   "maps": "https://maps.app.goo.gl/zxZRdHFifEV2gvjD6",
+   "gmaps": "https://maps.google.com/?cid=1016482216496069942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 3441,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Green masala chops"
+    },
+    {
+     "n": "Meatballs",
+     "t": "Described as the spiciest meatballs"
+    },
+    {
+     "n": "Mutton fry"
+    },
+    {
+     "n": "Shanks"
+    },
+    {
+     "n": "Ragi mudde",
+     "t": "Finger millet dough",
+     "q": "you must try their ragi mudde"
+    }
+   ],
+   "best": 5,
+   "avg": null
+  },
+  {
+   "id": "ToSJ1Xfw_PE-3",
+   "v": "ToSJ1Xfw_PE",
+   "name": "AraLimara Paanipuri",
+   "gname": "Aralimara Panipuri",
+   "address": "Appu Rao Rd, Vinayaka Extension, Kempegowda Nagar, Bengaluru, Karnataka 560018, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.9549927,
+   "lng": 77.5663042,
+   "maps": "https://maps.app.goo.gl/bFcsPKT6CHtn12kh8",
+   "gmaps": "https://maps.google.com/?cid=3308933488421301255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 3831,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Dahi puri"
+    },
+    {
+     "n": "Masala puri"
+    },
+    {
+     "n": "Bhel puri"
+    },
+    {
+     "n": "Pani puri"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ToSJ1Xfw_PE-4",
+   "v": "ToSJ1Xfw_PE",
+   "name": "Namma Filter Coffee",
+   "gname": "Namma Filter Coffee @ Jayanagar",
+   "address": "No. 176/42, Dinakaran Complex, 22nd Cross, near NMKRV College, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "at Namma Filter Coffee, they do it best!",
+   "ts": null,
+   "lat": 12.9328672,
+   "lng": 77.5827814,
+   "maps": "https://maps.app.goo.gl/LELanmHgwPfYEJpk6",
+   "gmaps": "https://maps.google.com/?cid=2774406872018888653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 3112,
+   "gtype": "Cafe",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "South Indian filter coffee",
+     "r": 4,
+     "q": "they do it best!"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "VfNqA2ukNrk-0",
+   "v": "VfNqA2ukNrk",
+   "name": "Noor Mohammadi Hotel",
+   "gname": "Noor Mohammadi Hotel & Restaurant",
+   "address": "Abdul Hakim, Noor Mohammadi Chowk, 181-183, I R Road, Bhendi Bazaar, Mandvi, Mumbai, Maharashtra 400003, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Near Crawford Market",
+   "verdict": "Loved it",
+   "q": "This restaurants was one of the highlights of this day in Mumbai",
+   "ts": null,
+   "lat": 18.9578906,
+   "lng": 72.8322293,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=17312856990499086598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 11754,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Nalli nihari",
+     "r": 4,
+     "t": "Typically buffalo with bone marrow; especially good with tandoori roti",
+     "q": "It was incredibly oily and fatty, but also incredibly delicious."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "VfNqA2ukNrk-1",
+   "v": "VfNqA2ukNrk",
+   "name": "Bombay sandwich stall near Bhendi Bazaar",
+   "gname": "Bombay Sandwich Stall",
+   "address": "78, Badruddin Tayabji Marg, Dhobi Talao, Chhatrapati Shivaji Terminus Area, Fort, Mumbai, Maharashtra 400001, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Bhendi Bazaar",
+   "verdict": "Good",
+   "q": "The sandwich was quite tasty, especially in a large part because of the different chutneys.",
+   "ts": null,
+   "lat": 18.94316,
+   "lng": 72.8309603,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=8672582350115055281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 11,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mumbai (Bombay veg) sandwich",
+     "r": 3,
+     "t": "Tomato, onion, beetroot, cucumber, cheese and chutney, grilled",
+     "q": "The sandwich was quite tasty"
+    }
+   ],
+   "best": 3,
+   "avg": 3.0
+  },
+  {
+   "id": "VfNqA2ukNrk-2",
+   "v": "VfNqA2ukNrk",
+   "name": "Haji Ali Juice Center",
+   "gname": "Haji Ali Juice Centre",
+   "address": "Lala Lajpatrai Marg, Haji Ali junction, Near the entrance to Haji Ali durgah, Dargah Rd, Haji Ali, Cumballa Hill, Mumbai, Maharashtra 400026, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Haji Ali",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 18.9783974,
+   "lng": 72.8111114,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=17247889050895195321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 30068,
+   "gtype": "Dessert Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Juice"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "VfNqA2ukNrk-3",
+   "v": "VfNqA2ukNrk",
+   "name": "Elco Restaurant",
+   "gname": "Elco Veg Restaurant",
+   "address": "46, Hill Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Bandra",
+   "verdict": "Good",
+   "q": "We tried sev puri and dahi puri, both of which were very good",
+   "ts": null,
+   "lat": 19.0558826,
+   "lng": 72.8332005,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=4927814997707227470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 1527,
+   "gtype": "Vegetarian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Sev puri",
+     "r": 3,
+     "q": "both of which were very good"
+    },
+    {
+     "n": "Dahi puri",
+     "r": 3,
+     "q": "both of which were very good"
+    }
+   ],
+   "best": 3,
+   "avg": 3.0
+  },
+  {
+   "id": "VfNqA2ukNrk-4",
+   "v": "VfNqA2ukNrk",
+   "name": "Jai Jawan (Khar branch)",
+   "gname": "Jai Jawan",
+   "address": "Linking Rd, opp. National College, Khar, Bandra West, Mumbai, Maharashtra 400050, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Khar",
+   "verdict": "Loved it",
+   "q": "Dinner was amazing, Jai Jawan is a fantastic restaurant.",
+   "ts": null,
+   "lat": 19.0642569,
+   "lng": 72.83467999999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2066196737471839456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 2119,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Prawns fry"
+    },
+    {
+     "n": "Tandoori chicken"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "W8hZkXkh2EA-0",
+   "v": "W8hZkXkh2EA",
+   "name": "Golden Temple langar (Sri Harmandir Sahib Gurdwara)",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "area": "Golden Temple",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "WPbZ8jwS7-w-0",
+   "v": "WPbZ8jwS7-w",
+   "name": "Sita Ram Diwan Chand",
+   "gname": null,
+   "address": "2246, Chuna Mandi, Paharganj, New Delhi",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Chuna Mandi, Paharganj",
+   "verdict": "Highlight",
+   "q": "this was by far the best and tastiest version I had",
+   "ts": null,
+   "lat": 28.642377699999997,
+   "lng": 77.21035499999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=1599496575471505186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 19183,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chole bhature",
+     "r": 5,
+     "p": "30 INR",
+     "t": "Bhature is flat and stuffed with paneer",
+     "q": "It was actually luscious, so creamy and rich that it melted in my mouth"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "WYk5yyHvpvE-0",
+   "v": "WYk5yyHvpvE",
+   "name": "Onakkan Bharathi (Puttu Restaurant)",
+   "gname": "Onakkan Bharathi",
+   "address": "MA Rd, Kannur, Keralam 670001, India",
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "The combination was fantastic, perfect harmony of spice and flavor.",
+   "ts": null,
+   "lat": 11.8708338,
+   "lng": 75.3665717,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=4927659101622880003&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 994,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Puttu with mutton curry, lentils and chickpeas",
+     "r": 4,
+     "p": "286 INR",
+     "t": "Total price for the meal",
+     "q": "The combination was fantastic, perfect harmony of spice and flavor."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "WYk5yyHvpvE-1",
+   "v": "WYk5yyHvpvE",
+   "name": "Kerala crunchy snack shop",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "the chutney blew me away. Unbelievable flavors coming out of that chutney and pickled snacks.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Crunchy snacks with chutney",
+     "r": 4,
+     "p": "10 INR",
+     "t": "Price per bowl",
+     "q": "Unbelievable flavors coming out of that chutney and pickled snacks."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "WYk5yyHvpvE-2",
+   "v": "WYk5yyHvpvE",
+   "name": "Street mussels stall",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "They were superb, as were everything else.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Hot masala mussels",
+     "r": 4,
+     "p": "200 INR",
+     "t": "Fried in hot coconut oil; price for everything",
+     "q": "They were superb"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "WYk5yyHvpvE-3",
+   "v": "WYk5yyHvpvE",
+   "name": "Chili soda stall",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It’s amazing.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chili and coriander soda",
+     "r": 4,
+     "t": "Pickled chillies and coriander in pineapple juice and soda",
+     "q": "It’s amazing."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "XmMoGRI0k2c-0",
+   "v": "XmMoGRI0k2c",
+   "name": "Jama Masjid iftar",
+   "gname": "Jama Masjid",
+   "address": "Old Delhi, Jama Masjid, Chandni Chowk, Delhi, 110006, India",
+   "phone": null,
+   "city": "Chandni Chowk",
+   "state": "Delhi",
+   "area": "Jama Masjid",
+   "verdict": "Loved it",
+   "q": "It was a beautiful moment, sitting together with 30,000 people sharing dates, fruits, samosas, and pakoras.",
+   "ts": null,
+   "lat": 28.650679200000003,
+   "lng": 77.23344209999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=15949276658289057174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 72234,
+   "gtype": "Mosque",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Iftar dates, fruits, samosas and pakoras"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "XmMoGRI0k2c-1",
+   "v": "XmMoGRI0k2c",
+   "name": "Qureshi Kabab Corner",
+   "gname": null,
+   "address": "3943, Kasturba Hospital Marg, Old Delhi, Kalan Mahal, Daryaganj, New Delhi, Delhi, 110006, India",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": "Loved it",
+   "q": "First up for some of the best seekh kebabs at Qureshi Kabab Corner.",
+   "ts": null,
+   "lat": 28.649780699999997,
+   "lng": 77.2349482,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=10096366830381122655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 9827,
+   "gtype": "Kebab Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Seekh kebab",
+     "r": 4,
+     "q": "some of the best seekh kebabs"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "XmMoGRI0k2c-2",
+   "v": "XmMoGRI0k2c",
+   "name": "Karim Hotel",
+   "gname": null,
+   "address": "16, Gali Kababian, Old Delhi, Jama Masjid, Daryaganj, Delhi, 110006, India",
+   "phone": null,
+   "city": "Daryaganj",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 28.6494961,
+   "lng": 77.2337642,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=4430913657428603197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.7,
+   "gcount": 21571,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken burra"
+    },
+    {
+     "n": "Brain curry"
+    },
+    {
+     "n": "Mutton korma"
+    },
+    {
+     "n": "Chicken ishtoo"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "XmMoGRI0k2c-3",
+   "v": "XmMoGRI0k2c",
+   "name": "Aslam Chicken",
+   "gname": null,
+   "address": "972, 973, Ground Floor and First Floor, 985, Bazar Matia Mahal, Jama Masjid, Chandni Chowk, New Delhi, Delhi, 110006, India",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": "Loved it",
+   "q": "For one of the world’s most buttery butter chicken you have to go to Aslam.",
+   "ts": null,
+   "lat": 28.6490877,
+   "lng": 77.23355169999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=11918583928122630778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.2,
+   "gcount": 428,
+   "gtype": "Family Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Butter chicken",
+     "r": 4,
+     "t": "Grilled chicken drenched in yoghurt and cream, masala, submerged in melted butter",
+     "q": "one of the world’s most buttery butter chicken"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "XmMoGRI0k2c-4",
+   "v": "XmMoGRI0k2c",
+   "name": "Haji Mohd. Hussain",
+   "gname": null,
+   "address": "113, Matia Mahal Rd, Bazar Matia Mahal, Jama Masjid, Daryaganj, Delhi, 110006, India",
+   "phone": null,
+   "city": "Daryaganj",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": "Loved it",
+   "q": "This is one of the most legendary places to eat in Old Delhi",
+   "ts": null,
+   "lat": 28.6490146,
+   "lng": 77.2336376,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2187068445288210934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 3229,
+   "gtype": "Chicken Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fried chicken",
+     "r": 4,
+     "t": "Served with tangy chutney",
+     "q": "triple fried to give it insane crispiness"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "XmMoGRI0k2c-5",
+   "v": "XmMoGRI0k2c",
+   "name": "Taufiq Biryani",
+   "gname": null,
+   "address": "SHOP NO. 7, Netaji Subhash Marg, Old Delhi, Daryaganj, New Delhi, Delhi, 110002, India",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": "Good",
+   "q": "It was all about the pickle achar that gave it so much flavor.",
+   "ts": null,
+   "lat": 28.6474889,
+   "lng": 77.2404281,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=589301725353318130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.7,
+   "gcount": 673,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Delhi biryani",
+     "r": 3,
+     "t": "First time trying this style",
+     "q": "It was all about the pickle achar that gave it so much flavor."
+    }
+   ],
+   "best": 3,
+   "avg": 3.0
+  },
+  {
+   "id": "XmMoGRI0k2c-6",
+   "v": "XmMoGRI0k2c",
+   "name": "Meetha samosa vendor in Old Delhi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Meetha samosa",
+     "t": "Sweet samosa filled with mild solids"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "_ExbrQ03Wok-0",
+   "v": "_ExbrQ03Wok",
+   "name": "Tribal community cooking in Ponmudi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Ponmudi",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It was an honor to have this opportunity to meet, hang out, and learn from this Tribal community in Kerala, India.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Cassava steamed in a leaf basket",
+     "r": 5,
+     "t": "Steamed over white-hot rocks with a smoky flavor",
+     "q": "the highlight was the amazingly unique leaf basket steamer"
+    },
+    {
+     "n": "Fish in banana leaf packet",
+     "r": 3,
+     "t": "Seasoned with chilies and tossed into the fire",
+     "q": "That was cool too, and also delicious."
+    }
+   ],
+   "best": 5,
+   "avg": 4.0
+  },
+  {
+   "id": "_xpQkHGyoqs-0",
+   "v": "_xpQkHGyoqs",
+   "name": "Sweets vendor near the Main Ghat",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "area": "Main Ghat lanes",
+   "verdict": "Mixed",
+   "q": "the Indian desserts weren't my favorite as they were so incredibly rich and sweet. However, they were good",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Laddu",
+     "q": "The laddu was very nutty and a little sweet"
+    },
+    {
+     "n": "Lal peda",
+     "q": "It was very creamy and not quite as sweet as the previous."
+    },
+    {
+     "n": "Kalakand",
+     "q": "I thought it was still a little rich"
+    },
+    {
+     "n": "Sandesh"
+    },
+    {
+     "n": "Peda"
+    }
+   ],
+   "best": 2,
+   "avg": null
+  },
+  {
+   "id": "bd5vbzytnTU-0",
+   "v": "bd5vbzytnTU",
+   "name": "Old Original Hotel Vinayaka Mylari",
+   "gname": "Hotel old vinayak mylari dosa & idli - new branch",
+   "address": "69, Nazarbad, Mysuru, Karnataka 570010, India",
+   "phone": null,
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It’s something truly magical.",
+   "ts": null,
+   "lat": 12.3085315,
+   "lng": 76.6656269,
+   "maps": "https://maps.app.goo.gl/73Mks2QgFTGMLSHE9",
+   "gmaps": "https://maps.google.com/?cid=6296067950362797634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.4,
+   "gcount": 50,
+   "gtype": "Breakfast Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mylari dosa",
+     "r": 4,
+     "t": "Thicker, pancake-like, rich from ghee and butter",
+     "q": "It’s something truly magical."
+    },
+    {
+     "n": "Idli",
+     "r": 4,
+     "q": "extremely fluffy and tasty Idli"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "bd5vbzytnTU-1",
+   "v": "bd5vbzytnTU",
+   "name": "Hotel Hanumanthu",
+   "gname": "Hotel Hanumanthu original since 1930",
+   "address": "1720, Akbar Rd, opposite Venus Egg centre, Mandi Mohalla, Mysuru, Karnataka 570001, India",
+   "phone": null,
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It looks simple, but the flavor is unparalleled.",
+   "ts": null,
+   "lat": 12.3180942,
+   "lng": 76.6525734,
+   "maps": "https://maps.app.goo.gl/CHxfQHSGbwr3nTK99",
+   "gmaps": "https://maps.google.com/?cid=16281847512837998022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 12724,
+   "gtype": "Chicken Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mutton pilav",
+     "r": 4,
+     "q": "Their pilav is unbelievably fragrant with herbs and green chilies, ginger and garlic."
+    },
+    {
+     "n": "Brain masala"
+    },
+    {
+     "n": "Mutton chops",
+     "q": "The freshness of the meat stands out."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "bd5vbzytnTU-2",
+   "v": "bd5vbzytnTU",
+   "name": "Guru Sweet Mart",
+   "gname": null,
+   "address": "Shop No: 1, Devaraja Market Building, Near K.R. Circle, Sayyaji Rao Rd, Devaraja Mohalla, Shivarampet, Mysuru, Karnataka 570001, India",
+   "phone": null,
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.3099037,
+   "lng": 76.6525953,
+   "maps": "https://maps.app.goo.gl/ujwxXfnbsA4ujSQW8",
+   "gmaps": "https://maps.google.com/?cid=1294437022875626425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 15404,
+   "gtype": "Candy Store",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mysore Pak"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "bd5vbzytnTU-3",
+   "v": "bd5vbzytnTU",
+   "name": "ಉಸ್ಮಾನ್ ಡ್ರೈ ಗೋಬಿ",
+   "gname": null,
+   "address": "Ward No, 36, Krishna Vilas Rd, Devaraja Mohalla, Chamrajpura, Mysuru, Karnataka 570004, India",
+   "phone": null,
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Cauliflower is turned into something truly magical and spectacular at Usman Dry Gobi.",
+   "ts": null,
+   "lat": 12.3076851,
+   "lng": 76.6479414,
+   "maps": "https://maps.app.goo.gl/HjprgEzcZ5P23jyU8",
+   "gmaps": "https://maps.google.com/?cid=12842091136785999101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.8,
+   "gcount": 4256,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Dry gobi",
+     "r": 4,
+     "t": "Chickpea flour and masala coating, with chutney",
+     "q": "something truly magical and spectacular"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "bd5vbzytnTU-4",
+   "v": "bd5vbzytnTU",
+   "name": "Annapoorneshwari Fast Food",
+   "gname": null,
+   "address": "338, NS Road, Subbarayanakere, Chamrajpura, Mysuru, Karnataka 570004, India",
+   "phone": null,
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.307706,
+   "lng": 76.6477932,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=13003294021073817667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 57,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Tomato bath",
+     "t": "Similar to a tomato rice pilav"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "bd5vbzytnTU-5",
+   "v": "bd5vbzytnTU",
+   "name": "Masala puri and badam shake stop in Mysore",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Masala puri"
+    },
+    {
+     "n": "Badam shake",
+     "t": "Sweet"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ciW1ppBdkRc-0",
+   "v": "ciW1ppBdkRc",
+   "name": "Lakshmi Nivas KT Hotel",
+   "gname": null,
+   "address": "G1201, Bengaluru - Mangaluru Hwy, Balthila, Karnataka 574222, India",
+   "phone": null,
+   "city": "Balthila",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "This place is legendary and highly recommended when you’re in Mangalore.",
+   "ts": null,
+   "lat": 12.8456538,
+   "lng": 75.0700498,
+   "maps": "https://maps.app.goo.gl/3uSRd44Y1yahgTQ69",
+   "gmaps": "https://maps.google.com/?cid=2930702270305264381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 4841,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "KT (Kalladka Tea)",
+     "t": "Milk and tea separate in the cup"
+    },
+    {
+     "n": "Mangalore bun",
+     "t": "Fried bun sweetened with ripe banana"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "ciW1ppBdkRc-1",
+   "v": "ciW1ppBdkRc",
+   "name": "Sitharam Chat Charmuri Corner",
+   "gname": null,
+   "address": "VRCV+RW7, St Aloysius College Rd, Hampankatta, Mangaluru, Karnataka 575001, India",
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Good",
+   "q": "this is a perfect place to try it",
+   "ts": null,
+   "lat": 12.8720297,
+   "lng": 74.84484,
+   "maps": "https://maps.app.goo.gl/VrvGRHcF3JxqJH1h8",
+   "gmaps": "https://maps.google.com/?cid=2155592322273789231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 49,
+   "gtype": "Snack Bar",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Charmuri",
+     "t": "Rice puffs, egg, mango and masala"
+    }
+   ],
+   "best": 3,
+   "avg": null
+  },
+  {
+   "id": "ciW1ppBdkRc-2",
+   "v": "ciW1ppBdkRc",
+   "name": "Pabba’s Ice Cream",
+   "gname": "PABBA'S",
+   "address": "Lalbagh, Mangaluru, Karnataka 575003, India",
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "the best thing was their paan ice cream, which tasted exactly like a paan",
+   "ts": null,
+   "lat": 12.8864517,
+   "lng": 74.8383582,
+   "maps": "https://maps.app.goo.gl/BYtxC8UnobE7AdXD8",
+   "gmaps": "https://maps.google.com/?cid=17279640627242695455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.6,
+   "gcount": 46526,
+   "gtype": "Ice Cream Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Paan ice cream",
+     "r": 4,
+     "q": "the best thing was their paan ice cream"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "ciW1ppBdkRc-3",
+   "v": "ciW1ppBdkRc",
+   "name": "Mirchi bajji stall at KSRTC Bus Stand",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": "KSRTC Bus Stand",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mirchi bajji",
+     "t": "Fried green peppers"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ciW1ppBdkRc-4",
+   "v": "ciW1ppBdkRc",
+   "name": "Shetty Lunch Home",
+   "gname": "SHETTY LUNCH HOME(R) ESTD. 1957",
+   "address": "Don Bosco Hall Cross Rd, Hampankatta, Mangaluru, Karnataka 575001, India",
+   "phone": null,
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "Shetty Lunch Home is a legendary restaurant and a place you have to eat when you’re in Mangalore, India.",
+   "ts": null,
+   "lat": 12.8705402,
+   "lng": 74.8475009,
+   "maps": "https://maps.app.goo.gl/nNGbskPGVnf66CDw8",
+   "gmaps": "https://maps.google.com/?cid=10700507870463190476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 10414,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken ghee roast with neer dosa",
+     "r": 4,
+     "q": "The combination was unbelievably delicious."
+    },
+    {
+     "n": "Chicken kori roti",
+     "t": "Roti is crispy before it is mixed with the gravy"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "f0TqulqxLF4-0",
+   "v": "f0TqulqxLF4",
+   "name": "Amma Hotel",
+   "gname": null,
+   "address": "Puthiyara Rd, Puthiyara, Kozhikode, Keralam 673004, India",
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "One of the best meals I ate in Kerala.",
+   "ts": null,
+   "lat": 11.257223,
+   "lng": 75.792648,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2930849677932234526&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 3583,
+   "gtype": "Seafood Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fish fry (king fish and pomfret) with South Indian meal",
+     "r": 5,
+     "p": "1,500 INR",
+     "t": "Total price for 6 people; meal served on a banana leaf with rice and curry",
+     "q": "the most amazing fish fry I’ve ever had"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "f0TqulqxLF4-1",
+   "v": "f0TqulqxLF4",
+   "name": "Zain’s Hotel",
+   "gname": "Zain's Hotel",
+   "address": "Convent Cross Road Behind Fire Station, 7Q3F+RG6, Mananchira, Kozhikode, Keralam 673032, India",
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 11.254534099999999,
+   "lng": 75.7737528,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=6149214081548568099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "CLOSED_TEMPORARILY",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 2364,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Afternoon snacks and tea"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "f0TqulqxLF4-2",
+   "v": "f0TqulqxLF4",
+   "name": "Soy protein street vendor",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It was insanely delicious.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Soy protein",
+     "r": 4,
+     "p": "50 INR",
+     "t": "Price per bag; chunks with spices and curry leaves",
+     "q": "It was insanely delicious."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "f0TqulqxLF4-3",
+   "v": "f0TqulqxLF4",
+   "name": "Fruit snack stall at Calicut beach",
+   "gname": "Calicut Beach",
+   "address": "7Q49+RJ2, Vellayil, Kozhikode, Keralam 673032, India",
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": "Calicut beach",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 11.2570135,
+   "lng": 75.7690023,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=16500535710507074274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 2715,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fruit with chutney",
+     "p": "5 INR",
+     "t": "Price per piece"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "f0TqulqxLF4-4",
+   "v": "f0TqulqxLF4",
+   "name": "Shave ice stall at Calicut beach",
+   "gname": "Calicut Beach",
+   "address": "7Q49+RJ2, Vellayil, Kozhikode, Keralam 673032, India",
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": "Calicut beach",
+   "verdict": "Loved it",
+   "q": "the best Indian street food of the night was the shave ice",
+   "ts": null,
+   "lat": 11.2570135,
+   "lng": 75.7690023,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=16500535710507074274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 2715,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Shave ice",
+     "r": 4,
+     "p": "20 INR",
+     "t": "Price per cup; pickled beets, cucumbers and spicy chilies",
+     "q": "the best Indian street food of the night was the shave ice"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "f0TqulqxLF4-5",
+   "v": "f0TqulqxLF4",
+   "name": "Fried snack stall in Kozhikode",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kerala fried street food snacks",
+     "p": "200 INR",
+     "t": "Price for everything"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "f9JcWOQQt7U-0",
+   "v": "f9JcWOQQt7U",
+   "name": "Pehalwan Kulcha",
+   "gname": null,
+   "address": "Lakshmanser Rd, inside Chatiwind Gate Roundabout, near Isckon Temple, Nimak Mandi, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "phone": null,
+   "city": "Amritsar Cantt",
+   "state": "Punjab",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Amritsari Kulcha, a stuffed bread baked in a tandoor and brushed with ghee, it’s unbelievable.",
+   "ts": null,
+   "lat": 31.614386,
+   "lng": 74.8761828,
+   "maps": "https://maps.app.goo.gl/jmYu27ACMKpU4F7NA",
+   "gmaps": "https://maps.google.com/?cid=13611943539514663368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 3707,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Amritsari kulcha",
+     "r": 4,
+     "q": "it’s unbelievable"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "f9JcWOQQt7U-1",
+   "v": "f9JcWOQQt7U",
+   "name": "Gurdass Ram Jalebian Wala",
+   "gname": null,
+   "address": "Near Golden Temple, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "phone": null,
+   "city": "Amritsar Cantt",
+   "state": "Punjab",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 31.6222544,
+   "lng": 74.8782088,
+   "maps": "https://maps.app.goo.gl/1qj1uuxdeGjuSQxUA",
+   "gmaps": "https://maps.google.com/?cid=13351889369404561384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 2815,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Jalebi"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "f9JcWOQQt7U-2",
+   "v": "f9JcWOQQt7U",
+   "name": "Kesar Da Dhaba",
+   "gname": null,
+   "address": "Chowk Passian, gali rajpura, near Telephone Exchange, Shastri Market, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "phone": null,
+   "city": "Amritsar Cantt",
+   "state": "Punjab",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "absolutely a must eat when you’re in Amritsar, India",
+   "ts": null,
+   "lat": 31.6242351,
+   "lng": 74.8729981,
+   "maps": "https://maps.app.goo.gl/GD6fy4D3KQgx7WoJ6",
+   "gmaps": "https://maps.google.com/?cid=18221123774105406998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 27700,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Urad dal"
+    },
+    {
+     "n": "Palak paneer"
+    },
+    {
+     "n": "Channa masala"
+    },
+    {
+     "n": "Aloo paratha"
+    },
+    {
+     "n": "Missi roti"
+    }
+   ],
+   "best": 5,
+   "avg": null
+  },
+  {
+   "id": "f9JcWOQQt7U-3",
+   "v": "f9JcWOQQt7U",
+   "name": "Tara Chand Paneer Bhurji Wala",
+   "gname": "Tara Chand Paneer Bhurji",
+   "address": "JVGF+3X8, Telephone Exchange, Katra Jaimal Singh, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006, India",
+   "phone": null,
+   "city": "Amritsar Cantt",
+   "state": "Punjab",
+   "area": null,
+   "verdict": "Good",
+   "q": "This was a great street food spot for Paneer Bhurji.",
+   "ts": null,
+   "lat": 31.625160500000003,
+   "lng": 74.8749607,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=8974671145323230026&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.8,
+   "gcount": 9,
+   "gtype": "Point of interest",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Paneer bhurji"
+    }
+   ],
+   "best": 3,
+   "avg": null
+  },
+  {
+   "id": "f9JcWOQQt7U-4",
+   "v": "f9JcWOQQt7U",
+   "name": "Chache Da Dhaba",
+   "gname": null,
+   "address": "T12/290, Near DAV School, Hathi Gate, Katra Ahluwalia, Amritsar, Punjab 143006, India",
+   "phone": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 31.6276613,
+   "lng": 74.8708844,
+   "maps": "https://maps.app.goo.gl/4Xic6W5JNJavz2Au7",
+   "gmaps": "https://maps.google.com/?cid=2354199500840781472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 53,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Goat feet (Kharore Makhani)"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "f9JcWOQQt7U-5",
+   "v": "f9JcWOQQt7U",
+   "name": "Giani Tea Stall",
+   "gname": null,
+   "address": "JVMG+R5V, Cooper Rd, near Giani Tea Stall, opposite Inderpuri Foods, Crystal Chowk, Near, INA Colony, Amritsar, Punjab 143001, India",
+   "phone": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "one of India’s best tea stalls",
+   "ts": null,
+   "lat": 31.634624,
+   "lng": 74.875427,
+   "maps": "https://maps.app.goo.gl/4UK1CXb8nQ1a2WMU6",
+   "gmaps": "https://maps.google.com/?cid=7407940633771290077&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 5020,
+   "gtype": "Tea House",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Tea"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "f9JcWOQQt7U-6",
+   "v": "f9JcWOQQt7U",
+   "name": "Beera Chicken House",
+   "gname": null,
+   "address": "Shop - 100, Majitha Rd, opposite Bhandari hospital, Bhawani Nagar, Amritsar, Punjab 143001, India",
+   "phone": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Their roast chicken was eaten by Anthony Bourdain, and it’s as tasty as it’s always been.",
+   "ts": null,
+   "lat": 31.6422487,
+   "lng": 74.8840353,
+   "maps": "https://maps.app.goo.gl/sL1La5gacnsD4FNq7",
+   "gmaps": "https://maps.google.com/?cid=12187579910785865372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 4024,
+   "gtype": "Chicken Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Roast chicken",
+     "r": 4,
+     "q": "it’s as tasty as it’s always been"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "f9JcWOQQt7U-7",
+   "v": "f9JcWOQQt7U",
+   "name": "Makhan Fish and Chicken Corner",
+   "gname": "Makhan Fish and Chicken Corner Amritsar SINCE 1962 - Best Restaurant In Amritsar",
+   "address": "Makhan Chowk, 21A, Majitha Rd, near Madaan Hospital, Sehaj Avenue, Amritsar, Punjab 143001, India",
+   "phone": null,
+   "city": "Amritsar",
+   "state": "Punjab",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 31.6434611,
+   "lng": 74.8844794,
+   "maps": "https://maps.app.goo.gl/JvULGZw2tkeWt4vG6",
+   "gmaps": "https://maps.google.com/?cid=1529888148242112914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 13954,
+   "gtype": "Family Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mutton tikka"
+    },
+    {
+     "n": "Tandoori chicken"
+    },
+    {
+     "n": "Butter chicken"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "fP6JsyVXtRY-0",
+   "v": "fP6JsyVXtRY",
+   "name": "Kerala snack stop in Kochi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vada, fried eggs and samosas with tea",
+     "p": "152 INR",
+     "t": "Total price for 5 people"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "fP6JsyVXtRY-1",
+   "v": "fP6JsyVXtRY",
+   "name": "Goli soda shop in Kochi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Amazing place to see and drink sodas in Kochi, Kerala, India.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Goli (marble) soda with lime, salt and sugar syrup",
+     "p": "20 INR",
+     "t": "About price per soda"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "fP6JsyVXtRY-2",
+   "v": "fP6JsyVXtRY",
+   "name": "Sundarams Dosa",
+   "gname": "Sundaram Fast Food",
+   "address": "X7HH+MG6, Market Rd, Cloth Bazar, Marine Drive, Ernakulam, Kochi, Keralam 682035, India",
+   "phone": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "One of the best dosas I’ve ever had in my life as well, so incredibly good!",
+   "ts": null,
+   "lat": 9.979158499999999,
+   "lng": 76.27876359999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2549064078180879756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 152,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "13 quail egg dosa",
+     "r": 5,
+     "q": "One of the best dosas I’ve ever had in my life as well, so incredibly good!"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "fP6JsyVXtRY-3",
+   "v": "fP6JsyVXtRY",
+   "name": "Drink magicians stall in Kochi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Easily some of the best bartenders in the world",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chili and juice drink",
+     "p": "50 INR",
+     "t": "About price per drink"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "fP6JsyVXtRY-4",
+   "v": "fP6JsyVXtRY",
+   "name": "Hot banana chips stall in Kochi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kochi",
+   "state": "Kerala",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Fresh fried Kerala banana chips"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "hiLUdLa7_3g-0",
+   "v": "hiLUdLa7_3g",
+   "name": "Relax He Relax",
+   "gname": "Relax He Relax Restaurant",
+   "address": "21/110B, Opp . Hotel Taj Khema, Of Taj Mahal, Eastern Gate, Paktola, Tajganj, Agra, Uttar Pradesh 282001, India",
+   "phone": null,
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "The Muglai northern Indian food was quite excellent!",
+   "ts": null,
+   "lat": 27.1704312,
+   "lng": 78.04644859999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=15969905604545917361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "CLOSED_PERMANENTLY",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 196,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "lNxAR_M1UUA-0",
+   "v": "lNxAR_M1UUA",
+   "name": "Bhelpuri stall at Juhu Beach",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Juhu Beach",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Bhelpuri"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "lz06lrFWgmQ-0",
+   "v": "lz06lrFWgmQ",
+   "name": "Raheem's Kulcha Nahari",
+   "gname": null,
+   "address": "Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Akbari Gate, Chowk",
+   "verdict": "Loved it",
+   "q": "one of the world's great breakfasts: kulcha nihari, slow-cooked mutton with the softest bread in India",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Raheem's+Kulcha+Nahari+Akbari+Gate+Chowk+Lucknow",
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kulcha nihari",
+     "r": 4,
+     "q": "one of the world's great breakfasts: kulcha nihari, slow-cooked mutton with the softest bread in India"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "lz06lrFWgmQ-1",
+   "v": "lz06lrFWgmQ",
+   "name": "Ali Hussain Sheermal",
+   "gname": null,
+   "address": "Sheermal Wali Gali, behind Nakhas Police Chowki, Nakhas, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Sheermal Wali Gali, Nakhas",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.859027599999997,
+   "lng": 80.90529959999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ali+Hussain+Sheermal+Nakhas+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=707328730584415069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.8,
+   "gcount": 28,
+   "gtype": "Wholesaler",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Sheermal",
+     "t": "Saffron and milk flatbread baked by the same family for about 200 years"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "lz06lrFWgmQ-2",
+   "v": "lz06lrFWgmQ",
+   "name": "Kareem Kababi",
+   "gname": null,
+   "address": "Masjid Khawas, Maulviganj, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Aminabad",
+   "verdict": "Loved it",
+   "q": "melt-in-your-mouth galouti kebabs",
+   "ts": null,
+   "lat": 26.849482,
+   "lng": 80.92201469999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Kareem+Kababi+Aminabad+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=5181743186062937025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 2861,
+   "gtype": "Kebab Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Galouti kebab",
+     "r": 4,
+     "q": "melt-in-your-mouth galouti kebabs"
+    },
+    {
+     "n": "Kebab burger"
+    },
+    {
+     "n": "Boti kebab paratha roll"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "lz06lrFWgmQ-3",
+   "v": "lz06lrFWgmQ",
+   "name": "Lalla Biryani",
+   "gname": null,
+   "address": "Chowk Chaupatiyan Chauraha, Baradari Road, Chaupatiyan, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.865031799999997,
+   "lng": 80.9004562,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Lalla+Biryani+Chaupatiyan+Chowk+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=13986500777227307901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 4350,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Lucknowi mutton biryani",
+     "t": "Sells out within a few hours every day"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "lz06lrFWgmQ-4",
+   "v": "lz06lrFWgmQ",
+   "name": "Dastarkhwan",
+   "gname": "The Mughal's Dastarkhwan",
+   "address": "20 Wala Qadar Road, Kaiserbagh, Lucknow, Uttar Pradesh 226001, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Kaiserbagh",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.847925399999998,
+   "lng": 80.9396005,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Dastarkhwan+Wala+Qadar+Road+Kaiserbagh+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=4426558394339315122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 11247,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken masala",
+     "r": 4,
+     "t": "Cooked on a giant tawa",
+     "q": "the chicken masala I’d been dreaming about all day"
+    },
+    {
+     "n": "Shami kebab"
+    },
+    {
+     "n": "Mutton rogan josh"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "oFdHXA7Fs5g-0",
+   "v": "oFdHXA7Fs5g",
+   "name": "Hira Lal Chaat Wala",
+   "gname": "Hira Lal Chat Corner",
+   "address": "Shop No 3636 Gali Lohe Wali, Hira lal Chat wale, Chat, Goode Wali Gali, Old Delhi, Chawri Bazar, Chandni Chowk, Delhi, 110006, India",
+   "phone": null,
+   "city": "Chandni Chowk",
+   "state": "Delhi",
+   "area": "Chawri Bazar, Old Delhi",
+   "verdict": "Highlight",
+   "q": "Kulle fruit chaat was easily one of the most amazing Delhi street food snacks that I ate during my entire visit to the city.",
+   "ts": null,
+   "lat": 28.6498907,
+   "lng": 77.2287751,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2172308936810493494&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.8,
+   "gcount": 502,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kulle chaat (fruit chaat)",
+     "r": 5,
+     "t": "Tomato, cucumber, mandarin orange and potato cups; the tomato and mandarin were particularly delicious",
+     "q": "Kulle fruit chaat was easily one of the most amazing Delhi street food snacks that I ate during my entire visit to the city."
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "ooaSwLG4jx8-0",
+   "v": "ooaSwLG4jx8",
+   "name": "Sharma Chai",
+   "gname": null,
+   "address": "Near Old LDA Office, Kaiserbagh Officers Colony, Lalbagh, Lucknow, Uttar Pradesh 226001, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Lalbagh",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.848649299999998,
+   "lng": 80.93635859999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sharma+Chai+Lalbagh+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=6907668961660144866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 2033,
+   "gtype": "Tea Store",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kulhad chai"
+    },
+    {
+     "n": "Bun makkhan"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-1",
+   "v": "ooaSwLG4jx8",
+   "name": "Mubeen's",
+   "gname": null,
+   "address": "334/37, Hakim Abdul Aziz Road, opposite Ek Minara Masjid, Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Akbari Gate, Chowk",
+   "verdict": "Loved it",
+   "q": "a breakfast of champions at Mubeen’s near Akbari Gate: mutton nihari and mutton korma",
+   "ts": null,
+   "lat": 26.859583399999998,
+   "lng": 80.9062154,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mubeen's+Akbari+Gate+Chowk+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=12584569693177724661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 6911,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mutton nihari"
+    },
+    {
+     "n": "Mutton korma"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-2",
+   "v": "ooaSwLG4jx8",
+   "name": "Idrees ki Biryani",
+   "gname": "Idrees Biryani",
+   "address": "Opposite Pata Nala, Jauhari Mohalla, Raja Bazar, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Raja Bazar, Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.862894899999997,
+   "lng": 80.91015999999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Idrees+Biryani+Raja+Bazar+Chowk+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=11777321186609594375&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 10446,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Lucknowi mutton biryani",
+     "t": "Cooked in a deg; pots open at noon and sell out daily"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-3",
+   "v": "ooaSwLG4jx8",
+   "name": "Royal Cafe",
+   "gname": null,
+   "address": "9/7, Shahnajaf Road, opposite Sahara Ganj Mall, Hazratganj, Lucknow, Uttar Pradesh 226001, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Hazratganj",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.856318299999998,
+   "lng": 80.94548759999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Royal+Cafe+Shahnajaf+Road+Hazratganj+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=3204111648046398715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 4585,
+   "gtype": "Cafe",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Basket chaat (tokri chaat)"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-4",
+   "v": "ooaSwLG4jx8",
+   "name": "Mughal Kakori Kabab",
+   "gname": "مغل کاکوری کباب Mughal Kakori Kabab",
+   "address": "Chawal Wali Gali, Akbari Gate, Nakhas, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Akbari Gate, Chowk",
+   "verdict": "Loved it",
+   "q": "Lucknow’s melt-in-your-mouth street kebabs",
+   "ts": null,
+   "lat": 26.8595211,
+   "lng": 80.90569810000001,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mughal+Kakori+Kabab+Akbari+Gate+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=5670891216613131919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 77,
+   "gtype": "Kebab Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kakori kebab"
+    },
+    {
+     "n": "Dora kebab"
+    },
+    {
+     "n": "Zafrani kebab"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-5",
+   "v": "ooaSwLG4jx8",
+   "name": "Azhar Paan",
+   "gname": null,
+   "address": "Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Akbari Gate, Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Azhar+Bhai+Paan+Akbari+Gate+Lucknow",
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "One-bite paan",
+     "t": "Three generations at the same shop"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-6",
+   "v": "ooaSwLG4jx8",
+   "name": "Chaap Wale",
+   "gname": "Chap Wale",
+   "address": "Shop 11A, Kasturba Market, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Kasturba Market, Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.866215,
+   "lng": 80.9094934,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Chaap+Wale+Kasturba+Market+Chowk+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=8290888511329609450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 2.4,
+   "gcount": 29,
+   "gtype": "Grocery Store",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vegetarian galouti kebab"
+    },
+    {
+     "n": "Veg shami kebab"
+    },
+    {
+     "n": "Soya chaap"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ooaSwLG4jx8-7",
+   "v": "ooaSwLG4jx8",
+   "name": "Sabir Kashmiri Tea",
+   "gname": "Sabir Kashmiri Tea (Akbari Gate)",
+   "address": "299/5, Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Akbari Gate, Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.8598148,
+   "lng": 80.90586379999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sabir+Kashmiri+Tea+Akbari+Gate+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=6696411453569182079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.6,
+   "gcount": 5,
+   "gtype": "Snack Bar",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kashmiri chai (pink noon chai)",
+     "t": "Salty and pink"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ozQdxlYNnH8-0",
+   "v": "ozQdxlYNnH8",
+   "name": "Kerala Traditional Restaurant",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "I loved this restaurant, the owner, and the delicious spices and flavors.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Country chicken curry",
+     "r": 4,
+     "p": "790 INR ($11.01) total for 6 people",
+     "t": "Made in a huge pan",
+     "q": "The flavor was unbelievably tasty."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "ozQdxlYNnH8-1",
+   "v": "ozQdxlYNnH8",
+   "name": "Meat curry and dosa stop",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Mutton curry and dosa",
+     "p": "720 INR ($10.04) total for everything"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "ozQdxlYNnH8-2",
+   "v": "ozQdxlYNnH8",
+   "name": "Irani Fast Food and Catering",
+   "gname": "Irani Fast Food Peyad",
+   "address": "Peyad, Keralam 695573, India",
+   "phone": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Irani Fast Food and Catering is an amazing street food van",
+   "ts": null,
+   "lat": 8.5131955,
+   "lng": 77.01578930000001,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=9021547419114798373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 334,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kerala paratha with beef fry or curry",
+     "r": 4,
+     "p": "90 INR ($1.25) per plate",
+     "q": "one of the fluffiest and crunchiest parathas I’ve ever had. The texture was outstanding."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "ozQdxlYNnH8-3",
+   "v": "ozQdxlYNnH8",
+   "name": "Vada stall",
+   "gname": "KUMAR TEA STALL",
+   "address": "Shop No 1, Kumar Tea Stall, Venpalavattom Road, near Yahoo Super Market, Oruvathilkotta, Venpalavattom, Thiruvananthapuram, Keralam 695029, India",
+   "phone": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "area": null,
+   "verdict": "Good",
+   "q": "It was delicious.",
+   "ts": null,
+   "lat": 8.510952,
+   "lng": 76.9052045,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=15026415265550681879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 380,
+   "gtype": "Tea Store",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vadas with chutneys and eggs",
+     "r": 3,
+     "p": "40 INR ($0.55) per plate",
+     "q": "It was delicious."
+    }
+   ],
+   "best": 3,
+   "avg": 3.0
+  },
+  {
+   "id": "ozQdxlYNnH8-4",
+   "v": "ozQdxlYNnH8",
+   "name": "Omelet stall",
+   "gname": "OMLE Hut",
+   "address": "Sastha Nagar Rd, Thirumala, Pangodu, Thiruvananthapuram, Keralam 695006, India",
+   "phone": null,
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 8.5042169,
+   "lng": 76.9716598,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=2062674572194787317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.9,
+   "gcount": 24,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Omelet varieties",
+     "p": "60 INR ($0.83) per omelet"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-0",
+   "v": "pYYUt_dGJR0",
+   "name": "Ratti Lal's",
+   "gname": "Rattilal's",
+   "address": "B-12, Sania Market, Rattilal Chauraha, Shivaji Marg, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Aminabad",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.841815699999998,
+   "lng": 80.92978819999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ratti+Lal's+Aminabad+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=12817754435798206631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 4477,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Khasta kachori with aloo sabzi"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-1",
+   "v": "pYYUt_dGJR0",
+   "name": "Netram Sweets",
+   "gname": "Netram",
+   "address": "Shop 112/11, Shri Ram Road, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Aminabad",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.8459415,
+   "lng": 80.92687529999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Netram+Sweets+Shri+Ram+Road+Aminabad+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=10144487951875040446&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 2578,
+   "gtype": "Candy Store",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vegetarian thali with bhature"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-2",
+   "v": "pYYUt_dGJR0",
+   "name": "Pandit Raja Thandai",
+   "gname": null,
+   "address": "10A, Kasturba Market, Gol Darwaza, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Gol Darwaza, Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Pandit+Raja+Thandai+Gol+Darwaza+Chowk+Lucknow",
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Thandai",
+     "t": "Made the same way since 1936"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-3",
+   "v": "pYYUt_dGJR0",
+   "name": "Ram Asrey",
+   "gname": null,
+   "address": "315/87-88, Banwali Gali, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.8664979,
+   "lng": 80.90639709999999,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ram+Asrey+Banwali+Gali+Chowk+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=13748542936776741883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 1603,
+   "gtype": "Candy Store",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Malai gilori (malai paan)"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-4",
+   "v": "pYYUt_dGJR0",
+   "name": "Shree Lassi Corner & Company",
+   "gname": null,
+   "address": "Shop 5, 311/11/19, Kamla Nehru Marg, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Shree+Lassi+Corner+and+Company+Chowk+Lucknow",
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chole bhature"
+    },
+    {
+     "n": "Lassi"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-5",
+   "v": "pYYUt_dGJR0",
+   "name": "Tunday Kababi",
+   "gname": "Tunday Kababi Chowk टुंडे कबाबी, चौक",
+   "address": "Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Akbari Gate, Chowk",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.860764000000003,
+   "lng": 80.9065054,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Tunday+Kababi+Akbari+Gate+Chowk+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=16030012800824839899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 348,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Galouti kebab"
+    },
+    {
+     "n": "Lucknowi biryani"
+    },
+    {
+     "n": "Mughlai paratha"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-6",
+   "v": "pYYUt_dGJR0",
+   "name": "Prakash ki Mashoor Kulfi",
+   "gname": "Prakash Ki Mashoor Kulfi",
+   "address": "Shop 12, Prakash Kulfi Chauraha, Mohan Market, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Aminabad",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 26.847628999999998,
+   "lng": 80.9272517,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Prakash+Kulfi+Aminabad+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=3888307181583787543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 7106,
+   "gtype": "Ice Cream Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kulfi falooda"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "pYYUt_dGJR0-7",
+   "v": "pYYUt_dGJR0",
+   "name": "Sakhawat Restaurant",
+   "gname": null,
+   "address": "2, behind Oudh Gymkhana Club, Kaiserbagh, Lucknow, Uttar Pradesh 226001, India",
+   "phone": null,
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "area": "Kaiserbagh",
+   "verdict": "Highlight",
+   "q": "one more kebab that might have been my favorite bite of the whole day",
+   "ts": null,
+   "lat": 26.8525258,
+   "lng": 80.9340718,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sakhawat+Restaurant+Kaiserbagh+Lucknow",
+   "gmaps": "https://maps.google.com/?cid=13178512884754258898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 1442,
+   "gtype": "Kebab Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Shami kebab"
+    },
+    {
+     "n": "Kakori kebab"
+    }
+   ],
+   "best": 5,
+   "avg": null
+  },
+  {
+   "id": "qc7iiJE027o-0",
+   "v": "qc7iiJE027o",
+   "name": "Old Fateh Chand ki Kachori",
+   "gname": null,
+   "address": "1, Raj Niwas Marg, near Shree Shree Laxminarayan Trust Gujarat senior secondary school, Ludlow Castle, Civil Lines, Delhi, 110054, India",
+   "phone": null,
+   "city": "Civil Lines",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": "Highlight",
+   "q": "one of the greatest Indian street foods on earth, kachori filled with seasoned chickpeas, tamarind and mint chutney and ginger, wow amazing",
+   "ts": null,
+   "lat": 28.6727244,
+   "lng": 77.224329,
+   "maps": "https://maps.app.goo.gl/jFHspcpsbW2ScDZM7",
+   "gmaps": "https://maps.google.com/?cid=13417814339002633915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 76,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Kachori",
+     "r": 5,
+     "t": "Filled with seasoned chickpeas, with tamarind and mint chutney and ginger",
+     "q": "one of the greatest Indian street foods on earth"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "qc7iiJE027o-1",
+   "v": "qc7iiJE027o",
+   "name": "Ashok And Ashok Meat Dhaba",
+   "gname": null,
+   "address": "5826, 42, Basti Harphool Singh, Ahata Kidara, Sadar Bazar, New Delhi, Delhi, 110006, India",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Sadar Bazar, Old Delhi",
+   "verdict": "Highlight",
+   "q": "probably the best chicken curry I’ve had in my life",
+   "ts": null,
+   "lat": 28.6562762,
+   "lng": 77.2106484,
+   "maps": "https://maps.app.goo.gl/UdTXRYDUnKNuuBh87",
+   "gmaps": "https://maps.google.com/?cid=12227400716303381068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.7,
+   "gcount": 1066,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken curry",
+     "r": 5,
+     "q": "probably the best chicken curry I’ve had in my life"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "qc7iiJE027o-2",
+   "v": "qc7iiJE027o",
+   "name": "Nand Di Hatti",
+   "gname": null,
+   "address": "829, Pan Mandi Old Delhi, Chandni Chowk, Pan Mandi, near Gulati Sports, Narain Market, Sadar Bazar, Delhi, 110006, India",
+   "phone": null,
+   "city": "Sadar Bazar",
+   "state": "Delhi",
+   "area": "Sadar Bazar, Old Delhi",
+   "verdict": "Highlight",
+   "q": "Delhi’s best chole bhature, which is one of the national dishes",
+   "ts": null,
+   "lat": 28.6568796,
+   "lng": 77.2154041,
+   "maps": "https://maps.app.goo.gl/7NsvD277NSuRkp686",
+   "gmaps": "https://maps.google.com/?cid=17286740786881325586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 1971,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chole bhature",
+     "r": 5,
+     "q": "Delhi’s best chole bhature, which is one of the national dishes"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "qc7iiJE027o-3",
+   "v": "qc7iiJE027o",
+   "name": "Shivram's 232",
+   "gname": null,
+   "address": "232, gali toliyewali, Narain Market, Sadar Bazar, Delhi, 110006, India",
+   "phone": null,
+   "city": "Sadar Bazar",
+   "state": "Delhi",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 28.657813,
+   "lng": 77.2150208,
+   "maps": "https://maps.app.goo.gl/JozuxpVWio9QDLxm9",
+   "gmaps": "https://maps.google.com/?cid=16547154234673709322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 34,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Palak paneer"
+    },
+    {
+     "n": "Rajma with rice"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "qc7iiJE027o-4",
+   "v": "qc7iiJE027o",
+   "name": "Kallu Nihari",
+   "gname": null,
+   "address": "180, Chatta Lal Main Rd, behind Delite Cinema, Old Delhi, Chatta lal Miya, Chandni Mahal, Daryaganj, New Delhi, Delhi, 110002, India",
+   "phone": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "area": "Old Delhi",
+   "verdict": "Highlight",
+   "q": "you have to fight to get a plate, and it’s completely worth it",
+   "ts": null,
+   "lat": 28.6421631,
+   "lng": 77.2373418,
+   "maps": "https://maps.app.goo.gl/ji4NoDZ2eV9fi4ue7",
+   "gmaps": "https://maps.google.com/?cid=770568036725654664&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 1416,
+   "gtype": "Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Nihari",
+     "r": 5,
+     "t": "Opens 5:30 pm, sells out in about 30 minutes",
+     "q": "Nihari is one of the world’s greatest meat dishes, a slow cooked stew that melts in your mouth with ginger"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "rvJPQam-NYM-0",
+   "v": "rvJPQam-NYM",
+   "name": "Raja Gobi JP Nagar",
+   "gname": null,
+   "address": "17th Cross Rd, 5th Phase, J P Nagar Phase 5, J. P. Nagar, Bengaluru, Karnataka 560078, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": "JP Nagar",
+   "verdict": "Loved it",
+   "q": "something out of this world tasty",
+   "ts": null,
+   "lat": 12.9055194,
+   "lng": 77.5915737,
+   "maps": "https://maps.app.goo.gl/SeN5WKLCL4vx5VjW6",
+   "gmaps": "https://maps.google.com/?cid=12477937873683611098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 5212,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Gobi Manchurian",
+     "r": 4,
+     "q": "something out of this world tasty"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "rvJPQam-NYM-1",
+   "v": "rvJPQam-NYM",
+   "name": "Madhavan Park Bajji Shop",
+   "gname": null,
+   "address": "WHPP+C2J, 10th Main Rd, Jaya Nagar 1st Block, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": "Madhavan Park",
+   "verdict": "Loved it",
+   "q": "Really delicious and a genius street food snack.",
+   "ts": null,
+   "lat": 12.9360826,
+   "lng": 77.5850297,
+   "maps": "https://maps.app.goo.gl/4MycMXHyWqSqD6De6",
+   "gmaps": "https://maps.google.com/?cid=2891030874803419279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.2,
+   "gcount": 780,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Capsicum bajji",
+     "r": 4,
+     "t": "Whole deep fried bell pepper",
+     "q": "Really delicious and a genius street food snack."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "rvJPQam-NYM-2",
+   "v": "rvJPQam-NYM",
+   "name": "Uncle Egg Rice Corner",
+   "gname": null,
+   "address": "30/8, 22nd Main Rd, near PES Degree College, Mysore Bank Colony, Nagendra Block, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560050, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "humble everyday ingredients, transformed into something spectacular",
+   "ts": null,
+   "lat": 12.9368223,
+   "lng": 77.5599649,
+   "maps": "https://maps.app.goo.gl/NpXWa5aRseQewE1Y8",
+   "gmaps": "https://maps.google.com/?cid=6938268680575901918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.5,
+   "gcount": 4326,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Egg fried rice with hard boiled egg curry",
+     "r": 4,
+     "q": "The cooking skills and knowledge of the spice combinations are incredible."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "rvJPQam-NYM-3",
+   "v": "rvJPQam-NYM",
+   "name": "Jagli Tindi",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "outstanding idli that is steamed in a coconut shell. It’s something you have to try when you visit Bengaluru.",
+   "ts": null,
+   "lat": 12.8919515,
+   "lng": 77.5910547,
+   "maps": "https://maps.app.goo.gl/fyFw4VMcweg7sm6d7",
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Idli steamed in a coconut shell",
+     "r": 5,
+     "q": "outstanding idli that is steamed in a coconut shell"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "rvJPQam-NYM-4",
+   "v": "rvJPQam-NYM",
+   "name": "Shree Vasavi Condiments",
+   "gname": null,
+   "address": "13, Old Market Rd, Vishweshwarapura, Shankarapura, Bengaluru, Karnataka 560004, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": "VV Puram Food Street",
+   "verdict": "Loved it",
+   "q": "It’s unlike any other dosa I’ve ever had, and incredibly tasty!",
+   "ts": null,
+   "lat": 12.9514341,
+   "lng": 77.5774036,
+   "maps": "https://maps.app.goo.gl/dkkkdUugXXbKSDwu5",
+   "gmaps": "https://maps.google.com/?cid=13706312408231400546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 215,
+   "gtype": "Suppliers",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Avarekai dosa",
+     "r": 4,
+     "t": "Made with hyacinth beans, fried in ghee",
+     "q": "It’s unlike any other dosa I’ve ever had, and incredibly tasty!"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "sEUUWhHMsvw-0",
+   "v": "sEUUWhHMsvw",
+   "name": "Kusum Rolls and Kebabs",
+   "gname": "Kusum rolls",
+   "address": "21, Park Street, Kolkata, 700016",
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Park Street",
+   "verdict": "Loved it",
+   "q": "It was even better than I had expected",
+   "ts": null,
+   "lat": 22.553567899999997,
+   "lng": 88.3521382,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=12656182349300856506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.4,
+   "gcount": 36,
+   "gtype": "Snack Bar",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken egg kati roll",
+     "r": 4,
+     "p": "40 INR ($0.75)",
+     "t": "With mustard sauce",
+     "q": "It was even better than I had expected"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "tF-hgUb_XYk-0",
+   "v": "tF-hgUb_XYk",
+   "name": "Restaurant next to Ranka Monastery",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "area": "Ranka Monastery",
+   "verdict": "Loved it",
+   "q": "a restaurant that serves excellent Sikkimese Tibetan food",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Momos",
+     "r": 4,
+     "q": "you'll find great momos"
+    },
+    {
+     "n": "Thukpa",
+     "r": 3,
+     "q": "good bowls of thukpa noodle soup"
+    }
+   ],
+   "best": 4,
+   "avg": 3.5
+  },
+  {
+   "id": "vLSqdRODai0-0",
+   "v": "vLSqdRODai0",
+   "name": "Gomantak Boarding House",
+   "gname": null,
+   "address": "Kasaravadi, Dadar West, Dadar, Mumbai, Maharashtra 400028, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Dadar West",
+   "verdict": "Loved it",
+   "q": "this amazing Mumbai restaurant",
+   "ts": null,
+   "lat": 19.023195599999998,
+   "lng": 72.8423679,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=14453357842886459663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 5631,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Bombay duck fry thali",
+     "r": 5,
+     "p": "710 INR ($10.60) total for the whole meal",
+     "t": "Fried lizardfish with rice, curries and chutneys",
+     "q": "The highlight of the day was the Bombay duck fry and the Mumbai street food vada pav."
+    },
+    {
+     "n": "Pomfret masala",
+     "t": "Side dish"
+    },
+    {
+     "n": "Solkadhi",
+     "t": "Coconut milk and kokum drink, first time trying it"
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "vLSqdRODai0-1",
+   "v": "vLSqdRODai0",
+   "name": "Ashok Vada Pav",
+   "gname": null,
+   "address": "Kashinath Dhuru Marg, Chandrakant Dhuru Wadi, Dadar West, Dadar, Mumbai, Maharashtra 400028, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": null,
+   "verdict": "Highlight",
+   "q": "at Ashok vada pav you’ll find one of the best in Mumbai",
+   "ts": null,
+   "lat": 19.0205108,
+   "lng": 72.8314394,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=3049397241977332340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.1,
+   "gcount": 19026,
+   "gtype": "Point of interest",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vada pav",
+     "r": 5,
+     "p": "20 INR ($0.30)",
+     "t": "A little on the salty side",
+     "q": "It was absolutely sensationally delicious."
+    }
+   ],
+   "best": 5,
+   "avg": 5.0
+  },
+  {
+   "id": "vLSqdRODai0-2",
+   "v": "vLSqdRODai0",
+   "name": "Bagdadi Restaurant",
+   "gname": null,
+   "address": "Inter Continental Hotel, Tulloch Rd, behind The Taj Mahal Palace Hotel, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Colaba",
+   "verdict": "Loved it",
+   "q": "it was incredibly delicious",
+   "ts": null,
+   "lat": 18.9228806,
+   "lng": 72.83239,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=13993423405877495946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4,
+   "gcount": 10403,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken masala fry",
+     "p": "515 INR ($7.70) total for the meal",
+     "t": "Buttery and oily side"
+    },
+    {
+     "n": "Daal"
+    },
+    {
+     "n": "Palak paneer"
+    }
+   ],
+   "best": 4,
+   "avg": null
+  },
+  {
+   "id": "wIhVWo-vkQk-0",
+   "v": "wIhVWo-vkQk",
+   "name": "Davanagere Hot Masala Mandakki Mirchi",
+   "gname": null,
+   "address": "WHG9+JQ4, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.9265066,
+   "lng": 77.5694482,
+   "maps": "https://maps.app.goo.gl/9zFvBQjbTCxwBePV9",
+   "gmaps": "https://maps.google.com/?cid=12230176431292931627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 129,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Girmit Mirchi",
+     "p": "40 Rupees ($0.48 USD)",
+     "t": "Price stated for the stop; fried green chilies specialty"
+    },
+    {
+     "n": "Operation Mirchi",
+     "t": "Fried green chilies specialty"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "wIhVWo-vkQk-1",
+   "v": "wIhVWo-vkQk",
+   "name": "Ravi Bhelpuri",
+   "gname": null,
+   "address": "No. 33, 30th Cross Rd, 7th Block, Jayanagar, Bengaluru, Karnataka 560070, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "some of the best Indian street food chaats I’ve had in a long time",
+   "ts": null,
+   "lat": 12.9285946,
+   "lng": 77.5794234,
+   "maps": "https://maps.app.goo.gl/C7QMqgrQvH8w8k3u7",
+   "gmaps": "https://maps.google.com/?cid=15484849859293492972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.6,
+   "gcount": 65,
+   "gtype": "Fast Food Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Tomato bhel",
+     "r": 4,
+     "p": "60 Rupees ($0.72 USD)",
+     "t": "Price stated for the stop",
+     "q": "The tomato bhel, bhel puri, hesaru bele were all outstanding, bursting with flavor and spicy!"
+    },
+    {
+     "n": "Bhel puri",
+     "r": 4,
+     "q": "The tomato bhel, bhel puri, hesaru bele were all outstanding, bursting with flavor and spicy!"
+    },
+    {
+     "n": "Hesaru bele",
+     "r": 4,
+     "q": "The tomato bhel, bhel puri, hesaru bele were all outstanding, bursting with flavor and spicy!"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "wIhVWo-vkQk-2",
+   "v": "wIhVWo-vkQk",
+   "name": "Bengaluru Cafe",
+   "gname": null,
+   "address": "9th Main Rd, 2nd Block, Jaya Nagar East, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "I tried their amazing vada with coconut chutney",
+   "ts": null,
+   "lat": 12.9392477,
+   "lng": 77.5838674,
+   "maps": "https://maps.app.goo.gl/kwju2jwxB3BNEjNJ7",
+   "gmaps": "https://maps.google.com/?cid=4170076149068907072&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 15307,
+   "gtype": "South Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vada with coconut chutney",
+     "r": 4,
+     "p": "35 Rupees ($0.42)",
+     "q": "I tried their amazing vada with coconut chutney"
+    },
+    {
+     "n": "Idli"
+    },
+    {
+     "n": "Butter masala dosa"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "wIhVWo-vkQk-3",
+   "v": "wIhVWo-vkQk",
+   "name": "Krishna's Cart",
+   "gname": "VEG DOSA CAMP (Krishna Cart)",
+   "address": "456, 9th Main Rd, 2nd Block, Jaya Nagar East, Jayanagar, Bengaluru, Karnataka 560011, India",
+   "phone": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Again, an outstanding dosa and wonderful street food experience.",
+   "ts": null,
+   "lat": 12.9368284,
+   "lng": 77.5841494,
+   "maps": "https://maps.app.goo.gl/iMZ1BNycnLSMC7yUA",
+   "gmaps": "https://maps.google.com/?cid=389842978174678313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 808,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Beetroot dosa",
+     "r": 4,
+     "p": "50 Rupees ($0.62)",
+     "t": "Pink colored dosa",
+     "q": "Again, an outstanding dosa and wonderful street food experience."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "wOKLyMYxscQ-0",
+   "v": "wOKLyMYxscQ",
+   "name": "Chai stall near Chhatrapati Shivaji Terminus (CST)",
+   "gname": "Chai Point - Chhatrapati Shivaji Airport Terminal 2",
+   "address": "Level P6 - Arrivals, Chhatrapati Shivaji Maharaj International Airport Mumbai, Terminal 2, Chhatrapati Shivaji Maharaj Int'l Airport Rd, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "CST",
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 19.097427,
+   "lng": 72.8744701,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=16597501524836813968&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.9,
+   "gcount": 254,
+   "gtype": "Cafe",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chai",
+     "t": "Sweet and creamy"
+    }
+   ],
+   "best": null,
+   "avg": null
+  },
+  {
+   "id": "wOKLyMYxscQ-1",
+   "v": "wOKLyMYxscQ",
+   "name": "Britannia and Co. Restaurant",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "Britannia and Co. is a classic restaurant in Mumbai that serves marvelous Parsi food",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Sali boti",
+     "r": 4,
+     "q": "outstanding dish of cubes of tender mutton in a beautifully flavorful spiced stew"
+    },
+    {
+     "n": "Berry pulav with chicken",
+     "r": 4,
+     "q": "The rice was fluffy and light, and sensational."
+    },
+    {
+     "n": "Mutton dhansak",
+     "r": 3,
+     "q": "which was pretty good"
+    },
+    {
+     "n": "Caramel custard"
+    }
+   ],
+   "best": 4,
+   "avg": 3.67
+  },
+  {
+   "id": "wOKLyMYxscQ-2",
+   "v": "wOKLyMYxscQ",
+   "name": "Badshah stall, Chowpatty Beach",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Girgaum Chowpatty",
+   "verdict": "Loved it",
+   "q": "It was fantastic.",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Pani puri",
+     "r": 4,
+     "q": "It was fantastic."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "wOKLyMYxscQ-3",
+   "v": "wOKLyMYxscQ",
+   "name": "Bademiya",
+   "gname": "Bademiya - Colaba",
+   "address": "Bademiya, Tulloch Rd, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+   "phone": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": null,
+   "verdict": "Good",
+   "q": "All the food I ordered was delicious",
+   "ts": null,
+   "lat": 18.923235899999998,
+   "lng": 72.83252259999999,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=6502316465369245937&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.7,
+   "gcount": 25287,
+   "gtype": "Kebab Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Chicken bhuna roll",
+     "r": 4,
+     "q": "I especially enjoyed the chicken bhuna roll."
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "wUbuhjAPFCw-0",
+   "v": "wUbuhjAPFCw",
+   "name": "Puchka (pani puri) vendor in Kolkata",
+   "gname": null,
+   "address": null,
+   "phone": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": null,
+   "verdict": "Loved it",
+   "q": "It was a culinary sensation like I'd never had before",
+   "ts": null,
+   "lat": null,
+   "lng": null,
+   "maps": null,
+   "gmaps": null,
+   "status": "UNKNOWN",
+   "status_src": null,
+   "grating": null,
+   "gcount": null,
+   "gtype": null,
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Pani puri (puchka)",
+     "r": 4,
+     "t": "Filled with masala potatoes and tamarind water; he ate five",
+     "q": "It was a culinary sensation like I'd never had before"
+    }
+   ],
+   "best": 4,
+   "avg": 4.0
+  },
+  {
+   "id": "xKvVTACWr1w-0",
+   "v": "xKvVTACWr1w",
+   "name": "Santosh Bhojnalaya",
+   "gname": null,
+   "address": "D-377, Station Rd, Near Over Bridge, Kanti Nagar, Sindhi Camp, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302006, India",
+   "phone": null,
+   "city": "Jaipur Nagar Nigam Area",
+   "state": "Rajasthan",
+   "area": "Near the bus station",
+   "verdict": "Loved it",
+   "q": "I highly enjoyed my very first Rjasthani food meal in Jaipur, India!",
+   "ts": null,
+   "lat": 26.922689199999997,
+   "lng": 75.7993619,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=15566625425384014038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 3.4,
+   "gcount": 1105,
+   "gtype": "North Indian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Dal baati thali",
+     "r": 3,
+     "t": "Includes dal, fried baati, chapatis, vegetarian sides and a nutty pastry dessert",
+     "q": "The baati was a little on the dry side, but I did really like it."
+    }
+   ],
+   "best": 3,
+   "avg": 3.0
+  }
+ ],
+ "videos": {
+  "ooaSwLG4jx8": {
+   "t": "India’s Most FOOD-OBSESSED City — Street Food in Lucknow!!",
+   "d": "2026-11-18",
+   "views": 965907,
+   "dur": 2548,
+   "s": "Day 3 of a Lucknow food tour with local guides. Stops include Sharma Chai, Mubeen's, Idrees ki Biryani, Royal Cafe's basket chaat, Mughal Kakori Kabab, Azhar Paan, Chaap Wale and Sabir Kashmiri Tea.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "pYYUt_dGJR0": {
+   "t": "The Kebab You Don’t Need TEETH to Eat!! (Lucknow, India)",
+   "d": "2026-11-11",
+   "views": 1195480,
+   "dur": 2272,
+   "s": "Day 2 of a Lucknow food tour with a local guide, covering breakfasts, thandai, malai gilori, chole bhature, Tunday Kababi's galouti kebab, kulfi falooda and a final kebab stop at Sakhawat.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "lz06lrFWgmQ": {
+   "t": "Indians Kept Telling Me to Eat HERE!! (Lucknow Food Tour)",
+   "d": "2026-11-04",
+   "views": 1810004,
+   "dur": 2025,
+   "s": "Day 1 of a Lucknow food tour covering five stops: kulcha nihari at Raheem's, sheermal, galouti kebabs and kebab burger at Kareem Kababi, Lucknowi biryani at Lalla Biryani, and chicken masala at Dastarkhwan.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "qc7iiJE027o": {
+   "t": "Best Indian Street Food in Old Delhi!! (Sells Out in 30 Minutes)",
+   "d": "2026-05-20",
+   "views": 4000888,
+   "dur": 1659,
+   "s": "Mark Wiens eats his way through Old Delhi with a local food guide. Stops include kachori, chicken curry at a Sadar Bazar dhaba, chole bhature, palak paneer and rajma, and a nihari that sells out in 30 minutes.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "W8hZkXkh2EA": {
+   "t": "Inside the World’s Largest Kitchen in India (100,000 People Per Day!!)",
+   "d": "2026-05-13",
+   "views": 4009302,
+   "dur": 1385,
+   "s": "Mark goes inside the Golden Temple's community kitchen in Amritsar, which serves 100,000 people a day. He then joins the free langar meal.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "f9JcWOQQt7U": {
+   "t": "I Tried India’s 10,000 Calorie Diet!! (Best Punjabi Food in Amritsar)",
+   "d": "2026-05-06",
+   "views": 2635856,
+   "dur": 2308,
+   "s": "Mark eats his way through Amritsar's Punjabi street food in 24 hours with Guriqbal and Anubhav Sapra. Stops include kulchas, jalebi, dhabas, goat feet, tea and roast chicken.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "XmMoGRI0k2c": {
+   "t": "Insane Old Delhi Street Food!! (Best Indian Food Ever)",
+   "d": "2026-03-18",
+   "views": 1539141,
+   "dur": 2357,
+   "s": "During Ramadan Mark has iftar at Jama Masjid in Old Delhi, then eats his way through kebabs, Karim Hotel dishes, butter chicken, fried chicken, biryani and a sweet samosa. The tour was arranged by Anubhav Sapra.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "NER60w9HiuA": {
+   "t": "I Tried the Original Butter Chicken!!",
+   "d": "2025-12-23",
+   "views": 1334289,
+   "dur": 1691,
+   "s": "Mark eats the original butter chicken, invented in Delhi, at Daryaganj. He tries both the original 1947 version and today's butter chicken.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "wIhVWo-vkQk": {
+   "t": "$1 Indian Street Food - CHEAPEST and Best Food in Bengaluru, India!!",
+   "d": "2024-04-16",
+   "views": 1806983,
+   "dur": 1666,
+   "s": "An evening street food tour in Bengaluru where each stop costs under $1. Stops are fried chilies, bhel chaats, vada, idli and dosa at a cafe, and a beetroot dosa cart.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "KpW5MANmX4Y": {
+   "t": "1,000 Kg. BIRYANI JACUZZI - Giant Indian Food!! 🇮🇳 Biryani Tour in Bengaluru, India!",
+   "d": "2024-04-13",
+   "views": 4206483,
+   "dur": 2186,
+   "s": "Mark does a biryani tour around Bengaluru with Kripal, trying three styles. He starts with the early morning Hoskote mutton dum biryani, then Bengaluru Muslim style biryani at Taj Hotel and donne biryani at Shivaji Military Hotel.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "ToSJ1Xfw_PE": {
+   "t": "Best Indian Food - LAMB CHOP PARADISE + Crispiest Dosa!! | Bengaluru, India",
+   "d": "2024-04-09",
+   "views": 3242952,
+   "dur": 2045,
+   "s": "Mark tours legendary Bengaluru eateries with Kripal, from idli-vada breakfast and the crispy dosa at Vidyarthi Bhavan to meat dishes with ragi mudde. The day ends with chaats and filter coffee.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "rvJPQam-NYM": {
+   "t": "Indian Street Food - King of EGG FRIED RICE!! 🇮🇳 Unique Food in Bangalore, India!",
+   "d": "2024-04-06",
+   "views": 8515476,
+   "dur": 2034,
+   "s": "Mark Wiens tours five unusual street food stops in Bengaluru with a local guide, including gobi manchurian, capsicum bajji, egg fried rice with egg curry, coconut-shell idli and avarekai dosa.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "11etedD1TNU": {
+   "t": "Unexpected Indian Food!! 🇮🇳 Pandi Curry in Coorg!",
+   "d": "2024-04-02",
+   "views": 1363767,
+   "dur": 1943,
+   "s": "Mark visits Coorg in Karnataka to eat the Kodava people's signature pandi curry, a pork curry, cooked by Shelly and Subbu. He also has black pepper chicken, jackfruit and a pork fry dinner.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "bd5vbzytnTU": {
+   "t": "Indian Street Food in Mysore!! CRAZY FOOD TOUR in Mysore, India!",
+   "d": "2024-03-30",
+   "views": 3108542,
+   "dur": 2266,
+   "s": "Mark does a Mysore food tour with Ebbin, from the original Mylari dosa and mutton pilav to Mysore Pak, dry gobi and tomato bath. It ends with masala puri and a badam shake.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "ciW1ppBdkRc": {
+   "t": "Extreme BUTTER CHICKEN!! 🇮🇳 Best Indian Food You Have to Try! (Original Ghee Roast)",
+   "d": "2024-03-26",
+   "views": 3180090,
+   "dur": 2098,
+   "s": "Mark tours Mangalore street food and breakfast spots before eating the original ghee roast chicken at Shetty Lunch Home, which invented the dish. The ghee roast comes with neer dosa and chicken kori roti.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "2T5wIxfF89U": {
+   "t": "Back in India!! 🇮🇳 INDIAN SEAFOOD HEAVEN + Ultimate Food Tour in Mangalore!",
+   "d": "2024-03-23",
+   "views": 3392896,
+   "dur": 2038,
+   "s": "Mark does a seafood tour of Mangalore on India's west coast. He eats fish fry at Hotel Narayana, a dozen dishes at Machali Seafood and the famous fish fry at Giri Manja's.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "1b4F4o7pPog": {
+   "t": "1,200 Fried Chickens!! GIANT INDIAN FOOD Wedding for 3,000 People! | Kerala, India!",
+   "d": "2020-02-02",
+   "views": 2753344,
+   "dur": 1644,
+   "s": "Mark attends a wedding reception in Kannur, Kerala, watching a chef and his team cook for over 3,000 guests, including 1,200 chickens and a dozen pots of biryani. He then eats the wedding feast.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "fP6JsyVXtRY": {
+   "t": "13 Quail Eggs Dosa!! Indian Street Food + Goli Soda in Kochi, India!",
+   "d": "2020-01-29",
+   "views": 1966729,
+   "dur": 1640,
+   "s": "On his last day in Kerala, Mark does a street food tour of Kochi with snacks, goli soda, a 13 quail egg dosa at Sundarams Dosa and the city's drink magicians. He ends with fresh banana chips.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "HATKOep2t2g": {
+   "t": "Unique Cassava Beef Ribs!! South Indian Food + Fish Market | Kerala, India!",
+   "d": "2020-01-26",
+   "views": 4011754,
+   "dur": 1479,
+   "s": "Mark is invited to a family friend's home in Kerala, where the family makes a cassava and beef rib biryani and a fish curry from fish bought at the market. They also have a couple of local stews at lunch.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "ozQdxlYNnH8": {
+   "t": "Chicken Curry Jacuzzi!! South Indian STREET FOOD Tour | Thiruvananthapuram, India!",
+   "d": "2020-01-22",
+   "views": 3157851,
+   "dur": 1891,
+   "s": "Mark Wiens eats his way around Thiruvananthapuram, Kerala, from a country chicken curry restaurant to mutton curry and dosa, Kerala paratha from a street van, vadas and omelets.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "_ExbrQ03Wok": {
+   "t": "Rare TRIBAL FOOD in India!! Leaf Basket COOKING! | Kerala, India",
+   "d": "2020-01-19",
+   "views": 1964857,
+   "dur": 1778,
+   "s": "Mark visits an indigenous tribal community in the mountains of Ponmudi, Kerala, and watches them cook cassava in a hot-stone leaf basket steamer. They also cook fish in a banana leaf packet in the fire.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "7ucZFnkjPiI": {
+   "t": "Spicy Indian Food!! TODDY SHOP - Fish Head Curry + Fresh Coconut Toddy in Kerala, India!",
+   "d": "2020-01-15",
+   "views": 3157028,
+   "dur": 1765,
+   "s": "Mark learns about coconut palm toddy in the Kerala backwaters, visiting a toddy tapper by boat. He then eats very spicy food with toddy at Rajapuram Kayal Shop, a toddy shop on its own island.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "N-DN34Zdvo8": {
+   "t": "God’s Own Country!! SOUTH INDIAN SEAFOOD on Houseboat | Backwaters - Kerala, India!",
+   "d": "2020-01-12",
+   "views": 7220178,
+   "dur": 2023,
+   "s": "Mark spends a day and night on a houseboat on the Kerala backwaters near Alappuzha, eating a huge seafood meal cooked by the boat's private chefs. He also has a simple rice porridge dinner and an egg curry breakfast.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "CVLuzxqyyLU": {
+   "t": "Coconut Shell Jet Flame!! INDIAN JUNGLE FOOD in Kozhikode! | Kerala, India!",
+   "d": "2020-01-08",
+   "views": 2599017,
+   "dur": 1433,
+   "s": "Mark eats at a home-style restaurant in the jungle near Kozhikode, Kerala, where Uncle fries rice flour pancakes over a coconut shell fire. The meal of fish fry, fish curry, cassava mash and pancakes is served on a banana leaf.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "f0TqulqxLF4": {
+   "t": "Hot Lava Fish Fry!! Insane Indian Street Food in Kerala | Kozhikode, India!",
+   "d": "2020-01-05",
+   "views": 7523772,
+   "dur": 2014,
+   "s": "Mark eats his way around Kozhikode (Calicut), Kerala, with the fish fry at Amma Hotel as the highlight. He then has afternoon snacks, soy protein, fruit snacks, shave ice and fried snacks by Calicut beach.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "3MuPIZHxF2c": {
+   "t": "Village Food India - UNSEEN INDIAN FOOD + Queen of Chutney in Kerala!!",
+   "d": "2020-01-01",
+   "views": 3088547,
+   "dur": 1627,
+   "s": "Mark spends a day in the Kannur countryside in Kerala making chutneys with the Queen of Chutney. He has a local Kerala lunch at Seashell Haris Beach Home and a whole masala goat prepared Malabar style.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "Hbl-lGJORkw": {
+   "t": "Biryani for 2,000!! | HUGE INDIAN FOOD Celebration - Malabar Coast, Kerala, India!",
+   "d": "2019-12-29",
+   "views": 4235073,
+   "dur": 1889,
+   "s": "Mark attends a housewarming celebration in Kannur, Kerala, watching the biryani cooked for 2,000 or more guests. He eats a chicken parts curry breakfast and the Thalassery (Malabar) biryani.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "WYk5yyHvpvE": {
+   "t": "Indian Street Food in Kerala - SPICY MUSSELS MASALA + Chili Soda!! | Kannur, India!",
+   "d": "2019-12-22",
+   "views": 2990709,
+   "dur": 1436,
+   "s": "Mark tours street food in Kannur on Kerala's Malabar Coast with Ebbin. He has puttu with mutton curry for breakfast, chutney-drenched snacks, fried masala mussels and a chili soda.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "lNxAR_M1UUA": {
+   "t": "Indian Street Food - 10 of the BEST Foods To Eat in Mumbai, India!",
+   "d": "2016-09-17",
+   "views": 2819415,
+   "dur": 857,
+   "s": "Mark Wiens lists 10 street foods to eat in Mumbai, from vada pav and pav bhaji to Bombay duck and dosa. Only the Juhu Beach bhelpuri is tied to a location in the description.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "8ciYEuU2NM4": {
+   "t": "Mumbai Street Food Day - Paneer Tikka Dosa, Pav Bhaji, Bhel Puri, and Sev Puri",
+   "d": "2016-09-14",
+   "views": 5022639,
+   "dur": 1456,
+   "s": "Mark spends his last day in Mumbai eating street food. He has a paneer tikka dosa at Anand Stall, pav bhaji and bhel puri at Juhu Beach, and sev puri at 6th Road Sev Puri before flying to Muscat.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "VfNqA2ukNrk": {
+   "t": "Indian Food in Mumbai - HARDCORE Non-Veg Nalli Nihari and Bombay Street Food Sandwich!",
+   "d": "2016-09-11",
+   "views": 6712517,
+   "dur": 1718,
+   "s": "On day 4 in Mumbai, Mark eats nalli nihari at Noor Mohammadi Hotel near Crawford Market, then a Bombay sandwich, chaat at Elco and dinner at Jai Jawan. He also has a juice at Haji Ali Juice Center.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "vLSqdRODai0": {
+   "t": "Indian Street Food Tour in Mumbai - Bombay Duck Fry and AMAZING Vada Pav!",
+   "d": "2016-09-07",
+   "views": 4477619,
+   "dur": 1508,
+   "s": "Day 3 in Mumbai: Mark Wiens eats Bombay duck fry at Gomantak Boarding House, vada pav at Ashok Vada Pav, and Mughlai dinner at Bagdadi Restaurant. He also visits the Elephanta Caves and a museum.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "wOKLyMYxscQ": {
+   "t": "Mouthwatering Mumbai Food Tour - Parsi Food, Pani Puri, Kebabs, and Attractions in Mumbai, India",
+   "d": "2016-09-04",
+   "views": 3614511,
+   "dur": 1965,
+   "s": "Day 2 in Mumbai: chai near CST, Parsi food at Britannia and Co., pani puri at Chowpatty Beach, and grilled meat at Bademiya, plus a few attractions.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "WPbZ8jwS7-w": {
+   "t": "Chole Bhature (छोले भटूरे) - Mouthwatering Chickpeas and Deep Fried Bread at Sita Ram Diwan Chand",
+   "d": "2013-09-29",
+   "views": 551947,
+   "dur": 228,
+   "s": "Mark eats chole bhature at Sita Ram Diwan Chand in Paharganj, Delhi. He calls it the best version he had in the city.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "_xpQkHGyoqs": {
+   "t": "Indian Desserts in Varanasi (and a Cow Stampede)",
+   "d": "2013-09-22",
+   "views": 222803,
+   "dur": 279,
+   "s": "Mark samples a mixed box of North Indian sweets from a vendor in the lanes near the Main Ghat in Varanasi, while cows nearly stampede past. He finds them good but very rich and sweet.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "xKvVTACWr1w": {
+   "t": "Rajasthani Food - Dal Baati Thali in Jaipur",
+   "d": "2013-08-18",
+   "views": 572518,
+   "dur": 240,
+   "s": "Mark Wiens eats a Rajasthani dal baati thali at Santosh Bhojnalaya, a local restaurant near the bus station in Jaipur.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "5PjBJfT6VN4": {
+   "t": "Paranthe Wali Gali - Delhi's World Famous Fried Bread Street",
+   "d": "2013-07-21",
+   "views": 839754,
+   "dur": 205,
+   "s": "Mark visits Paranthe Wali Gali, the lane of fried bread in Chandni Chowk, Old Delhi. He eats stuffed parathas with chutneys at Babu Ram Paranthe Wale.",
+   "src": null,
+   "rerun": true,
+   "filmed": null,
+   "note": null
+  },
+  "oFdHXA7Fs5g": {
+   "t": "Indian Street Food in Old Delhi - Shockingly Delicious KULLE FRUIT CHAAT!",
+   "d": "2013-07-10",
+   "views": 372161,
+   "dur": 238,
+   "s": "Mark Wiens tries kulle (fruit) chaat at Hira Lal Chaat Wala, a stall near Chawri Bazar in Old Delhi. Fruit and vegetable cups are filled with spices, lime juice, chickpeas and pomegranate seeds.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "FrgsKXJLHhA": {
+   "t": "One of the BEST Restaurants I ate at in New Delhi, India - Bhape Da Hotel",
+   "d": "2013-07-03",
+   "views": 803945,
+   "dur": 240,
+   "s": "Mark eats at Bhape Da Hotel, a small, crowded restaurant near Connaught Place in New Delhi. He has the saag mutton the owner recommends, chicken curry and tandoori rotis.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "hiLUdLa7_3g": {
+   "t": "Mark Wiens Visits the Majestic Taj Mahal ताज महल (and some FOOD)",
+   "d": "2013-06-26",
+   "views": 83552,
+   "dur": 186,
+   "s": "Mark Wiens visits the Taj Mahal in Agra and describes the experience. After the visit he eats Mughlai food at a restaurant near the East Gate.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "REyKzHuoNH8": {
+   "t": "Indian Street Food Chaat at Kashi Chaat Bhandar in Varanasi, India",
+   "d": "2013-06-23",
+   "views": 420442,
+   "dur": 257,
+   "s": "Mark visits Kashi Chaat Bhandar in Varanasi, which opens in the late afternoon, and lets the owner choose his chaats. He tries the Kashi speciality chaat, dahi puri and palak chaat, and is given a free gulab jamun.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "7WjU3U939L8": {
+   "t": "Delicious Indian Street Food Round Roti (Baati Chokha) on a Backlane in Varanasi, India",
+   "d": "2013-06-02",
+   "views": 414106,
+   "dur": 202,
+   "s": "Mark tries baati chokha, small grilled garam masala-filled round rotis, from a street vendor on the burning ghat lane in Varanasi. A funeral procession passes while he eats.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "tF-hgUb_XYk": {
+   "t": "Ranka Monastery and Sikkimese Food near Gangtok, India",
+   "d": "2013-05-29",
+   "views": 40481,
+   "dur": 236,
+   "s": "Mark Wiens visits Ranka Monastery near Gangtok, Sikkim. He then eats Sikkimese Tibetan food at the unnamed restaurant next to it.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "ENbqxmM3on0": {
+   "t": "Tibetan Food in Gangtok, India (Taste of Tibet Restaurant)",
+   "d": "2013-05-26",
+   "views": 245066,
+   "dur": 229,
+   "s": "Mark eats Tibetan food at Taste of Tibet, a third-floor restaurant on MG Marg in Gangtok, Sikkim. He has momos, shapale and thenthuk soup for about $5 in total.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "2ELfMTar4B0": {
+   "t": "Indian Village Food in Nagaland - Fire Roasted Pig Intestines with Grandpa!",
+   "d": "2013-05-12",
+   "views": 828122,
+   "dur": 203,
+   "s": "Mark visits a friend in Nagaland and roasts fresh pig intestines over a fire with the friend's grandfather. He also mentions eating pork with dry bamboo shoots, rice, dal and chili pastes.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "LLeEK2YjC4Y": {
+   "t": "Bengali Food - Incredible Seafood Feast at Bhojohori Manna in Kolkata, India",
+   "d": "2013-05-08",
+   "views": 3192895,
+   "dur": 329,
+   "s": "Mark has a Bengali seafood feast at Bhojohori Manna in Kolkata, with dishes chosen by the staff. He calls it one of his favorite meals in all of India and singles out the crab curry.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "N1ge8MiSnlI": {
+   "t": "Territy Bazar - AMAZING Chinese Indian Street Food Market in Kolkata",
+   "d": "2013-05-05",
+   "views": 730183,
+   "dur": 313,
+   "s": "Mark visits Territy Bazar, an early morning Chinese Indian street food market on Sun Yat Sen street in Kolkata. He eats fish balls and fried pork momos, then a bowl of fish ball soup.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "sEUUWhHMsvw": {
+   "t": "Best Indian Street Food Rolls at Kusum Rolls in Kolkata, India",
+   "d": "2013-04-14",
+   "views": 710426,
+   "dur": 215,
+   "s": "Mark Wiens eats a chicken egg kati roll at Kusum Rolls and Kebabs, a street stall off Park Street in Kolkata.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "wUbuhjAPFCw": {
+   "t": "Pani Puri (Puchka) in Kolkata - One of The BEST Indian Street Food Snacks!",
+   "d": "2013-03-31",
+   "views": 1318029,
+   "dur": 181,
+   "s": "Mark Wiens eats his first pani puri (puchka) from a street vendor in Kolkata, five in a row with tamarind water.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
+  "24Yci74WGfo": {
+   "t": "Kolkata Street Food - AMAZING Indian Vegetarian Meal on Decker's Lane!",
+   "d": "2013-03-27",
+   "views": 2253381,
+   "dur": 208,
+   "s": "Mark eats street food on Deckers Lane (James Hickey Sarani) in Kolkata at lunchtime. He starts with a masala dosa, then has a rice, curry and tandoori roti meal from the busiest stall.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  }
+ }
+}

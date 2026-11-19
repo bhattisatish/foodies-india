@@ -1,0 +1,182 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Bengaluru",
+  "summary": "Max returns to Bengaluru for a full day of eating: benne dosa, mango shake at Hotel Sagar, khara bath, his favourite sugarcane stall, Corner House's Death by Chocolate, Brahmin's Cafe vada, masala puri, gobi manchurian and fried chicken, then ranks the butter biscuit, jaggery biscuit and honey cake he bought at a bakery.",
+  "restaurants": [
+    {
+      "name": "Bakery with butter biscuits and honey cake",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I'm going to give this an 8.6",
+      "t": "48:10",
+      "dishes": [
+        {"name": "Butter biscuit", "price": null, "verdict": "Loved it", "quote": "The OG butter cake takes gold!", "t": "49:49", "notes": "Rated 8.6; whole bakery haul cost 410 rupees."},
+        {"name": "Jaggery biscuit", "price": null, "verdict": "Mixed", "quote": "It's very dry... Perfect with something to drink", "t": "48:43", "notes": "Rated 7.9."},
+        {"name": "Honey cake", "price": null, "verdict": "Good", "quote": "That could go to 8.2!", "t": "49:49", "notes": null}
+      ]
+    },
+    {
+      "name": "Benne dosa stall",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "Reason to come to Bangalore, man! Just eat that!",
+      "t": "08:56",
+      "dishes": [
+        {"name": "Benne masala dosa", "price": "₹70", "verdict": "Highlight", "quote": "This might be my favorite one I've had so far", "t": "07:29", "notes": null}
+      ]
+    },
+    {
+      "name": "Hotel Sagar",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "That is, like, one of the better Mango shakes I've had!",
+      "t": "10:34",
+      "dishes": [
+        {"name": "Mango shake", "price": "₹110", "verdict": "Loved it", "quote": "I think ₹110 is a fair price Just because it's so damn... THICK", "t": "12:00", "notes": "Rated 9.3 out of 10."}
+      ]
+    },
+    {
+      "name": "Tiffin shop (khara bath, open since 1991)",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "That's the BEST part!",
+      "t": "15:04",
+      "dishes": [
+        {"name": "Khara bath", "price": "₹22", "verdict": "Good", "quote": "Yup When the achar hits you like that You know it's good!", "t": "14:36", "notes": "Thought the coconut chutney was a little watered down."},
+        {"name": "Madurr vada", "price": null, "verdict": null, "quote": null, "t": null, "notes": "Offered by the owner along with coffee."}
+      ]
+    },
+    {
+      "name": "Sugarcane juice stall",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "It's my favorite! All of India! Number one",
+      "t": "20:11",
+      "dishes": [
+        {"name": "Sugarcane juice, natural", "price": "₹20", "verdict": "Loved it", "quote": "I love this- I love this sugar cane spot It’s so clean It's cheap They give you good value", "t": "19:27", "notes": null},
+        {"name": "Sugarcane juice with lemon and mint", "price": null, "verdict": "Highlight", "quote": "GO GET THE LEMON MINT! SUGAR CANE!", "t": "23:40", "notes": "He says he may like it more than the natural one."}
+      ]
+    },
+    {
+      "name": "Tokai",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "The best part is this ambiance",
+      "t": "27:41",
+      "dishes": [
+        {"name": "Blueberry cheesecake brioche bun", "price": null, "verdict": "Mixed", "quote": "It's not bad I just have a problem With the definition of it", "t": "27:20", "notes": "Found it too dry to be a brioche, but liked the fluffiness."},
+        {"name": "Iced latte", "price": null, "verdict": null, "quote": null, "t": null, "notes": null}
+      ]
+    },
+    {
+      "name": "Roasted peanut seller",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Not for me",
+      "quote": "It's raw",
+      "t": "30:47",
+      "dishes": [
+        {"name": "Peanuts", "price": "₹50", "verdict": "Not for me", "quote": "It's raw It's frickin’", "t": "30:47", "notes": "Bought a can of raw unroasted peanuts by mistake, thinking they were roasted."}
+      ]
+    },
+    {
+      "name": "Corner House",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "That's as good as anything I've had in America that way...",
+      "t": "33:57",
+      "dishes": [
+        {"name": "Death by Chocolate", "price": "₹271", "verdict": "Loved it", "quote": "That may be one of the better brownies I’ve had", "t": "33:35", "notes": "Price was 230 plus GST."}
+      ]
+    },
+    {
+      "name": "Brahmin's Cafe",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "That had to be top 3! Bangalore",
+      "t": "37:19",
+      "dishes": [
+        {"name": "Vada", "price": null, "verdict": "Highlight", "quote": "That might be the crunchiest crispiest vada I've ever had!", "t": "35:22", "notes": null},
+        {"name": "Khara bath", "price": null, "verdict": "Loved it", "quote": "This one like, melts in your mouth- Holy smokes!", "t": "36:06", "notes": "The cafe has been open about 60 years."}
+      ]
+    },
+    {
+      "name": "Masala puri chaat shop (open since 1953)",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "That’s not bad! Not bad- I need more onion",
+      "t": "39:16",
+      "dishes": [
+        {"name": "Masala puri", "price": "₹50", "verdict": "Good", "quote": "it's all about that masala mixture", "t": "38:52", "notes": null}
+      ]
+    },
+    {
+      "name": "Gobi Manchurian cart",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "This is the street food I've been looking for!",
+      "t": "41:04",
+      "dishes": [
+        {"name": "Gobi Manchurian (half plate)", "price": "₹40", "verdict": "Loved it", "quote": "Actually the more I ate it- I think the more I liked it!", "t": "43:24", "notes": "Made with cabbage rather than cauliflower."}
+      ]
+    },
+    {
+      "name": "Chicken kebab stall",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "the best fried chicken I've had in India",
+      "t": "45:36",
+      "dishes": [
+        {"name": "Chicken kebab", "price": "₹60", "verdict": "Highlight", "quote": "Bro! That is just juicy- Melt in your mouth chicken", "t": "45:13", "notes": null}
+      ]
+    }
+  ]
+}

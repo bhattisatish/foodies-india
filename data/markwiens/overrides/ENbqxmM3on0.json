@@ -1,0 +1,45 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Gangtok",
+ "summary": "Mark eats Tibetan food at Taste of Tibet, a third-floor restaurant on MG Marg in Gangtok, Sikkim. He has momos, shapale and thenthuk soup for about $5 in total.",
+ "restaurants": [
+  {
+   "name": "Taste of Tibet",
+   "area": "MG Marg",
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "my favorite was a Taste of Tibet",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Momo dumplings",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "each dumpling was super flavorful and wonderful",
+     "t": null,
+     "notes": "Total price of the meal about $5"
+    },
+    {
+     "name": "Shapale",
+     "price": null,
+     "verdict": "Good",
+     "quote": "They were delicious, but again, they needed quite a lot of chili sauce",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Thenthuk",
+     "price": null,
+     "verdict": "Mixed",
+     "quote": "The soup wasn't all that flavorful, but it needed to be enhanced with soy sauce and chili sauce",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

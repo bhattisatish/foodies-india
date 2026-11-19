@@ -1,0 +1,92 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kannur",
+ "summary": "Mark tours street food in Kannur on Kerala's Malabar Coast with Ebbin. He has puttu with mutton curry for breakfast, chutney-drenched snacks, fried masala mussels and a chili soda.",
+ "restaurants": [
+  {
+   "name": "Onakkan Bharathi (Puttu Restaurant)",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "The combination was fantastic, perfect harmony of spice and flavor.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Puttu with mutton curry, lentils and chickpeas",
+     "price": "286 INR",
+     "verdict": "Loved it",
+     "quote": "The combination was fantastic, perfect harmony of spice and flavor.",
+     "t": null,
+     "notes": "Total price for the meal"
+    }
+   ]
+  },
+  {
+   "name": "Kerala crunchy snack shop",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "the chutney blew me away. Unbelievable flavors coming out of that chutney and pickled snacks.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Crunchy snacks with chutney",
+     "price": "10 INR",
+     "verdict": "Loved it",
+     "quote": "Unbelievable flavors coming out of that chutney and pickled snacks.",
+     "t": null,
+     "notes": "Price per bowl"
+    }
+   ]
+  },
+  {
+   "name": "Street mussels stall",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "They were superb, as were everything else.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Hot masala mussels",
+     "price": "200 INR",
+     "verdict": "Loved it",
+     "quote": "They were superb",
+     "t": null,
+     "notes": "Fried in hot coconut oil; price for everything"
+    }
+   ]
+  },
+  {
+   "name": "Chili soda stall",
+   "area": null,
+   "city": "Kannur",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It’s amazing.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chili and coriander soda",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It’s amazing.",
+     "t": null,
+     "notes": "Pickled chillies and coriander in pineapple juice and soda"
+    }
+   ]
+  }
+ ]
+}

@@ -1,11 +1,34 @@
-# Food Lovers TV eatery index
+# Food vlog eatery index
 
-A searchable index of every eatery reviewed on the
-[Food Lovers TV](https://www.youtube.com/@FoodLoversTV) YouTube channel: the dishes Kripal
-Amanna rated (out of 10), the prices quoted, the episode write-up, a link to the video, and
-whether the place is still open.
+Searchable, unofficial indexes of the eateries in four YouTube food channels, each entry linked
+to its video, with dishes, prices and whether the place is still open:
 
-Open `site/index.html` in a browser (it is self-contained, data inlined).
+| Channel | Page | Published | Ratings |
+|---|---|---|---|
+| [Food Lovers TV](https://www.youtube.com/@FoodLoversTV) | `site/index.html` | all eateries | Kripal Amanna's scores out of 10 (descriptions) |
+| [Mark Wiens](https://www.youtube.com/@MarkWiens) | `site/markwiens/` | India only | verdict labels quoted from descriptions |
+| [Daily Max](https://www.youtube.com/@dailymax24) | `site/dailymax/` | India only | verdict labels quoted from captions, linked to the second |
+| [Chris Lewis](https://www.youtube.com/@chrismixxlewis) | `site/chrislewis/` | India only | verdict labels quoted from captions |
+
+Data for every country is kept in `data/<channel>/`; only the page is limited to India
+(`site_country` in `scripts/channels.py`). Each page is a single self-contained HTML file.
+
+### Verdict channels
+
+These channels don't score dishes, so each eatery and dish gets a verdict label (Highlight,
+Loved it, Good, Mixed, Not for me) taken from the host's own words, with the quote and the
+timestamp. Steps: `country.json` (where each video was filmed) → `fetch_transcripts.py`
+(English captions for site-country videos) → `extract_queue.py` (reading batches) → a reading
+pass following `docs/extraction.md` writes `data/<channel>/overrides/<id>.json` →
+`verify_quotes.py` (removes any quote not found in the transcript/description, fixes timestamps).
+
+### Reviewing new videos
+
+`refresh.sh` (and the Action's summary page) lists what needs a human or Claude:
+- `data/foodloverstv/review/batch_*.json`: parser unsure → write `data/foodloverstv/overrides/<id>.json`.
+- `data/<channel>/review/unclassified.json`: add each video to `data/<channel>/country.json`.
+- `data/<channel>/review/extract_*.json`: run the reading pass per `docs/extraction.md`.
+Ask Claude: "process the review queue". Then re-run `./scripts/refresh.sh`.
 
 ## Refreshing
 
@@ -19,6 +42,7 @@ corrections to `data/overrides/` (format below) and run `parse.py` + `build.py` 
 ## Pipeline
 
 ```sh
+# every script takes --channel foodloverstv|markwiens|dailymax|chrislewis (default foodloverstv)
 uv run scripts/fetch_videos.py             # 1. all channel videos -> data/raw/videos/<id>.json (yt-dlp, no key)
 uv run scripts/fetch_videos.py --comments  #    + pinned comment for videos with no ratings in the description
 uv run scripts/parse.py                    # 2. descriptions -> data/restaurants.json, data/videos.json

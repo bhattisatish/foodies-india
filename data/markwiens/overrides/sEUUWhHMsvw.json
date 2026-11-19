@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kolkata",
+ "summary": "Mark Wiens eats a chicken egg kati roll at Kusum Rolls and Kebabs, a street stall off Park Street in Kolkata.",
+ "restaurants": [
+  {
+   "name": "Kusum Rolls and Kebabs",
+   "area": "Park Street",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": "21, Park Street, Kolkata, 700016",
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It was even better than I had expected",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken egg kati roll",
+     "price": "40 INR ($0.75)",
+     "verdict": "Loved it",
+     "quote": "It was even better than I had expected",
+     "t": null,
+     "notes": "With mustard sauce"
+    }
+   ]
+  }
+ ]
+}

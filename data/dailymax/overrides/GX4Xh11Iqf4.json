@@ -1,0 +1,22 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max takes a rickshaw tour of Indore landmarks, including the Rajwada, before shopping for gold and silver jewelry on Sarafa Street. Food is minor: he grabs a chai before the shops open and is offered tea at a jewelry shop.",
+  "restaurants": [
+    {
+      "name": "Chai stall on Sarafa Street",
+      "area": "Sarafa Street",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": "06:31",
+      "dishes": [
+        {"name": "Chai", "price": null, "verdict": null, "quote": null, "t": "06:31", "notes": "He says he wants a chai to get going before shopping for jewelry; no opinion given"}
+      ]
+    }
+  ]
+}

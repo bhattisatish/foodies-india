@@ -1,0 +1,22 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kolkata",
+  "summary": "Max bargains for socks, underwear, anime T-shirts and clothing in Kolkata's New Market, and meets fans. His only food is a 100 rupee papri chaat, which he finds pretty good but pricey.",
+  "restaurants": [
+    {
+      "name": "Papri chaat stall near New Market",
+      "area": "New Market",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "still craving the old man the old man's property shot",
+      "t": "26:27",
+      "dishes": [
+        {"name": "Papri chaat", "price": "100", "verdict": "Good", "quote": "I'm not gonna judge until we give it a chance oh pretty good", "t": "25:13", "notes": "Host said it was three times what he paid before and he missed an earlier vendor's chaat."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mumbai",
+ "summary": "On day 4 in Mumbai, Mark eats nalli nihari at Noor Mohammadi Hotel near Crawford Market, then a Bombay sandwich, chaat at Elco and dinner at Jai Jawan. He also has a juice at Haji Ali Juice Center.",
+ "restaurants": [
+  {
+   "name": "Noor Mohammadi Hotel",
+   "area": "Near Crawford Market",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "This restaurants was one of the highlights of this day in Mumbai",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Nalli nihari",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was incredibly oily and fatty, but also incredibly delicious.",
+     "t": null,
+     "notes": "Typically buffalo with bone marrow; especially good with tandoori roti"
+    }
+   ]
+  },
+  {
+   "name": "Bombay sandwich stall near Bhendi Bazaar",
+   "area": "Bhendi Bazaar",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "The sandwich was quite tasty, especially in a large part because of the different chutneys.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mumbai (Bombay veg) sandwich",
+     "price": null,
+     "verdict": "Good",
+     "quote": "The sandwich was quite tasty",
+     "t": null,
+     "notes": "Tomato, onion, beetroot, cucumber, cheese and chutney, grilled"
+    }
+   ]
+  },
+  {
+   "name": "Haji Ali Juice Center",
+   "area": "Haji Ali",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Juice",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Elco Restaurant",
+   "area": "Bandra",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "We tried sev puri and dahi puri, both of which were very good",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Sev puri",
+     "price": null,
+     "verdict": "Good",
+     "quote": "both of which were very good",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Dahi puri",
+     "price": null,
+     "verdict": "Good",
+     "quote": "both of which were very good",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Jai Jawan (Khar branch)",
+   "area": "Khar",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Dinner was amazing, Jai Jawan is a fantastic restaurant.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Prawns fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Tandoori chicken",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

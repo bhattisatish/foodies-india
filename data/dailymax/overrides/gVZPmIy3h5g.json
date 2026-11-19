@@ -1,0 +1,37 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Ahmedabad",
+  "summary": "Max wanders Ahmedabad's old-city market streets, bargaining over watches and pants, and tries a very sweet fried bread from a stall by the fish and meat market. He then eats minced mutton kebabs and tiny samosas at a century-old Samosa House, before getting his shoes cleaned.",
+  "restaurants": [
+    {
+      "name": "Fried sweet bread stall near the fish market",
+      "area": null,
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Not for me",
+      "quote": "it's not very good but there I'm going to try my best to eat as much as I can it is so greasy",
+      "t": "11:58",
+      "dishes": [
+        {"name": "Fried sweet bread soaked in syrup", "price": null, "verdict": "Not for me", "quote": "it's not very good but there I'm going to try my best to eat as much as I can it is so greasy", "t": "11:58", "notes": "Cheap Gujarati sweet; the host did not catch its name (called it Kaja by the vendor) and the exact price was unclear."}
+      ]
+    },
+    {
+      "name": "Samosa House",
+      "area": null,
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "so good the Kebab is very delicious",
+      "t": "16:51",
+      "dishes": [
+        {"name": "Mutton kebab balls with sweet bread", "price": null, "verdict": "Loved it", "quote": "everybody said you come here for this at Samosa but really that mutton Kebab for me is what does it", "t": "15:40", "notes": "Host noted the meat served is not beef."},
+        {"name": "Tiny fried mutton samosas", "price": null, "verdict": "Good", "quote": "flaky look at it just fall apart how thin that is", "t": "15:14", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Bengaluru",
+  "summary": "Max's first day in Bengaluru: idli, vada and filter coffee at Taaza Thindi, benne dosa at Dose of Davanagere and Vidyarthi Bhavan, sugarcane juice, paddu at Old Bangalore Cafe and ice apple from a street seller, ending with a visit to a temple.",
+  "restaurants": [
+    {
+      "name": "Taaza Thindi",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": "https://maps.app.goo.gl/8gX4xdxRAD2Y4Eeo6",
+      "verdict": "Loved it",
+      "quote": "That's a must try place for sure!",
+      "t": "05:09",
+      "dishes": [
+        {"name": "Idli", "price": null, "verdict": "Loved it", "quote": "Dang, that's a really good idli!", "t": "02:44", "notes": null},
+        {"name": "Vada", "price": null, "verdict": "Loved it", "quote": "Oh my gosh, that's like one of the best Fried vada I've seen", "t": "03:08", "notes": null},
+        {"name": "Filter coffee", "price": null, "verdict": "Loved it", "quote": "But this makes that one look like It tastes like water!", "t": "04:46", "notes": null}
+      ]
+    },
+    {
+      "name": "Dose of Davanagere",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": "https://maps.app.goo.gl/cSb4U2SaKZCeENvc8",
+      "verdict": "Highlight",
+      "quote": "Definitely the top three dosas I would ever order",
+      "t": "10:34",
+      "dishes": [
+        {"name": "Benne masala dosa", "price": null, "verdict": "Highlight", "quote": "This was a butter lover's dream!", "t": "09:36", "notes": null}
+      ]
+    },
+    {
+      "name": "Fresh Cane Centre",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": "https://maps.app.goo.gl/Nr19JLvs4JNMYSYj6",
+      "verdict": "Loved it",
+      "quote": "Cleanest, Most delicious sugarcane you’ll find",
+      "t": "19:32",
+      "dishes": [
+        {"name": "Sugarcane juice with lemon", "price": "20 rupees", "verdict": "Loved it", "quote": "That is- So good! I love that little bit of lemon in there", "t": "17:42", "notes": null}
+      ]
+    },
+    {
+      "name": "Old Bangalore Cafe & Adukale Experience Store",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": "https://maps.app.goo.gl/SsrgmU9APf8Qkn467",
+      "verdict": "Loved it",
+      "quote": "Underrated right there That is something I could eat very very very often",
+      "t": "37:50",
+      "dishes": [
+        {"name": "Paddu", "price": null, "verdict": "Loved it", "quote": "I do have a really hard time believing they get much better than this", "t": "37:29", "notes": null},
+        {"name": "Tambuli", "price": null, "verdict": "Mixed", "quote": "It is so spicy", "t": "35:56", "notes": "Green buttermilk drink; far spicier than he expected."}
+      ]
+    },
+    {
+      "name": "Vidyarthi Bhavan",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": "https://maps.app.goo.gl/3YjRTaVqpWpSmGGs9",
+      "verdict": "Good",
+      "quote": "I think I do like these like thicker ones that are just SO CRUNCHY AND BUTTERY",
+      "t": "33:48",
+      "dishes": [
+        {"name": "Masala dosa", "price": "RS 70", "verdict": "Good", "quote": "But this Has an unbelievable Crunch to it", "t": "31:31", "notes": "Chutney tasted different to him, almost like dal."},
+        {"name": "Coffee", "price": "RS 22", "verdict": "Mixed", "quote": "It's not as good as the one in uh <i>Taaza Thindi</i> but It's still nice", "t": "32:22", "notes": null}
+      ]
+    },
+    {
+      "name": "Ice apple fruit seller",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": "https://maps.app.goo.gl/vriurk5YdcLrujyj7",
+      "verdict": "Good",
+      "quote": "It's actually very nice and refreshing!",
+      "t": "42:55",
+      "dishes": [
+        {"name": "Ice apple", "price": "Rs 50 for 3 pieces", "verdict": "Good", "quote": "It's actually nice and watery- Kind of like a coconut! A touch of sweetness!", "t": "42:35", "notes": null}
+      ]
+    }
+  ]
+}

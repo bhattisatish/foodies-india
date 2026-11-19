@@ -1,0 +1,619 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Delhi",
+ "summary": "A long compilation in which Max McFarlin (often with Chris) eats his way through Delhi and nearby Gurugram: chole bhature, nankhatai, kachori, jalebi, mutton burgers, lassi, dhaba mutton korma, chilli potato, momos, pizza samosa and Bengali sweets. The description frames it as 25 must-try foods; the transcript has no clean section for several stops, so a few eateries have no stated name.",
+ "restaurants": [
+  {
+   "name": "Chole bhature shop (first stop)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "the stick is lifechanging it's life changing oh that's so good",
+   "t": "01:58",
+   "dishes": [
+    {
+     "name": "Chole bhature",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the stick is lifechanging it's life changing oh that's so good",
+     "t": "01:58",
+     "notes": "Shop name is not clear in the transcript."
+    }
+   ]
+  },
+  {
+   "name": "Nankhatai stall in a back alley",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "so good I love these cookies man",
+   "t": "03:55",
+   "dishes": [
+    {
+     "name": "Nankhatai cookies",
+     "price": "60 rupees",
+     "verdict": "Loved it",
+     "quote": "so good I love these cookies man",
+     "t": "03:55",
+     "notes": "60 rupees for 100 g. Loaded with cardamom."
+    }
+   ]
+  },
+  {
+   "name": "Aloo kachori shop",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "wow very good number one",
+   "t": "07:12",
+   "dishes": [
+    {
+     "name": "Aloo kachori",
+     "price": "30",
+     "verdict": "Loved it",
+     "quote": "wow very good number one",
+     "t": "07:12",
+     "notes": "Shop name is not clear in the transcript. Price spoken as 30 for one."
+    }
+   ]
+  },
+  {
+   "name": "Jalebi shop (since 1884)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "if you don't eat this I feel like you haven't really been to Deli",
+   "t": "08:55",
+   "dishes": [
+    {
+     "name": "Rabri jalebi",
+     "price": "90 rupees",
+     "verdict": "Loved it",
+     "quote": "it's the bite it's my favorite thing look at that how it got coated so well very good",
+     "t": "10:46",
+     "notes": "Shop name is not clear in the transcript; the owner says it has sold since 1884."
+    }
+   ]
+  },
+  {
+   "name": "Sweet shop (milk cake)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "does not caramelize as much but I do dig it",
+   "t": "15:39",
+   "dishes": [
+    {
+     "name": "Milk cake",
+     "price": null,
+     "verdict": "Good",
+     "quote": "does not caramelize as much but I do dig it",
+     "t": "15:39",
+     "notes": "The whole order cost 300 rupees."
+    }
+   ]
+  },
+  {
+   "name": "Kent's Burger",
+   "area": "Defence Colony",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "it's good oh very good nothing left",
+   "t": "22:32",
+   "dishes": [
+    {
+     "name": "Mutton burger",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "that is delicious it's not all what I thought it would be like",
+     "t": "21:20",
+     "notes": "Fried patty, family business since 1985."
+    },
+    {
+     "name": "Masala fries",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "small thin crispy it's how I like it",
+     "t": "19:37",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "AKO the Burger Co",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "it's juicy it's leaking out with them juices",
+   "t": "28:25",
+   "dishes": [
+    {
+     "name": "Meister burger (lamb, bacon, egg)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "it's juicy it's leaking out with them juices",
+     "t": "28:25",
+     "notes": null
+    },
+    {
+     "name": "Peanut butter chocolate shake",
+     "price": null,
+     "verdict": "Mixed",
+     "quote": "the chocolate's underwhelming but the peanut butter is overwhelming",
+     "t": "25:51",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Chole puri and lassi shop (since 1952)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "there's a reason you see his big line everywhere",
+   "t": "33:30",
+   "dishes": [
+    {
+     "name": "Chole puri",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "I love how so thick and so creamy just feels like it's been cooked down low and slow with lots",
+     "t": "32:33",
+     "notes": "Chole puri and lassi together came to about 160 rupees."
+    },
+    {
+     "name": "Lassi",
+     "price": "80",
+     "verdict": "Loved it",
+     "quote": "so good sour sweet buttery thick creamy what a breakfast",
+     "t": "34:42",
+     "notes": "Price spoken as about 80."
+    }
+   ]
+  },
+  {
+   "name": "Dahi bhalla papdi chaat stall",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "this is awesome this is everything you want",
+   "t": "38:09",
+   "dishes": [
+    {
+     "name": "Dahi bhalla papdi chaat",
+     "price": "80",
+     "verdict": "Loved it",
+     "quote": "this is awesome this is everything you want",
+     "t": "38:09",
+     "notes": "Served in a clay pot."
+    }
+   ]
+  },
+  {
+   "name": "Rajender Da Dhaba",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "to me food here at the daba should be on people's must eats",
+   "t": "53:39",
+   "dishes": [
+    {
+     "name": "Mutton korma with butter garlic naan",
+     "price": "300",
+     "verdict": "Highlight",
+     "quote": "all the other button cormas I've eaten in my life are just lies",
+     "t": "50:05",
+     "notes": "Price spoken as 300 (rupees). Name spelled as heard in the transcript."
+    }
+   ]
+  },
+  {
+   "name": "Mama Da Dhaba (Cyber City dhaba)",
+   "area": "Cyber City",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "this may have been one of my best food experiences",
+   "t": "67:55",
+   "dishes": [
+    {
+     "name": "Chilli potato",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "I love the chili potatoes but the people are what makes it super special",
+     "t": "69:40",
+     "notes": "Whole bill was 467 rupees."
+    },
+    {
+     "name": "Dal makhani",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "bro it's so good one of the most underrated dish",
+     "t": "63:14",
+     "notes": null
+    },
+    {
+     "name": "Manchurian",
+     "price": null,
+     "verdict": "Good",
+     "quote": "I'm surprised how much I like that",
+     "t": "64:45",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Kadhi chawal and rajma chawal shop",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "the people at this spot are unreal",
+   "t": "77:22",
+   "dishes": [
+    {
+     "name": "Kadhi chawal with pakora",
+     "price": "90",
+     "verdict": "Loved it",
+     "quote": "that's delicious",
+     "t": "73:57",
+     "notes": "Price spoken as 90. The owners refused payment and gave him a hat."
+    }
+   ]
+  },
+  {
+   "name": "Rajma chawal and thali counter",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "that's a fun place to hang out if you just want to meet people and have a good time",
+   "t": "84:05",
+   "dishes": [
+    {
+     "name": "Rajma chawal",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "this is a top rated rice and bean dish for me",
+     "t": "81:58",
+     "notes": "Shop name is not clear in the transcript."
+    }
+   ]
+  },
+  {
+   "name": "Bengal Sweet House",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "this guy has made the experience he's been a lot of fun",
+   "t": "87:25",
+   "dishes": [
+    {
+     "name": "Milk cake",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the milk cake is my absolute favorite",
+     "t": "86:52",
+     "notes": "About 400 g of mixed sweets bought."
+    },
+    {
+     "name": "Chum chum",
+     "price": null,
+     "verdict": "Good",
+     "quote": "not the best one I've had but it always just hits a craving",
+     "t": "90:24",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Chuski stall, Lajpat Nagar",
+   "area": "Lajpat Nagar",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "not only the drink to cool me down but I need a good interaction like that man",
+   "t": "95:37",
+   "dishes": [
+    {
+     "name": "Kala khatta chuski",
+     "price": "50 rupees",
+     "verdict": "Good",
+     "quote": "a little more fruity little tartness to it though",
+     "t": "94:49",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Dolma Aunty Momos",
+   "area": "Lajpat Nagar",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I'm excited for these Momos",
+   "t": "96:42",
+   "dishes": [
+    {
+     "name": "Chilli paneer momos",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "but they are delicious is spicy is hot",
+     "t": "99:45",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Ram laddu stall, Lajpat Nagar",
+   "area": "Lajpat Nagar",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Ram laddu",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Bread pakora shop",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Paneer pakora",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    },
+    {
+     "name": "Bread pakora",
+     "price": null,
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    },
+    {
+     "name": "Sweet lassi",
+     "price": null,
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Wongs",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Veg paneer pizza",
+     "price": "200",
+     "verdict": "Loved it",
+     "quote": "bro that's so good",
+     "t": "01:58",
+     "notes": "The menu uses an offensive name for this pizza, which the host remarks on. Price spoken as 200."
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "The Boss Cafe",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Tandoori noodles",
+     "price": "200 rupees",
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "The 200 rupees covered noodles and momos together.",
+     "verdict_unverified": true
+    },
+    {
+     "name": "Tandoori paneer momos",
+     "price": null,
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": null,
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Samosa shop (pizza samosa)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Pizza samosa",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "Filled with a creamy coleslaw-like mixture; two samosas cost 59 rupees.",
+     "verdict_unverified": true
+    },
+    {
+     "name": "Punjabi chop samosa",
+     "price": null,
+     "verdict": "Good",
+     "quote": "oh they good",
+     "t": "23:55",
+     "notes": null
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Flavoured milk stall, Rohini",
+   "area": "Rohini",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Hot flavoured milk",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "Saffron, cardamom and almond.",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Milkshake shop (brownie delight)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Brownie delight milkshake",
+     "price": "120",
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "Price spoken as 120.",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  },
+  {
+   "name": "Aloo tikki chaat shop (since 1935)",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Aloo tikki chaat",
+     "price": "70 rupees",
+     "verdict": "Loved it",
+     "quote": null,
+     "t": null,
+     "notes": "Two large potato patties.",
+     "verdict_unverified": true
+    },
+    {
+     "name": "Kulfi falooda",
+     "price": null,
+     "verdict": "Good",
+     "quote": null,
+     "t": null,
+     "notes": "Transcript garbles the dish name; same stop as the aloo tikki.",
+     "verdict_unverified": true
+    }
+   ],
+   "verdict_unverified": true
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max McFarlin spends a long food-packed stretch in Mumbai, eating chaat at Gupta Chat Centre and Sharma Chat Bhandar, samosa chole at GuruKripa, Marathi misal pav, manchurian pav, a Grant Road mutton biryani and sweets at City Bakery and Tahoora Sweets. He also shops for spices and dates and gets pestered by tattoo sellers on Juhu Beach.",
+  "restaurants": [
+    {
+      "name": "Gupta Chat Centre",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "How does this not make you hungry I don't know what else you’d want",
+      "t": "03:55",
+      "dishes": [
+        {"name": "Dahi Kachori Sev Puri", "price": null, "verdict": "Loved it", "quote": "And to me, they balanced it out beautifully", "t": "03:55", "notes": "Asked for it extra spicy. Water was 10 rupees."}
+      ]
+    },
+    {
+      "name": "GuruKripa",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "A really cool establishment, but, man...",
+      "t": "12:53",
+      "dishes": [
+        {"name": "Samosa chole", "price": null, "verdict": "Good", "quote": "Now the taste is perfect!", "t": "11:10", "notes": "Needed extra green chutney. Plain samosa on the menu is ₹17."}
+      ]
+    },
+    {
+      "name": "Sharma Chat Bhandar",
+      "area": "Near Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Already taking my plate That was- phenomenal!",
+      "t": "16:42",
+      "dishes": [
+        {"name": "Ragda Pattice", "price": "₹80", "verdict": "Loved it", "quote": "That was- phenomenal!", "t": "16:42", "notes": null},
+        {"name": "Sev Puri", "price": "₹80", "verdict": "Good", "quote": "Nice flavor!", "t": "17:50", "notes": "Price inferred from the host saying everything there is 80 and a 160 total for two plates."}
+      ]
+    },
+    {
+      "name": "Butterscotch malai gola stall, Juhu Beach",
+      "area": "Juhu Beach",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "This is worth coming out to Juhu beach for, right here",
+      "t": "21:35",
+      "dishes": [
+        {"name": "Butterscotch malai gola", "price": "₹140", "verdict": "Loved it", "quote": "It’s so good!", "t": "20:07", "notes": null}
+      ]
+    },
+    {
+      "name": "Marathi restaurant (misal pav)",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "I'm coming back here! Friendly, delicious food",
+      "t": "30:40",
+      "dishes": [
+        {"name": "Misal Pav", "price": null, "verdict": "Loved it", "quote": "I could eat that every single day!", "t": "30:22", "notes": null}
+      ]
+    },
+    {
+      "name": "Manchurian pav street stall",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Maybe my favorite way to have it!",
+      "t": "35:48",
+      "dishes": [
+        {"name": "Manchurian Pav", "price": "₹20", "verdict": "Loved it", "quote": "Oh, it’s so crunchy", "t": "35:08", "notes": null}
+      ]
+    },
+    {
+      "name": "City Bakery",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Stuff you gotta try when in Mumbai This place is kind of up there",
+      "t": "39:13",
+      "dishes": [
+        {"name": "Chutney Croissant", "price": null, "verdict": "Highlight", "quote": "Because this is absolutely delicious!", "t": "42:38", "notes": "Host says it is a must; best in the morning."},
+        {"name": "Chocolate éclair", "price": null, "verdict": "Good", "quote": "Pretty nice!", "t": "45:41", "notes": null},
+        {"name": "Mawa cake", "price": null, "verdict": "Good", "quote": "Beautiful aroma!", "t": "46:22", "notes": null},
+        {"name": "Chocolate cake", "price": null, "verdict": "Loved it", "quote": "I'd get three chocolate cakes before I would- Anything else!", "t": "47:15", "notes": "Whole bakery purchase came to ₹645."}
+      ]
+    },
+    {
+      "name": "Delhi Darbar",
+      "area": "Grant Road",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Each individual piece- Cooked to perfection!",
+      "t": "59:43",
+      "dishes": [
+        {"name": "Mutton biryani (half plate)", "price": "₹373", "verdict": "Loved it", "quote": "That meat absolutely- Just melts off the bone!", "t": "58:46", "notes": null}
+      ]
+    },
+    {
+      "name": "Vada pav and samosa pav stall",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "I really like this!",
+      "t": "66:07",
+      "dishes": [
+        {"name": "Samosa pav", "price": "₹20", "verdict": "Loved it", "quote": "I didn't think it's gonna be that good!", "t": "65:48", "notes": null}
+      ]
+    },
+    {
+      "name": "Tandoori chai stall near Zamzam biryani",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Okay- I feel so much better!",
+      "t": "69:06",
+      "dishes": [
+        {"name": "Tandoori chai", "price": "15", "verdict": "Good", "quote": "Okay- I feel so much better!", "t": "69:06", "notes": "Price spoken as 15 (rupees)."}
+      ]
+    },
+    {
+      "name": "Tahoora Sweets",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I think this would be... A perfect place to finish!",
+      "t": "69:59",
+      "dishes": [
+        {"name": "Golden Kesar barfi", "price": null, "verdict": "Good", "quote": "Crumbles in the mouth- Sweet- Saffron is really coming through", "t": "72:48", "notes": "Whole box and samples came to ₹762."}
+      ]
+    }
+  ]
+}

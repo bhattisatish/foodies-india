@@ -1,0 +1,22 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max walks to Anand Stall, a late-night dosa stall in Mumbai, and orders an open paneer cheese Mysore dosa. He finds it huge, cheesy and flavourful though not crispy, and shares it with a couple and some begging children.",
+  "restaurants": [
+    {
+      "name": "Anand Stall",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": "https://goo.gl/maps/Fg85FLeBRVN4vqUv7",
+      "verdict": "Good",
+      "quote": "dosa was good flavor was good not crunchy like I like great fermentation coming from it",
+      "t": "09:31",
+      "dishes": [
+        {"name": "Open paneer cheese Mysore dosa", "price": "210", "verdict": "Loved it", "quote": "That's a cheese lover's dream it's that paneer cheese two different types", "t": "06:13", "notes": "Price spoken as 210 after first hearing 200; not very crispy."}
+      ]
+    }
+  ]
+}

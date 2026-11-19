@@ -1,0 +1,252 @@
+{
+ "https://g.page/OmShaktiNagarchowk": {
+  "resolved_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x390cfd88e728a2ed:0x640309a487de5e23?source=g.page.share",
+  "ftid": "0x390cfd88e728a2ed:0x640309a487de5e23",
+  "cid": "7206614430981709347"
+ },
+ "https://goo.gl/maps/bbv2ftPnBgx7rS42A": {
+  "resolved_url": "https://www.google.com/maps/place/Sharma+Kachori+Wale/@28.6819379,77.1969915,17z/data=!3m1!4b1!4m5!3m4!1s0x390cfd8920cfcba7:0x128337cace04ebdc!8m2!3d28.6819332!4d77.1991802?shorturl=1",
+  "gmaps_name": "Sharma Kachori Wale",
+  "lat": 28.6819332,
+  "lng": 77.1991802,
+  "ftid": "0x390cfd8920cfcba7:0x128337cace04ebdc",
+  "cid": "1333971258811149276"
+ },
+ "https://goo.gl/maps/icQHWvnWvw9D4kkP8": {
+  "resolved_url": "https://www.google.com/maps/place/Street+pizza/@28.699358,77.1159067,17z/data=!3m1!4b1!4m5!3m4!1s0x390d03009fcf5605:0x1514fd3d0951b039!8m2!3d28.6993533!4d77.1180954?coh=164777&entry=tt&shorturl=1",
+  "gmaps_name": "Street pizza",
+  "lat": 28.6993533,
+  "lng": 77.1180954,
+  "ftid": "0x390d03009fcf5605:0x1514fd3d0951b039",
+  "cid": "1519117412921880633"
+ },
+ "https://goo.gl/maps/r3NxHZu8BkGRMyVi8": {
+  "resolved_url": "https://www.google.com/maps/search/28.571544,+77.242945?shorturl=1"
+ },
+ "https://goo.gl/maps/sm6tU3nppVK23Ghj8": {
+  "resolved_url": "https://www.google.com/maps/place/Brown+Sugar/@28.5508623,77.2318107,17z/data=!3m1!4b1!4m5!3m4!1s0x390ce236b1f58ed1:0x5007f1266566aa8a!8m2!3d28.5508576!4d77.2339994?coh=164777&entry=tt&shorturl=1",
+  "gmaps_name": "Brown Sugar",
+  "lat": 28.5508576,
+  "lng": 77.2339994,
+  "ftid": "0x390ce236b1f58ed1:0x5007f1266566aa8a",
+  "cid": "5766842995083487882"
+ },
+ "https://goo.gl/maps/uorfzR2pG3X9PYEV7": {
+  "resolved_url": "https://www.google.com/maps/place/Afghani+Burger+Shop/@28.5706481,77.2421335,19z/data=!4m5!3m4!1s0x390ce38eed957255:0x14de85d86e8444!8m2!3d28.570648!4d77.2424441?coh=164777&entry=tt&shorturl=1",
+  "gmaps_name": "Afghani Burger Shop",
+  "lat": 28.570648,
+  "lng": 77.2424441,
+  "ftid": "0x390ce38eed957255:0x14de85d86e8444",
+  "cid": "5874165977351236"
+ },
+ "https://maps.app.goo.gl/2E28wPgMEMpAAbp37": {
+  "resolved_url": "https://www.google.com/maps/place/Balaji+wada+pav+Asha+Parekh+Vada+Pav/@19.0805813,72.8390502,16.47z/data=!4m6!3m5!1s0x3be7c9b5713d9099:0x7af7b239e572cc69!8m2!3d19.0825701!4d72.8378595!16s%2Fg%2F11g2w5qx5j?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=da932beb-3e5c-463d-8871-38bda7d6b31c",
+  "gmaps_name": "Balaji wada pav Asha Parekh Vada Pav",
+  "lat": 19.0825701,
+  "lng": 72.8378595,
+  "ftid": "0x3be7c9b5713d9099:0x7af7b239e572cc69",
+  "cid": "8860746753607126121",
+  "kgid": "/g/11g2w5qx5j"
+ },
+ "https://maps.app.goo.gl/5BDaRkMdrCp8grde8": {
+  "resolved_url": "https://www.google.com/maps/place/A1+Biriyani+Stall/@13.093293,80.2223963,17z/data=!3m1!4b1!4m6!3m5!1s0x3a526551a1299567:0x97adc977a3bcfab8!8m2!3d13.093293!4d80.2249712!16s%2Fg%2F11pbsqb9qd?entry=tts&g_ep=EgoyMDI0MDcyNC4wKgBIAVAD",
+  "gmaps_name": "A1 Biriyani Stall",
+  "lat": 13.093293,
+  "lng": 80.2249712,
+  "ftid": "0x3a526551a1299567:0x97adc977a3bcfab8",
+  "cid": "10929613386383424184",
+  "kgid": "/g/11pbsqb9qd"
+ },
+ "https://maps.app.goo.gl/5UXx2wTVcJfApqPu6": {
+  "resolved_url": "https://www.google.com/maps/place/OG+Burger+(The+Burger+Company)/@13.0923313,80.2887128,17.64z/data=!4m6!3m5!1s0x3a526f007fc920a5:0x98779f89163ef7a0!8m2!3d13.0925019!4d80.2907249!16s%2Fg%2F11w7dxqw4v?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=286204e2-b40e-406b-8c9d-74e566e3f737",
+  "gmaps_name": "OG Burger (The Burger Company)",
+  "lat": 13.0925019,
+  "lng": 80.2907249,
+  "ftid": "0x3a526f007fc920a5:0x98779f89163ef7a0",
+  "cid": "10986425227126175648",
+  "kgid": "/g/11w7dxqw4v"
+ },
+ "https://maps.app.goo.gl/6ScHmRfVg9ErXrb38": {
+  "resolved_url": "https://www.google.com/maps/place/Shahid+Kachori+House/@24.858161,67.0248651,16.1z/data=!4m6!3m5!1s0x3eb33f0411aaf685:0xaee208ee4463c9c7!8m2!3d24.8593711!4d67.0232645!16s%2Fg%2F11fsvm0mb8?coh=245189&entry=tts&g_ep=EgoyMDI1MDIyNS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D",
+  "gmaps_name": "Shahid Kachori House",
+  "lat": 24.8593711,
+  "lng": 67.0232645,
+  "ftid": "0x3eb33f0411aaf685:0xaee208ee4463c9c7",
+  "cid": "12601644526778698183",
+  "kgid": "/g/11fsvm0mb8"
+ },
+ "https://maps.app.goo.gl/7sBMxRMWYtDoe9Rp8": {
+  "resolved_url": "https://www.google.com/maps/place/19%C2%B003'20.0%22N+72%C2%B050'05.2%22E/@19.054978,72.8294875,16.71z/data=!4m4!3m3!8m2!3d19.055562!4d72.834763?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=41e6771c-42b1-40a7-b9d7-5d63d55570fe",
+  "gmaps_name": "19°03'20.0\"N 72°50'05.2\"E",
+  "lat": 19.055562,
+  "lng": 72.834763
+ },
+ "https://maps.app.goo.gl/DMMfA5Cbnkd9dNwz8": {
+  "resolved_url": "https://www.google.com/maps/place/Zahid+Nihari+Restaurant/@24.8602447,67.0308101,18z/data=!3m1!4b1!4m6!3m5!1s0x3eb33e7031316f61:0xe27192cbf984d7ec!8m2!3d24.8602447!4d67.0320976!16s%2Fg%2F11z264g75?coh=245189&entry=tts&g_ep=EgoyMDI1MDIyNS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D",
+  "gmaps_name": "Zahid Nihari Restaurant",
+  "lat": 24.8602447,
+  "lng": 67.0320976,
+  "ftid": "0x3eb33e7031316f61:0xe27192cbf984d7ec",
+  "cid": "16316984329702266860",
+  "kgid": "/g/11z264g75"
+ },
+ "https://maps.app.goo.gl/KwwuXzisVxRa19d2A": {
+  "resolved_url": "https://www.google.com/maps/place/Savariya+Sabudana+Khichdi/@19.1211923,72.8497056,19.02z/data=!4m6!3m5!1s0x3be7c9003f8dba07:0xffdec08546d48e6a!8m2!3d19.1214172!4d72.8501049!16s%2Fg%2F11lch08684?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=d660b764-07cc-4f28-b933-7b168bb49357",
+  "gmaps_name": "Savariya Sabudana Khichdi",
+  "lat": 19.1214172,
+  "lng": 72.8501049,
+  "ftid": "0x3be7c9003f8dba07:0xffdec08546d48e6a",
+  "cid": "18437385603152907882",
+  "kgid": "/g/11lch08684"
+ },
+ "https://maps.app.goo.gl/LPg2s8kCTAXfxy9N9": {
+  "resolved_url": "https://www.google.com/maps/place/Khangana+Lal+Mass/@26.9094874,75.7500769,17z/data=!3m1!4b1!4m6!3m5!1s0x396db48374f99d69:0xc7f9e39aa8801e46!8m2!3d26.9094826!4d75.7526518!16s%2Fg%2F11tft06_sz?entry=tts&g_ep=EgoyMDI0MDYwOS4wKgBIAVAD",
+  "gmaps_name": "Khangana Lal Mass",
+  "lat": 26.9094826,
+  "lng": 75.7526518,
+  "ftid": "0x396db48374f99d69:0xc7f9e39aa8801e46",
+  "cid": "14409798736140049990",
+  "kgid": "/g/11tft06_sz"
+ },
+ "https://maps.app.goo.gl/P2Sgn1hkT3rjLyaW8": {
+  "resolved_url": "https://www.google.com/maps/place/Chaan+Chavdaar+Misal/@19.099943,72.8482492,18.76z/data=!4m6!3m5!1s0x3be7c9b47f8dbd81:0x6ef0f639db88bba1!8m2!3d19.0996637!4d72.8484907!16s%2Fg%2F11gdlyr21l?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=f9c13726-80ba-4a5a-aac2-392adabcffc0",
+  "gmaps_name": "Chaan Chavdaar Misal",
+  "lat": 19.0996637,
+  "lng": 72.8484907,
+  "ftid": "0x3be7c9b47f8dbd81:0x6ef0f639db88bba1",
+  "cid": "7994160066939370401",
+  "kgid": "/g/11gdlyr21l"
+ },
+ "https://maps.app.goo.gl/W6ZufCT35YUkPeKL8": {
+  "resolved_url": "https://www.google.com/maps/place/Mast+Chamchamit/@19.0124642,72.8235489,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7cf4708ac059d:0xd3b0d6fea735655c!8m2!3d19.0124642!4d72.8261238!16s%2Fg%2F11w233x_1j?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=70e08aa1-25e9-47dc-9617-078d77a468c1",
+  "gmaps_name": "Mast Chamchamit",
+  "lat": 19.0124642,
+  "lng": 72.8261238,
+  "ftid": "0x3be7cf4708ac059d:0xd3b0d6fea735655c",
+  "cid": "15253928327119201628",
+  "kgid": "/g/11w233x_1j"
+ },
+ "https://maps.app.goo.gl/X5ys6oeSMiw4Qotq7": {
+  "resolved_url": "https://www.google.com/maps/search/24.857583,+67.027399?coh=245189&entry=tts&g_ep=EgoyMDI1MDIyNS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D"
+ },
+ "https://maps.app.goo.gl/Y97hSqidh2bjGJNs7": {
+  "resolved_url": "https://www.google.com/maps/place/Kavita+Didi's+Eat+Express+(Food+Cart)/@24.8473162,67.0307797,17z/data=!3m1!4b1!4m6!3m5!1s0x3eb33d0048cdd52d:0xeb1e0d2538e187cb!8m2!3d24.8473162!4d67.0333546!16s%2Fg%2F11y45kfg8_?coh=245189&entry=tts&g_ep=EgoyMDI1MDIyNS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D",
+  "gmaps_name": "Kavita Didi's Eat Express (Food Cart)",
+  "lat": 24.8473162,
+  "lng": 67.0333546,
+  "ftid": "0x3eb33d0048cdd52d:0xeb1e0d2538e187cb",
+  "cid": "16941993301733640139",
+  "kgid": "/g/11y45kfg8_"
+ },
+ "https://maps.app.goo.gl/ZgdNjKLNkxtfCgLv6": {
+  "resolved_url": "https://www.google.com/maps/place/Sandwizzaa+Santacruz+West/@19.0806159,72.8341581,16.58z/data=!4m6!3m5!1s0x3be7c83549b9a01d:0xb8555554851d32b8!8m2!3d19.0806187!4d72.8401942!16s%2Fg%2F1v3kljmh?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=d5b07f21-e94a-4203-9c45-744189b0518c",
+  "gmaps_name": "Sandwizzaa Santacruz West",
+  "lat": 19.0806187,
+  "lng": 72.8401942,
+  "ftid": "0x3be7c83549b9a01d:0xb8555554851d32b8",
+  "cid": "13282616497498043064",
+  "kgid": "/g/1v3kljmh"
+ },
+ "https://maps.app.goo.gl/cGsKi15h8njKQkd79": {
+  "resolved_url": "https://www.google.com/maps/place/Andhikkadai/@12.9824897,80.2220765,17z/data=!3m1!4b1!4m6!3m5!1s0x3a525d843bd76bb9:0x6af32d203baa3d54!8m2!3d12.9824897!4d80.2246514!16s%2Fg%2F124yh9vxm?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=c2d36d46-d163-42db-af77-12a37505843b",
+  "gmaps_name": "Andhikkadai",
+  "lat": 12.9824897,
+  "lng": 80.2246514,
+  "ftid": "0x3a525d843bd76bb9:0x6af32d203baa3d54",
+  "cid": "7706553003824266580",
+  "kgid": "/g/124yh9vxm"
+ },
+ "https://maps.app.goo.gl/cfxQirCjeVWHjfrw6": {
+  "resolved_url": "https://www.google.com/maps/place/KC+Restaurant/@28.5852368,77.0680072,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1b17cb688959:0x8fd858e8c93bb286!8m2!3d28.5852321!4d77.0705875!16s%2Fg%2F11b8278b74?entry=tts&g_ep=EgoyMDI0MDUxNC4wKgBIAVAD",
+  "gmaps_name": "KC Restaurant",
+  "lat": 28.5852321,
+  "lng": 77.0705875,
+  "ftid": "0x390d1b17cb688959:0x8fd858e8c93bb286",
+  "cid": "10365132299224986246",
+  "kgid": "/g/11b8278b74"
+ },
+ "https://maps.app.goo.gl/gxr9Ka2mt7iPYP8QA": {
+  "resolved_url": "https://www.google.com/maps/place/Tasty+Chicken+65+and+Cutlet/@13.1080493,80.1959821,13z/data=!4m7!3m6!1s0x3a5265b4187c2df9:0x879e397070be2bb5!8m2!3d13.1080493!4d80.2371808!15sCgpjaGlja2VuIDY1WgwiCmNoaWNrZW4gNjWSARJjaGlja2VuX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUjVNemQyTVhablJSQULgAQA!16s%2Fg%2F11hb519_m_?entry=tts&g_ep=EgoyMDI0MDcyNC4wKgBIAVAD",
+  "gmaps_name": "Tasty Chicken 65 and Cutlet",
+  "lat": 13.1080493,
+  "lng": 80.2371808,
+  "ftid": "0x3a5265b4187c2df9:0x879e397070be2bb5",
+  "cid": "9772311396531186613",
+  "kgid": "/g/11hb519_m_"
+ },
+ "https://maps.app.goo.gl/hW1VmEAuoBKhWxnh6": {
+  "resolved_url": "https://maps.google.com?q=Time+Keepers,+Sahyog+Building,+58+G8-B,+Nehru+Place,+New+Delhi,+Delhi+110019,+India&ftid=0x390ce3c57bec44d5:0x9fc68afc160810b1&entry=gps&lucs=,47071704,47069508,94218635,94203019,47084304,94208458,94208447&g_ep=CAISDTYuMTE2LjAuNjE0NDAYACDXggMqPyw0NzA3MTcwNCw0NzA2OTUwOCw5NDIxODYzNSw5NDIwMzAxOSw0NzA4NDMwNCw5NDIwODQ1OCw5NDIwODQ0N0ICVk4%3D",
+  "gmaps_name": "Time Keepers",
+  "gmaps_address": "Sahyog Building, 58 G8-B, Nehru Place, New Delhi, Delhi 110019, India",
+  "ftid": "0x390ce3c57bec44d5:0x9fc68afc160810b1",
+  "cid": "11513042312725270705"
+ },
+ "https://maps.app.goo.gl/igRf13sPj3humDKb6": {
+  "resolved_url": "https://www.google.com/maps/place/Spicy.com/@28.6654198,77.1432208,17z/data=!4m6!3m5!1s0x390d030284d2fad5:0xc9b59031b8422a2e!8m2!3d28.6653706!4d77.1431306!16s%2Fg%2F11j91z4q8p?entry=tts&g_ep=EgoyMDI0MDUxNC4wKgBIAVAD",
+  "gmaps_name": "Spicy.com",
+  "lat": 28.6653706,
+  "lng": 77.1431306,
+  "ftid": "0x390d030284d2fad5:0xc9b59031b8422a2e",
+  "cid": "14534681915627285038",
+  "kgid": "/g/11j91z4q8p"
+ },
+ "https://maps.app.goo.gl/iqESNMivUszYd1KJ9": {
+  "resolved_url": "https://www.google.com/maps/place/A-1+Stores+%26+Bakery/@19.0546378,72.8237362,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c9406deaaaab:0xb6c9cfaa18c4909a!8m2!3d19.0546378!4d72.8263111!16s%2Fg%2F1tg9r4mr?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=1f092c40-14f2-49af-ad49-5146f8f13fc3",
+  "gmaps_name": "A-1 Stores & Bakery",
+  "lat": 19.0546378,
+  "lng": 72.8263111,
+  "ftid": "0x3be7c9406deaaaab:0xb6c9cfaa18c4909a",
+  "cid": "13171286914688651418",
+  "kgid": "/g/1tg9r4mr"
+ },
+ "https://maps.app.goo.gl/j8TCfZhZLMeNAtub7": {
+  "resolved_url": "https://www.google.com/maps/place/Saddar+Bazar/@24.8613889,67.0287531,18z/data=!4m6!3m5!1s0x3eb33e7202b0fda9:0x6e914f8773de0e2f!8m2!3d24.8603858!4d67.0287493!16s%2Fm%2F0hr5x3c?coh=245189&entry=tts&g_ep=EgoyMDI1MDIyNS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D",
+  "gmaps_name": "Saddar Bazar",
+  "lat": 24.8603858,
+  "lng": 67.0287493,
+  "ftid": "0x3eb33e7202b0fda9:0x6e914f8773de0e2f",
+  "cid": "7967236658978229807"
+ },
+ "https://maps.app.goo.gl/kMVHkRcaa7owjzMj7": {
+  "resolved_url": "https://www.google.com/maps/place/Milan+Dhaba/@28.6340018,77.0742103,17z/data=!3m1!4b1!4m6!3m5!1s0x390d054936a2241f:0x7238b4b6c534a887!8m2!3d28.6339971!4d77.0767906!16s%2Fg%2F11rj5j0c17?entry=tts&g_ep=EgoyMDI0MDUxNC4wKgBIAVAD",
+  "gmaps_name": "Milan Dhaba",
+  "lat": 28.6339971,
+  "lng": 77.0767906,
+  "ftid": "0x390d054936a2241f:0x7238b4b6c534a887",
+  "cid": "8230527016105191559",
+  "kgid": "/g/11rj5j0c17"
+ },
+ "https://maps.app.goo.gl/okCUZqDDo4jMjkLJ8": {
+  "resolved_url": "https://maps.google.com?q=P87G+4H+Fast+%26+Fresh+Zone,+Kathmandu+44600,+Nepal&ftid=0x39eb19bd7adf5ecf:0x493018cf9d5b1bdf&hl=en-US&gl=us&entry=gps&lucs=,47081494,47071704&g_ep=CAISBjYuODMuMRgAIKzfASoSLDQ3MDgxNDk0LDQ3MDcxNzA0QgJWTg%3D%3D",
+  "gmaps_name": "P87G 4H Fast & Fresh Zone",
+  "gmaps_address": "Kathmandu 44600, Nepal",
+  "ftid": "0x39eb19bd7adf5ecf:0x493018cf9d5b1bdf",
+  "cid": "5273742443628141535"
+ },
+ "https://maps.app.goo.gl/uxDUEGvfQStQQJYd8": {
+  "resolved_url": "https://www.google.com/maps/place/Haji+Ghaseeta+Khan+Haleem/@24.860278,67.0296968,18z/data=!3m1!4b1!4m6!3m5!1s0x3eb33e71c4e0bd8f:0x3169a7fdbc66bd48!8m2!3d24.860278!4d67.0306026!16s%2Fg%2F11xl93g0c?coh=245189&entry=tts&g_ep=EgoyMDI1MDIyNS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D",
+  "gmaps_name": "Haji Ghaseeta Khan Haleem",
+  "lat": 24.860278,
+  "lng": 67.0306026,
+  "ftid": "0x3eb33e71c4e0bd8f:0x3169a7fdbc66bd48",
+  "cid": "3560561688642501960",
+  "kgid": "/g/11xl93g0c"
+ },
+ "https://maps.app.goo.gl/w1E3WMrcqJYrxdFD7": {
+  "resolved_url": "https://www.google.com/maps/place/Ville+Parle/@19.1000549,72.8452645,18.18z/data=!4m6!3m5!1s0x3be7c856a7d54355:0xad80be4a2615586!8m2!3d19.100458!4d72.8440832!16s%2Fm%2F0hrcb8z?coh=245189&entry=tts&g_ep=EgoyMDI1MDUyMS4wIPu8ASoJLDEwMjExNDU1SAFQAw%3D%3D&skid=734e1274-552e-4cbf-b508-a3ec645f2434",
+  "gmaps_name": "Ville Parle",
+  "lat": 19.100458,
+  "lng": 72.8440832,
+  "ftid": "0x3be7c856a7d54355:0xad80be4a2615586",
+  "cid": "781387611953517958"
+ },
+ "https://maps.app.goo.gl/zEZsUDZ1P7cYXxZPA": {
+  "resolved_url": "https://www.google.com/maps/place/Ibrahim+Atho+shop/@13.0923313,80.2887128,17.64z/data=!4m6!3m5!1s0x3a526fa632d7ada5:0x9b4a7d82714b5db5!8m2!3d13.092421!4d80.290951!16s%2Fg%2F11rd7wzvsz?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=de01a225-e933-4480-917a-de8abfc2d1b4",
+  "gmaps_name": "Ibrahim Atho shop",
+  "lat": 13.092421,
+  "lng": 80.290951,
+  "ftid": "0x3a526fa632d7ada5:0x9b4a7d82714b5db5",
+  "cid": "11189894223355403701",
+  "kgid": "/g/11rd7wzvsz"
+ }
+}

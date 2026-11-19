@@ -1,0 +1,27 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max stays in a premier suite at The Lodhi hotel in Delhi, tours the room, pool and spa, and eats by room service and at the breakfast buffet after being refused permission to film at its restaurants. Food highlights include a pricey mushroom malai dish, and he dislikes the gulab jamun with ice cream.",
+  "restaurants": [
+    {
+      "name": "The Lodhi (room service and breakfast)",
+      "area": "Lodhi Road",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "a gorgeous Hotel the nice staff really enjoyed my time here",
+      "t": "42:25",
+      "dishes": [
+        {"name": "Rose iced tea", "price": null, "verdict": "Loved it", "quote": "that is delicious there's a perfect amount of rose water in that", "t": "04:08", "notes": "Welcome drink at tea time."},
+        {"name": "Papaya salad", "price": null, "verdict": "Good", "quote": "that papaya salad was really good tastes just like Thailand", "t": "23:34", "notes": null},
+        {"name": "Mushroom malai (room service)", "price": "2500 rupees", "verdict": "Loved it", "quote": "that Malai is amazing that that that that mushroom is so meaty and Hearty as well", "t": "25:29", "notes": "Said he would order it again despite the price."},
+        {"name": "Gulab jamun with ice cream", "price": null, "verdict": "Not for me", "quote": "just get me away from that little abdom and get it away somebody take it I don't want anymore", "t": "29:49", "notes": "Dislikes hot and cold together."},
+        {"name": "Guinness ice latte", "price": null, "verdict": "Good", "quote": "that is a really good ice latte", "t": "34:45", "notes": "Breakfast buffet."},
+        {"name": "Masala dosa (breakfast)", "price": null, "verdict": "Good", "quote": "nice crispy Dosa I feel like you can get good dosa anywhere in India now", "t": "36:49", "notes": null}
+      ]
+    }
+  ]
+}

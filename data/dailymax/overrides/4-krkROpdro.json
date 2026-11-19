@@ -1,0 +1,65 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max's first day in Mumbai takes in a 1848 puri restaurant, a spontaneous betel nut chew, shopping at Fashion Street, a flaming rum pizza at Pizza By The Bay and coffee walnut ice cream at Natural's. He finds the puri incredible and the pizza good though he feels the chicken deserves a better dish.",
+  "restaurants": [
+    {
+      "name": "Pancham Puriwala",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "oh what a start it's like I don't know it's so nice dude",
+      "t": "11:05",
+      "dishes": [
+        {"name": "Chhola masala puri", "price": null, "verdict": "Highlight", "quote": "oh my gosh I just found gold this is where it's at", "t": "04:21", "notes": "Total bill 155 rupees (paid at 10:30) for the meal including buttermilk and lassi."},
+        {"name": "Chaas (buttermilk) and lassi", "price": null, "verdict": "Good", "quote": "that's the lassi right there that's the texture I want a little creamy thick tangy sweet", "t": "09:53", "notes": null}
+      ]
+    },
+    {
+      "name": "Paan seller near Fashion Street",
+      "area": "Fashion Street",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Not for me",
+      "quote": "oh this is betel nut I do not want betel nut",
+      "t": "24:00",
+      "dishes": [
+        {"name": "Betel nut paan", "price": "10 Rupees", "verdict": "Not for me", "quote": "oh Thought it was paan Not betel nut", "t": "24:24", "notes": "Wanted sweet paan but was given tobacco betel nut; mouth went numb."}
+      ]
+    },
+    {
+      "name": "Pizza By The Bay",
+      "area": "Back Bay",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "some of y'all may be like oh man it's 1500 rupees but you're getting your money's worth",
+      "t": "45:23",
+      "dishes": [
+        {"name": "Flaming Rum Chicken Supreme pizza", "price": "1500", "verdict": "Good", "quote": "I like the marinade on the chicken I like the crunch I like the Char on the peppers the onions the mushrooms", "t": "43:27", "notes": "Hoped for a bigger flame; felt the chicken was too good for a pizza."}
+      ]
+    },
+    {
+      "name": "Natural's Ice Cream",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "coffee walnut was a good idea",
+      "t": "48:37",
+      "dishes": [
+        {"name": "Coffee walnut ice cream (single scoop cone)", "price": "80 rupees", "verdict": "Good", "quote": "coffee walnut was a good idea", "t": "48:37", "notes": null}
+      ]
+    }
+  ]
+}

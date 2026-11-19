@@ -1,0 +1,66 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max walks around Connaught Place in Delhi, supporting a 12-year-old nimbu pani seller, dodging a persistent jewelry seller and eating ice cream with local kids. He then has rajma chawal and naan at Jain Chawal Wale and finishes with a box of sweets at Bangla Sweet House.",
+  "restaurants": [
+    {
+      "name": "Nimbu pani stall run by a 12-year-old",
+      "area": "Connaught Place",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "yeah oh very good",
+      "t": "02:54",
+      "dishes": [
+        {"name": "Nimbu pani soda", "price": "50 rupees", "verdict": "Good", "quote": "yeah oh very good", "t": "02:54", "notes": "Salty masala lemon soda; the price is as stated in a garbled exchange"}
+      ]
+    },
+    {
+      "name": "Ice cream stall (brownie ice cream bar)",
+      "area": "Connaught Place",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": "12:47",
+      "dishes": [
+        {"name": "Brownie ice cream bar", "price": "100", "verdict": null, "quote": null, "t": "12:47", "notes": "He says he is buying the same ice cream as the young kids; no opinion on the taste"}
+      ]
+    },
+    {
+      "name": "Jain Chawal Wale",
+      "area": "Connaught Place",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh that place is insane look at it so good man good food",
+      "t": "22:49",
+      "dishes": [
+        {"name": "Rajma chawal", "price": null, "verdict": "Loved it", "quote": "i'm from red beans and rice country and this is a top rated rice and bean dish for me", "t": "20:04", "notes": null},
+        {"name": "Naan platter", "price": null, "verdict": "Good", "quote": "it's a heck of a meal", "t": "21:42", "notes": "He ordered it with chole; transcript is garbled around the naan"}
+      ]
+    },
+    {
+      "name": "Bangla Sweet House",
+      "area": "Connaught Place",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "this guy has made the experience he's been a lot of fun",
+      "t": "26:27",
+      "dishes": [
+        {"name": "Milk cake", "price": null, "verdict": "Loved it", "quote": "the milk cake is my absolute favorite", "t": "25:46", "notes": null},
+        {"name": "Chum chum", "price": null, "verdict": "Good", "quote": "it's not the best one i've had but it always just hits a craving", "t": "29:37", "notes": "Piped, creamy-filled chum chum"}
+      ]
+    }
+  ]
+}

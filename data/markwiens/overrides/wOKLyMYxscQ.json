@@ -1,0 +1,116 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mumbai",
+ "summary": "Day 2 in Mumbai: chai near CST, Parsi food at Britannia and Co., pani puri at Chowpatty Beach, and grilled meat at Bademiya, plus a few attractions.",
+ "restaurants": [
+  {
+   "name": "Chai stall near Chhatrapati Shivaji Terminus (CST)",
+   "area": "CST",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chai",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Sweet and creamy"
+    }
+   ]
+  },
+  {
+   "name": "Britannia and Co. Restaurant",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Britannia and Co. is a classic restaurant in Mumbai that serves marvelous Parsi food",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Sali boti",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "outstanding dish of cubes of tender mutton in a beautifully flavorful spiced stew",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Berry pulav with chicken",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "The rice was fluffy and light, and sensational.",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Mutton dhansak",
+     "price": null,
+     "verdict": "Good",
+     "quote": "which was pretty good",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Caramel custard",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Badshah stall, Chowpatty Beach",
+   "area": "Girgaum Chowpatty",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It was fantastic.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Pani puri",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was fantastic.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Bademiya",
+   "area": null,
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "All the food I ordered was delicious",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken bhuna roll",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "I especially enjoyed the chicken bhuna roll.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

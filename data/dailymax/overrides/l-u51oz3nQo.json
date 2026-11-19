@@ -1,0 +1,50 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kolkata",
+  "summary": "In Kolkata, Max buys bread and biscuits for an elderly woman, tries fresh mangoes and a 50 rupee mango shake at street stalls, then walks to Kusum Rolls for chicken kathi rolls that he says he would walk 20 minutes for.",
+  "restaurants": [
+    {
+      "name": "Mango seller",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh look at that look at that juice thank you so much",
+      "t": "06:24",
+      "dishes": [
+        {"name": "Fresh mango", "price": "15 rupees", "verdict": "Loved it", "quote": "oh look at that look how soft that is 15 rupees that was nice look at that juice really nice very nice", "t": "05:55", "notes": null}
+      ]
+    },
+    {
+      "name": "Mango shake stall",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh that's so good really good milky so good number one number one boom",
+      "t": "10:37",
+      "dishes": [
+        {"name": "Mango shake", "price": "50", "verdict": "Loved it", "quote": "oh that was so good Indian mango oh man", "t": "09:58", "notes": "Free refill; he felt it had a lot of added sugar."}
+      ]
+    },
+    {
+      "name": "Kusum Rolls",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "this is just like something I would walk 20 minutes",
+      "t": "19:26",
+      "dishes": [
+        {"name": "Chicken egg kathi roll", "price": "80 rupees", "verdict": "Highlight", "quote": "it's like a shawarma but better", "t": "17:34", "notes": "Price of 80 rupees was quoted for a chicken roll; his roll also had egg."}
+      ]
+    }
+  ]
+}

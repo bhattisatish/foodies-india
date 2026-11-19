@@ -19,10 +19,20 @@ from pathlib import Path
 import httpx
 import yt_dlp
 
+from channels import CHANNELS, add_channel_arg, data_dir
+
 ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "videos"
+DATA = data_dir("foodloverstv")
+RAW = DATA / "raw" / "videos"
 CHANNEL = "https://www.youtube.com/@FoodLoversTV/videos"
 CHANNEL_ID = "UC-Lq6oBPTgTXT_K-ylWL6hg"
+
+
+def set_channel(slug: str) -> None:
+    global DATA, RAW, CHANNEL, CHANNEL_ID
+    c = CHANNELS[slug]
+    DATA, CHANNEL_ID = data_dir(slug), c["id"]
+    RAW, CHANNEL = DATA / "raw" / "videos", f"https://www.youtube.com/{c['handle']}/videos"
 YT_API = "https://www.googleapis.com/youtube/v3"
 KEEP = [
     "id", "title", "description", "upload_date", "timestamp", "duration",
@@ -87,7 +97,7 @@ def api_fetch(key: str) -> None:
             if not token:
                 break
         print(f"{len(ids)} uploads on channel (API)", flush=True)
-        skip_file = ROOT / "data" / "raw" / "skipped_ids.json"  # Shorts/streams already seen
+        skip_file = DATA / "raw" / "skipped_ids.json"  # Shorts/streams already seen
         skipped = set(json.loads(skip_file.read_text())) if skip_file.exists() else set()
         new = [v for v in ids if not (RAW / f"{v}.json").exists() and v not in skipped]
         print(f"{len(new)} new", flush=True)
@@ -125,14 +135,16 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--comments", action="store_true")
     ap.add_argument("--workers", type=int, default=8)
+    add_channel_arg(ap)
     args = ap.parse_args()
+    set_channel(args.channel)
     RAW.mkdir(parents=True, exist_ok=True)
     if key := os.environ.get("YOUTUBE_API_KEY"):
         api_fetch(key)
         return
     ids = list_ids()
     print(f"{len(ids)} videos on channel", flush=True)
-    (ROOT / "data" / "raw" / "video_ids.json").write_text(json.dumps(ids))
+    (DATA / "raw" / "video_ids.json").write_text(json.dumps(ids))
     done = errors = 0
     with ThreadPoolExecutor(args.workers) as pool:
         futs = {pool.submit(fetch, v, args.comments): v for v in ids}

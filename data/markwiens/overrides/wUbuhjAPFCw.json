@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kolkata",
+ "summary": "Mark Wiens eats his first pani puri (puchka) from a street vendor in Kolkata, five in a row with tamarind water.",
+ "restaurants": [
+  {
+   "name": "Puchka (pani puri) vendor in Kolkata",
+   "area": null,
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It was a culinary sensation like I'd never had before",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Pani puri (puchka)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was a culinary sensation like I'd never had before",
+     "t": null,
+     "notes": "Filled with masala potatoes and tamarind water; he ate five"
+    }
+   ]
+  }
+ ]
+}

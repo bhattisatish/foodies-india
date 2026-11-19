@@ -1,0 +1,53 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Coorg",
+ "summary": "Mark visits Coorg in Karnataka to eat the Kodava people's signature pandi curry, a pork curry, cooked by Shelly and Subbu. He also has black pepper chicken, jackfruit and a pork fry dinner.",
+ "restaurants": [
+  {
+   "name": "Kodava home meal with Shelly and Subbu",
+   "area": null,
+   "city": "Coorg",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "the flavors were totally different from any other meal in India I’ve ever had!",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Pandi curry with rice balls",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "an insanely delicious pork curry",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Black pepper chicken",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Jackfruit",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Pork fry",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "an equally magnificent local meal, with pork fry and unbelievable flavor profiles",
+     "t": null,
+     "notes": "Eaten at dinner"
+    }
+   ]
+  }
+ ]
+}

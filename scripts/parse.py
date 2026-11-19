@@ -17,14 +17,26 @@ Heuristics (descriptions span ~10 years of formats):
   most recently preceded it; the address section is excluded from that scan.
 """
 
+import argparse
 import json
 import re
+import sys
 from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "videos"
-OVERRIDES = ROOT / "data" / "overrides"
+sys.path.insert(0, str(Path(__file__).parent))
+from channels import add_channel_arg, data_dir  # noqa: E402
+
+DATA = data_dir("foodloverstv")
+RAW = DATA / "raw" / "videos"
+OVERRIDES = DATA / "overrides"
+
+
+def set_channel(slug: str) -> None:
+    global DATA, RAW, OVERRIDES
+    DATA = data_dir(slug)
+    RAW, OVERRIDES = DATA / "raw" / "videos", DATA / "overrides"
 
 RATING_RE = re.compile(r"(?<![\d.])(\d{1,2}(?:\.\d{1,2})?)\s*(?:/|out of)\s*10(?![\d])", re.I)
 MAPS_RE = re.compile(
@@ -226,7 +238,7 @@ def parse_restaurants(text: str, title: str) -> list[dict]:
             link = link.rstrip(".,;)")
             # address: same line before the link, else the nearest preceding
             # non-empty line(s) that are not the restaurant header
-            same = MAPS_RE.split(line)[0]
+            same = MAPS_RE.split(line)[0].rstrip(" (")
             same = re.sub(r"(?:google maps|location tag|maps?|location)\s*[:\-–]*\s*$", "", same, flags=re.I).strip(" ;,-–:")
             addr_lines = []
             if re.search(r"\d|,", same) and len(same) > 15:
@@ -419,6 +431,22 @@ def parse_video(v: dict) -> tuple[dict, list[dict]]:
     return video, out
 
 
+VERDICTS = {  # verdict label -> sortable level, for channels that don't score out of 10
+    "Highlight": 5, "Loved it": 4, "Good": 3, "Mixed": 2, "Not for me": 1,
+}
+
+
+def norm_dish(d: dict) -> dict:
+    out = {k: d.get(k) for k in ("name", "rating", "price", "notes")}
+    if d.get("verdict") in VERDICTS:
+        out["verdict"] = d["verdict"]
+        out["rating"] = VERDICTS[d["verdict"]] if d.get("rating") is None else d["rating"]
+    for k in ("quote", "t"):
+        if d.get(k):
+            out[k] = d[k]
+    return out
+
+
 def apply_override(vid: str, video: dict, rests: list[dict]) -> tuple[dict, list[dict]]:
     f = OVERRIDES / f"{vid}.json"
     if not f.exists():
@@ -427,30 +455,47 @@ def apply_override(vid: str, video: dict, rests: list[dict]) -> tuple[dict, list
     if "restaurants" in o:
         rests = []
         for n, r in enumerate(o["restaurants"]):
-            rests.append({
+            rec = {
                 "id": f"{vid}-{n}", "video_id": vid, "name": r.get("name"), "address": r.get("address"),
                 "phone": r.get("phone"), "city": r.get("city") or guess_city(r.get("address")),
-                "maps_link": r.get("maps_link"), "dishes": r.get("dishes", []),
-            })
+                "maps_link": r.get("maps_link"), "dishes": [norm_dish(d) for d in r.get("dishes", [])],
+            }
+            for k in ("area", "state", "country", "quote", "t"):
+                if r.get(k):
+                    rec[k] = r[k]
+            if r.get("verdict") in VERDICTS:
+                rec["verdict"] = r["verdict"]
+            rests.append(rec)
         video["n_restaurants"] = len(rests)
         video["n_dishes"] = sum(len(r["dishes"]) for r in rests)
         video["unassigned_dishes"] = []
         video["override"] = o.get("source", "manual")
         video["note"] = o.get("note")
+        for k in ("country", "place", "summary"):
+            if o.get(k):
+                video[k] = o[k]
     return video, rests
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    add_channel_arg(ap)
+    set_channel(ap.parse_args().channel)
     videos, restaurants = [], []
+    cfile = DATA / "country.json"  # {video_id: {country, place}} from the classification pass
+    countries = json.loads(cfile.read_text()) if cfile.exists() else {}
     for f in sorted(RAW.glob("*.json")):
         v = json.loads(f.read_text())
         video, rests = parse_video(v)
+        if v["id"] in countries:
+            video["country"] = countries[v["id"]].get("country")
+            video["place"] = countries[v["id"]].get("place")
         video, rests = apply_override(v["id"], video, rests)
         videos.append(video)
         restaurants += rests
     videos.sort(key=lambda x: x["date"] or "", reverse=True)
-    (ROOT / "data" / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1))
-    (ROOT / "data" / "restaurants.json").write_text(json.dumps(restaurants, ensure_ascii=False, indent=1))
+    (DATA / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1))
+    (DATA / "restaurants.json").write_text(json.dumps(restaurants, ensure_ascii=False, indent=1))
     nd = sum(len(r["dishes"]) for r in restaurants)
     print(f"{len(videos)} videos -> {len(restaurants)} restaurants, {nd} rated dishes")
     print(f"  videos with ratings: {sum(1 for v in videos if v['n_dishes'])}")

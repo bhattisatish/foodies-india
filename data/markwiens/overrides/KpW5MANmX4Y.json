@@ -1,0 +1,87 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Bengaluru",
+ "summary": "Mark does a biryani tour around Bengaluru with Kripal, trying three styles. He starts with the early morning Hoskote mutton dum biryani, then Bengaluru Muslim style biryani at Taj Hotel and donne biryani at Shivaji Military Hotel.",
+ "restaurants": [
+  {
+   "name": "Mani Biryani Hotel",
+   "area": "Hoskote",
+   "city": "Hoskote",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/9KuqQerGdcuTyk8D7",
+   "verdict": "Highlight",
+   "quote": "Their Hoskote mutton dum biryani is one of the best plates of biryani I’ve ever had.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Hoskote mutton dum biryani",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "one of the best plates of biryani I’ve ever had",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Taj Hotel",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/4DuCEPVGVDbBbNhr7",
+   "verdict": "Loved it",
+   "quote": "The result is spectacular, extremely fluffy rice",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Bengaluru Muslim style biryani",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "The result is spectacular, extremely fluffy rice, rich from the yogurt and ghee",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Shivaji Military Hotel",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/bvJu1YdnTvxeJnGL8",
+   "verdict": "Loved it",
+   "quote": "it’s one of the best restaurants in all of Bengaluru",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Donne biryani",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It’s astoundingly delicious",
+     "t": null,
+     "notes": "Served in a leaf"
+    },
+    {
+     "name": "Meatballs",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Peppery masala fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

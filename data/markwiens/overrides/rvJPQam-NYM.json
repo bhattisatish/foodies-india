@@ -1,0 +1,113 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Bengaluru",
+ "summary": "Mark Wiens tours five unusual street food stops in Bengaluru with a local guide, including gobi manchurian, capsicum bajji, egg fried rice with egg curry, coconut-shell idli and avarekai dosa.",
+ "restaurants": [
+  {
+   "name": "Raja Gobi JP Nagar",
+   "area": "JP Nagar",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/SeN5WKLCL4vx5VjW6",
+   "verdict": "Loved it",
+   "quote": "something out of this world tasty",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Gobi Manchurian",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "something out of this world tasty",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Madhavan Park Bajji Shop",
+   "area": "Madhavan Park",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/4MycMXHyWqSqD6De6",
+   "verdict": "Loved it",
+   "quote": "Really delicious and a genius street food snack.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Capsicum bajji",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "Really delicious and a genius street food snack.",
+     "t": null,
+     "notes": "Whole deep fried bell pepper"
+    }
+   ]
+  },
+  {
+   "name": "Uncle Egg Rice Corner",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/NpXWa5aRseQewE1Y8",
+   "verdict": "Loved it",
+   "quote": "humble everyday ingredients, transformed into something spectacular",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Egg fried rice with hard boiled egg curry",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "The cooking skills and knowledge of the spice combinations are incredible.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Jagli Tindi",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/fyFw4VMcweg7sm6d7",
+   "verdict": "Highlight",
+   "quote": "outstanding idli that is steamed in a coconut shell. It’s something you have to try when you visit Bengaluru.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Idli steamed in a coconut shell",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "outstanding idli that is steamed in a coconut shell",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Shree Vasavi Condiments",
+   "area": "VV Puram Food Street",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/dkkkdUugXXbKSDwu5",
+   "verdict": "Loved it",
+   "quote": "It’s unlike any other dosa I’ve ever had, and incredibly tasty!",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Avarekai dosa",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It’s unlike any other dosa I’ve ever had, and incredibly tasty!",
+     "t": null,
+     "notes": "Made with hyacinth beans, fried in ghee"
+    }
+   ]
+  }
+ ]
+}

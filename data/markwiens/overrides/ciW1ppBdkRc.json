@@ -1,0 +1,129 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mangalore",
+ "summary": "Mark tours Mangalore street food and breakfast spots before eating the original ghee roast chicken at Shetty Lunch Home, which invented the dish. The ghee roast comes with neer dosa and chicken kori roti.",
+ "restaurants": [
+  {
+   "name": "Lakshmi Nivas KT Hotel",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/3uSRd44Y1yahgTQ69",
+   "verdict": "Loved it",
+   "quote": "This place is legendary and highly recommended when you’re in Mangalore.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "KT (Kalladka Tea)",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Milk and tea separate in the cup"
+    },
+    {
+     "name": "Mangalore bun",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Fried bun sweetened with ripe banana"
+    }
+   ]
+  },
+  {
+   "name": "Sitharam Chat Charmuri Corner",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/VrvGRHcF3JxqJH1h8",
+   "verdict": "Good",
+   "quote": "this is a perfect place to try it",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Charmuri",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Rice puffs, egg, mango and masala"
+    }
+   ]
+  },
+  {
+   "name": "Pabba’s Ice Cream",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/BYtxC8UnobE7AdXD8",
+   "verdict": "Loved it",
+   "quote": "the best thing was their paan ice cream, which tasted exactly like a paan",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Paan ice cream",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the best thing was their paan ice cream",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Mirchi bajji stall at KSRTC Bus Stand",
+   "area": "KSRTC Bus Stand",
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mirchi bajji",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Fried green peppers"
+    }
+   ]
+  },
+  {
+   "name": "Shetty Lunch Home",
+   "area": null,
+   "city": "Mangalore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/nNGbskPGVnf66CDw8",
+   "verdict": "Highlight",
+   "quote": "Shetty Lunch Home is a legendary restaurant and a place you have to eat when you’re in Mangalore, India.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken ghee roast with neer dosa",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "The combination was unbelievably delicious.",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Chicken kori roti",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Roti is crispy before it is mixed with the gravy"
+    }
+   ]
+  }
+ ]
+}

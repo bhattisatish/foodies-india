@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Varanasi",
+ "summary": "Mark tries baati chokha, small grilled garam masala-filled round rotis, from a street vendor on the burning ghat lane in Varanasi. A funeral procession passes while he eats.",
+ "restaurants": [
+  {
+   "name": "Baati chokha vendor on the burning ghat lane",
+   "area": "Burning ghat funeral lane",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "I really enjoyed these baati chokha's so much that I ended up eating a few of them",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Baati chokha (round roti)",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "I was actually surprised at just how good these little roti balls were",
+     "t": null,
+     "notes": "Served with green chili sauce, green chili and red onion"
+    }
+   ]
+  }
+ ]
+}

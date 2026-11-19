@@ -1,0 +1,98 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mysuru",
+  "summary": "Max and local friends eat a traditional South Indian breakfast in Mysuru, then try dry gobi, an unusual pani puri and hot jalebi before a mackerel and pomfret lunch at Puji's Fish Land on the road to Bangalore. The day ends with dosa, vada and ghee idli at Rameshwaram Cafe in Bengaluru.",
+  "restaurants": [
+    {
+      "name": "Traditional South Indian breakfast spot (Mysuru)",
+      "area": null,
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Honestly, it's actually really clean in here as well",
+      "t": "05:30",
+      "dishes": [
+        {"name": "Masala dosa with chutney", "price": null, "verdict": "Loved it", "quote": "This is delicious dosa. It's so free. It's so crunchy, but it's not too thin.", "t": "04:33", "notes": "Whole breakfast for the table came to 326 rupees including idli, rice bath, sweets and filter coffee."},
+        {"name": "Idli", "price": null, "verdict": "Loved it", "quote": "Honestly, it's just something about that texture is incredible.", "t": "08:04", "notes": null},
+        {"name": "Rice bath (masala rice)", "price": null, "verdict": "Mixed", "quote": "It's nice, but it's not biryani.", "t": "09:54", "notes": null}
+      ]
+    },
+    {
+      "name": "Usman Dry Gobi",
+      "area": null,
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "It's really good, but I'm surprised like the line.",
+      "t": "21:19",
+      "dishes": [
+        {"name": "Dry gobi (fried cauliflower)", "price": null, "verdict": "Good", "quote": "it's beautifully spiced. I I like what he's done to the batter. There's heat coming from it. Extreme crunch.", "t": "20:25", "notes": "City inferred; transcript does not state where the stall is."}
+      ]
+    },
+    {
+      "name": "Bangarpet pani puri stall",
+      "area": null,
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "It's not the flavor I was expecting.",
+      "t": "23:23",
+      "dishes": [
+        {"name": "Bangarpet pani puri", "price": null, "verdict": "Mixed", "quote": "It's almost got like a like cinnamon red hot flavor to it.", "t": "23:23", "notes": "Pea-based masala and clear water; local friend calls it her favourite."}
+      ]
+    },
+    {
+      "name": "Hot jalebi and samosa shop",
+      "area": null,
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Not too sweet either.",
+      "t": "25:24",
+      "dishes": [
+        {"name": "Hot jalebi", "price": null, "verdict": "Good", "quote": "Not too sweet either. Sometimes you get so much sweetness.", "t": "25:24", "notes": "City inferred."}
+      ]
+    },
+    {
+      "name": "Puji's Fish Land",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "That's just one of the top like nonveings I've eaten India. That was definitely top five and maybe even top three.",
+      "t": "28:12",
+      "dishes": [
+        {"name": "Mackerel ghee roast", "price": null, "verdict": "Highlight", "quote": "I like the flavor of the ghee roast better. I like macro better.", "t": "29:03", "notes": "Served with dosa. Whole meal came to 1,952 rupees; host rated it 10 out of 10. Located on the road between Mysuru and Bangalore."},
+        {"name": "Pomfret tawa masala fry", "price": null, "verdict": "Good", "quote": "The palm fruit's a good choice for the", "t": "28:34", "notes": null},
+        {"name": "Anjal tawa fry", "price": null, "verdict": "Good", "quote": "So nice to eat this after mackerel.", "t": "29:20", "notes": null}
+      ]
+    },
+    {
+      "name": "Rameshwaram Cafe",
+      "area": null,
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Probably one of the most popular uh I guess it's a chain.",
+      "t": "30:02",
+      "dishes": [
+        {"name": "Mini vada sambar", "price": null, "verdict": "Loved it", "quote": "Honestly, underrated sunbar is so good.", "t": "31:11", "notes": null},
+        {"name": "Open butter masala dosa", "price": null, "verdict": "Loved it", "quote": "this one was really special to me.", "t": "32:29", "notes": null},
+        {"name": "Ghee podi idli", "price": null, "verdict": "Loved it", "quote": "Soft, fluffy, nice granular texture from the Italy. Beautifully done.", "t": "34:52", "notes": null}
+      ]
+    }
+  ]
+}

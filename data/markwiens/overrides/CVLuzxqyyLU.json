@@ -1,0 +1,53 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kozhikode",
+ "summary": "Mark eats at a home-style restaurant in the jungle near Kozhikode, Kerala, where Uncle fries rice flour pancakes over a coconut shell fire. The meal of fish fry, fish curry, cassava mash and pancakes is served on a banana leaf.",
+ "restaurants": [
+  {
+   "name": "Homely restaurant in the jungle near Kozhikode",
+   "area": null,
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Eating on a banana leaf, in the jungle of Kerala, with great friends, and amazing hosts, made the experience even better.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Rice flour pancake",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Fried on a clay pan over a coconut shell fire. Total price - 460 INR ($6.45) for everything (6 people)"
+    },
+    {
+     "name": "Cassava mash with beans and coconut",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Fish fry",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "another astoundingly delicious fish fry",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Fish curry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

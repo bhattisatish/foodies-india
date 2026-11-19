@@ -1,0 +1,169 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Bengaluru",
+ "summary": "Mark tours legendary Bengaluru eateries with Kripal, from idli-vada breakfast and the crispy dosa at Vidyarthi Bhavan to meat dishes with ragi mudde. The day ends with chaats and filter coffee.",
+ "restaurants": [
+  {
+   "name": "Brahmins' Coffee Bar",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/MXyLtSQguXx84P698",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Idli and vada with coconut chutney",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Vidyarthi Bhavan",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/765rR92cZZev3VUXA",
+   "verdict": "Loved it",
+   "quote": "Perhaps the most famous restaurant in Bengaluru",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Masala dosa",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "The masala dosa here is a must eat!",
+     "t": null,
+     "notes": "Cooked pancake style and fried in ghee until unbelievably crispy"
+    }
+   ]
+  },
+  {
+   "name": "Gowdara Mudde Mane",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/zxZRdHFifEV2gvjD6",
+   "verdict": "Highlight",
+   "quote": "If you love all things meat, eat at Gowdara Mudde Mane when you’re in Bangalore is a must.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Green masala chops",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Meatballs",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Described as the spiciest meatballs"
+    },
+    {
+     "name": "Mutton fry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Shanks",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Ragi mudde",
+     "price": null,
+     "verdict": null,
+     "quote": "you must try their ragi mudde",
+     "t": null,
+     "notes": "Finger millet dough"
+    }
+   ]
+  },
+  {
+   "name": "AraLimara Paanipuri",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/bFcsPKT6CHtn12kh8",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Dahi puri",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Masala puri",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Bhel puri",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Pani puri",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Namma Filter Coffee",
+   "area": null,
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/LELanmHgwPfYEJpk6",
+   "verdict": "Loved it",
+   "quote": "at Namma Filter Coffee, they do it best!",
+   "t": null,
+   "dishes": [
+    {
+     "name": "South Indian filter coffee",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "they do it best!",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

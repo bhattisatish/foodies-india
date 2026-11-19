@@ -1,0 +1,92 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Ahmedabad",
+  "summary": "Max visits Ahmedabad's night food street (Manek Chowk, written as 'note choke' in the transcript) a little early and is adopted by a group of locals, including a Canada-based visitor, who feed him. He eats pav bhaji with garlic chutney, dosa, an ice cream pineapple cheese sandwich, chaat and a chunky coffee, and says the hospitality is what makes the night special.",
+  "restaurants": [
+    {
+      "name": "Mukhwas and dried fruit stall",
+      "area": "Manek Chowk",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I think the spicy salty ones are probably my favorite like the ones with the nuts",
+      "t": "11:10",
+      "dishes": [
+        {"name": "Mukhwas, spiced nuts and dried mango", "price": null, "verdict": "Good", "quote": "I think the spicy salty ones are probably my favorite like the ones with the nuts", "t": "11:10", "notes": "The seller gave him many samples; he bought dried mango and other mouth fresheners by weight"}
+      ]
+    },
+    {
+      "name": "Mahalakshmi Pav Bhaji",
+      "area": "Manek Chowk",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "that our budgie was amazing",
+      "t": "29:56",
+      "dishes": [
+        {"name": "Pav bhaji with garlic chutney", "price": null, "verdict": "Loved it", "quote": "butter and pav bhaji to me are just like a match made in heaven I love that", "t": "26:31", "notes": "He says he can't have pav bhaji without the garlic chutney anymore"}
+      ]
+    },
+    {
+      "name": "Dosa stall (coal-fired)",
+      "area": "Manek Chowk",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "thanks boss very good that was delicious",
+      "t": "36:42",
+      "dishes": [
+        {"name": "Dosa", "price": null, "verdict": "Loved it", "quote": "thanks boss very good that was delicious", "t": "36:42", "notes": "Cooked over coals; the stall also made spiderweb-style and cheese dosas"}
+      ]
+    },
+    {
+      "name": "Ice cream sandwich stall",
+      "area": "Manek Chowk",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "that sandwich place is fun ice cream pineapple cheese is a must but be ready it is cheesy sweet and heavy",
+      "t": "45:02",
+      "dishes": [
+        {"name": "Ice cream pineapple cheese sandwich", "price": null, "verdict": "Loved it", "quote": "that was one of the more like Unique Sweets I've had", "t": "41:06", "notes": "Triple-layer sandwich with cheese, canned pineapple and ice cream; he shared it with the locals"}
+      ]
+    },
+    {
+      "name": "Chaat and pani puri stall",
+      "area": "Manek Chowk",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "that was delicious like almost like a beetroot juice flavor coming from one of those sauces",
+      "t": "46:35",
+      "dishes": [
+        {"name": "Basket chaat", "price": null, "verdict": "Good", "quote": "I really like the basket shot kind of crunches it's a lot thicker", "t": "47:07", "notes": "Potato and chickpea in a crunchy basket, topped with beetroot and coriander"}
+      ]
+    },
+    {
+      "name": "Chunky coffee shop (open since 1947)",
+      "area": "Manek Chowk",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh that's really really good",
+      "t": "52:22",
+      "dishes": [
+        {"name": "Cold coffee with chocolate chunks", "price": null, "verdict": "Loved it", "quote": "that's the first time I've ever had chocolate chunks of coffee before wow", "t": "53:10", "notes": "The shop makes its coffee fresh daily; he also notes a very strong pistachio flavour"}
+      ]
+    }
+  ]
+}

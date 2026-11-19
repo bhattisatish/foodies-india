@@ -1,0 +1,58 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Kolkata",
+ "summary": "Mark visits Territy Bazar, an early morning Chinese Indian street food market on Sun Yat Sen street in Kolkata. He eats fish balls and fried pork momos, then a bowl of fish ball soup.",
+ "restaurants": [
+  {
+   "name": "Dumpling vendor at Territy Bazar",
+   "area": "Territy Bazar, Sun Yat Sen street",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "Both of what he was serving that day came piping hot and were served with a lovely chili sauce that was delicious.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fish balls",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Fried pork momos",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Fish ball soup stall at Territy Bazar",
+   "area": "Territy Bazar, Sun Yat Sen street",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "Since it was a cold morning in Kolkata, the soup was incredible!",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fish ball soup",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "the soup was incredible!",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Delhi",
+ "summary": "During Ramadan Mark has iftar at Jama Masjid in Old Delhi, then eats his way through kebabs, Karim Hotel dishes, butter chicken, fried chicken, biryani and a sweet samosa. The tour was arranged by Anubhav Sapra.",
+ "restaurants": [
+  {
+   "name": "Jama Masjid iftar",
+   "area": "Jama Masjid",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It was a beautiful moment, sitting together with 30,000 people sharing dates, fruits, samosas, and pakoras.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Iftar dates, fruits, samosas and pakoras",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Qureshi Kabab Corner",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "First up for some of the best seekh kebabs at Qureshi Kabab Corner.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Seekh kebab",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "some of the best seekh kebabs",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Karim Hotel",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken burra",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Brain curry",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Mutton korma",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Chicken ishtoo",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Aslam Chicken",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "For one of the world’s most buttery butter chicken you have to go to Aslam.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Butter chicken",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "one of the world’s most buttery butter chicken",
+     "t": null,
+     "notes": "Grilled chicken drenched in yoghurt and cream, masala, submerged in melted butter"
+    }
+   ]
+  },
+  {
+   "name": "Haji Mohd. Hussain",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "This is one of the most legendary places to eat in Old Delhi",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Fried chicken",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "triple fried to give it insane crispiness",
+     "t": null,
+     "notes": "Served with tangy chutney"
+    }
+   ]
+  },
+  {
+   "name": "Taufiq Biryani",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Good",
+   "quote": "It was all about the pickle achar that gave it so much flavor.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Delhi biryani",
+     "price": null,
+     "verdict": "Good",
+     "quote": "It was all about the pickle achar that gave it so much flavor.",
+     "t": null,
+     "notes": "First time trying this style"
+    }
+   ]
+  },
+  {
+   "name": "Meetha samosa vendor in Old Delhi",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Meetha samosa",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Sweet samosa filled with mild solids"
+    }
+   ]
+  }
+ ]
+}

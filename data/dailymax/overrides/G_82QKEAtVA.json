@@ -1,0 +1,36 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max wanders Sarafa Bazaar in Indore looking for garadu and ends up at an elderly vendor's stall for grated corn chaat, which the vendor will not let him pay for. He then tries a liquid-nitrogen smoke paan before taking selfies with locals.",
+  "restaurants": [
+    {
+      "name": "Cha Cha's grated corn and garadu stall, Sarafa Bazaar",
+      "area": "Sarafa Bazaar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "this right here maybe better than corn on the cob it is buttery it's salty it's sweet",
+      "t": "04:24",
+      "dishes": [
+        {"name": "Grated corn chaat", "price": null, "verdict": "Loved it", "quote": "this right here maybe better than corn on the cob it is buttery it's salty it's sweet", "t": "04:24", "notes": "Free of charge; the vendor refused payment"}
+      ]
+    },
+    {
+      "name": "Smoke paan stall, Sarafa Bazaar",
+      "area": "Sarafa Bazaar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "nice sweet flavorful little minty sweet with the liquid nitrogen you have to be careful cannot close your mouth",
+      "t": "08:57",
+      "dishes": [
+        {"name": "Smoke paan", "price": "100 rupees", "verdict": "Good", "quote": "nice sweet flavorful little minty sweet with the liquid nitrogen you have to be careful cannot close your mouth", "t": "08:57", "notes": "Paan served with liquid nitrogen smoke"}
+      ]
+    }
+  ]
+}

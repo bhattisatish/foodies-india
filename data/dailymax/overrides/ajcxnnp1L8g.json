@@ -1,0 +1,128 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kochi",
+  "summary": "Max spends several days in Kochi, Kerala, starting with a stay at the Taj Malabar, where he eats at the Rice Boat restaurant and orders an in-room thali. He then eats through Kochi with a puri sev breakfast, an avocado shake, a Malabar-style chicken biryani, banana chips and a cold boost.",
+  "restaurants": [
+    {
+      "name": "Rice Boat, Taj Malabar",
+      "area": "Willingdon Island",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "It's gonna be a good dinner!",
+      "t": "09:09",
+      "dishes": [
+        {"name": "Crab triangle", "price": null, "verdict": "Good", "quote": "Pretty tasty bite!", "t": "07:13", "notes": "Cheesy crab puff pastry starter."},
+        {"name": "Kerala-style squid and grilled prawns", "price": null, "verdict": "Loved it", "quote": "It's actually really delicious!", "t": "08:32", "notes": null},
+        {"name": "Blue ocean crab and coconut soup", "price": null, "verdict": "Good", "quote": "It's something unique that I've never had!", "t": "09:44", "notes": null},
+        {"name": "Sea bass, masala grilled and pollichathu", "price": null, "verdict": "Loved it", "quote": "I could eat this every single day", "t": "10:24", "notes": null},
+        {"name": "Kerala paratha with prawn curry and string hoppers", "price": null, "verdict": "Loved it", "quote": "this is some of my favorite stuff!", "t": "11:55", "notes": null},
+        {"name": "Coconut ice cream", "price": null, "verdict": "Loved it", "quote": "Coconut ice cream is actually bomb! It's really good!", "t": "12:36", "notes": "Served with coconut souffle and pradhaman."}
+      ]
+    },
+    {
+      "name": "Taj Malabar tea time",
+      "area": "Willingdon Island",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": null,
+      "dishes": [
+        {"name": "Banana fritter", "price": null, "verdict": "Loved it", "quote": "This banana fritter... I may go- Get a few more of these!", "t": "05:26", "notes": null}
+      ]
+    },
+    {
+      "name": "Taj Malabar in-room dining",
+      "area": "Willingdon Island",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "everything I've had- Has been absolutely delicious!",
+      "t": "14:55",
+      "dishes": [
+        {"name": "Thali on steroids (dal shorba, fish curry, rogan josh, dal makhani, pilaf, naan, chicken tikka, gulab jamun)", "price": "₹4,400", "verdict": "Loved it", "quote": "Beautiful feast!", "t": "16:53", "notes": "Price said as \"₹4, 400\"."},
+        {"name": "Fish curry", "price": null, "verdict": "Highlight", "quote": "That's one of the best fish curries I've ever had!", "t": "16:23", "notes": null},
+        {"name": "Dal makhani", "price": null, "verdict": "Mixed", "quote": "Something's not quite right- The texture's not quite right...", "t": "15:49", "notes": "Host thought it needed more ghee."}
+      ]
+    },
+    {
+      "name": "Vijaya Lakshmi Bhavan",
+      "area": null,
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Puri sev was phenomenal",
+      "t": "20:37",
+      "dishes": [
+        {"name": "Puri sev (puri with potato masala and coconut chutney)", "price": null, "verdict": "Loved it", "quote": "Absolutely crushed it- And I'm looking around for more!", "t": "20:11", "notes": null},
+        {"name": "Coffee", "price": null, "verdict": "Loved it", "quote": "This coffee is delicious!", "t": "20:11", "notes": null}
+      ]
+    },
+    {
+      "name": "Rinoos Cool Bar",
+      "area": "Fort Kochi",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Nice shake That's okay That's good",
+      "t": "27:54",
+      "dishes": [
+        {"name": "Avocado shake", "price": "₹70", "verdict": "Good", "quote": "Very buttery, silky, creamy", "t": "26:53", "notes": null}
+      ]
+    },
+    {
+      "name": "Ojeen",
+      "area": "Broadway",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "Very delicious biryani!",
+      "t": "35:07",
+      "dishes": [
+        {"name": "Malabar-style chicken kabsa biryani", "price": null, "verdict": "Highlight", "quote": "This biriyani is almost psychedelic!", "t": "34:40", "notes": null}
+      ]
+    },
+    {
+      "name": "Malabar Chips",
+      "area": "Broadway",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "I mean, they're delicious I just... I want more flavor",
+      "t": "44:55",
+      "dishes": [
+        {"name": "Kerala banana chips", "price": "₹105", "verdict": "Mixed", "quote": "I just- Was expecting a heavier hand with the seasoning", "t": "44:55", "notes": "Eaten back at the hotel; the price may belong to the chips or another item."}
+      ]
+    },
+    {
+      "name": "Tea Capital",
+      "area": null,
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "That hits the spot",
+      "t": "48:34",
+      "dishes": [
+        {"name": "Cold boost", "price": "₹60", "verdict": "Good", "quote": "It's actually what I needed", "t": "47:37", "notes": "Cold Horlicks-style drink, compared to a Starbucks Frappuccino."}
+      ]
+    }
+  ]
+}

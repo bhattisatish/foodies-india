@@ -1,0 +1,92 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max McFarlin spends a hot day in Lajpat Nagar, Delhi, shopping for nuts, clothes and shoes and trying coconut water, lemon soda, chuski, chilli paneer momos, ram laddu and kulfi. He also stays in a $30 Airbnb and chats with an Afghan student.",
+  "restaurants": [
+    {
+      "name": "Coconut seller, Lajpat Nagar",
+      "area": "Lajpat Nagar",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Not too sweet. The main thing refreshing Delhi during summer",
+      "t": "01:00",
+      "dishes": [
+        {"name": "Coconut water", "price": "70", "verdict": "Good", "quote": "Very good! Very nice!", "t": "01:00", "notes": "Price spoken as 70 (rupees)."}
+      ]
+    },
+    {
+      "name": "Lemon soda stall, Lajpat Nagar",
+      "area": "Lajpat Nagar",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "so good very nice thank you brother",
+      "t": "21:34",
+      "dishes": [
+        {"name": "Lemon soda", "price": "30 rupees", "verdict": "Good", "quote": "so good very nice thank you brother", "t": "21:34", "notes": null}
+      ]
+    },
+    {
+      "name": "Chuski stall, Lajpat Nagar",
+      "area": "Lajpat Nagar",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "not only the drink to cool me down but i need a good interaction like that man",
+      "t": "26:27",
+      "dishes": [
+        {"name": "Kala khatta chuski", "price": "50 rupees", "verdict": "Good", "quote": "a little more fruity a little tartness to it though", "t": "25:45", "notes": null}
+      ]
+    },
+    {
+      "name": "Dolma Aunty Momos",
+      "area": "Lajpat Nagar",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "i'm excited for these momos. been craving some momos",
+      "t": "28:43",
+      "dishes": [
+        {"name": "Chilli paneer momos", "price": null, "verdict": "Loved it", "quote": "but they are delicious, it's spicy, it's hot", "t": "33:10", "notes": "Stir-fried in chilli sauce, so it took about five minutes."}
+      ]
+    },
+    {
+      "name": "Ram laddu stall, Lajpat Nagar",
+      "area": "Lajpat Nagar",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "maybe my favorite find for a while",
+      "t": "49:56",
+      "dishes": [
+        {"name": "Ram laddu", "price": null, "verdict": "Loved it", "quote": "that is delicious. that's why everybody's coming in here", "t": "48:54", "notes": "Fried lentil fritters with chutneys; host warns it is very hot."}
+      ]
+    },
+    {
+      "name": "Kulfi cart, Lajpat Nagar",
+      "area": "Lajpat Nagar",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "it really does taste like all the indian sweets just in like cold ice cream form",
+      "t": "54:17",
+      "dishes": [
+        {"name": "Almond and cashew kulfi", "price": "50", "verdict": "Loved it", "quote": "it tastes like all the indian sweets it was cool and refreshing", "t": "53:47", "notes": "Vendor has sold for 35 years. Price spoken as 50 (rupees)."}
+      ]
+    }
+  ]
+}

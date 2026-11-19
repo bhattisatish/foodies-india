@@ -1,0 +1,79 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mumbai",
+ "summary": "Mark spends his last day in Mumbai eating street food. He has a paneer tikka dosa at Anand Stall, pav bhaji and bhel puri at Juhu Beach, and sev puri at 6th Road Sev Puri before flying to Muscat.",
+ "restaurants": [
+  {
+   "name": "Anand Stall",
+   "area": "Near Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "one of the best street food dosas in Mumbai",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Paneer tikka dosa",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "It was incredibly delicious, one of the best street foods I ate in Mumbai.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Street food stalls at Juhu Beach",
+   "area": "Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Pav bhaji",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Bhel puri",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It was awesome, and made a fantastic beach snack.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "6th Road Sev Puri",
+   "area": "6th Road, near Juhu Beach",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "It’s the best sev puri I’ve ever had.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Sev puri",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "It’s the best sev puri I’ve ever had. The combination of chutneys and the toppings were sensational.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

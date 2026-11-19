@@ -1,0 +1,166 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Mysore",
+ "summary": "Mark does a Mysore food tour with Ebbin, from the original Mylari dosa and mutton pilav to Mysore Pak, dry gobi and tomato bath. It ends with masala puri and a badam shake.",
+ "restaurants": [
+  {
+   "name": "Old Original Hotel Vinayaka Mylari",
+   "area": null,
+   "city": "Mysore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/73Mks2QgFTGMLSHE9",
+   "verdict": "Loved it",
+   "quote": "It’s something truly magical.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mylari dosa",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "It’s something truly magical.",
+     "t": null,
+     "notes": "Thicker, pancake-like, rich from ghee and butter"
+    },
+    {
+     "name": "Idli",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "extremely fluffy and tasty Idli",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Hotel Hanumanthu",
+   "area": null,
+   "city": "Mysore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/CHxfQHSGbwr3nTK99",
+   "verdict": "Loved it",
+   "quote": "It looks simple, but the flavor is unparalleled.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mutton pilav",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "Their pilav is unbelievably fragrant with herbs and green chilies, ginger and garlic.",
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Brain masala",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Mutton chops",
+     "price": null,
+     "verdict": null,
+     "quote": "The freshness of the meat stands out.",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Guru Sweet Mart",
+   "area": null,
+   "city": "Mysore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/ujwxXfnbsA4ujSQW8",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Mysore Pak",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Usman Dry Gobi",
+   "area": null,
+   "city": "Mysore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/HjprgEzcZ5P23jyU8",
+   "verdict": "Loved it",
+   "quote": "Cauliflower is turned into something truly magical and spectacular at Usman Dry Gobi.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Dry gobi",
+     "price": null,
+     "verdict": "Loved it",
+     "quote": "something truly magical and spectacular",
+     "t": null,
+     "notes": "Chickpea flour and masala coating, with chutney"
+    }
+   ]
+  },
+  {
+   "name": "Annapoorneshwari Fast Food",
+   "area": null,
+   "city": "Mysore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Tomato bath",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Similar to a tomato rice pilav"
+    }
+   ]
+  },
+  {
+   "name": "Masala puri and badam shake stop in Mysore",
+   "area": null,
+   "city": "Mysore",
+   "state": "Karnataka",
+   "address": null,
+   "maps_link": null,
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Masala puri",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Badam shake",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Sweet"
+    }
+   ]
+  }
+ ]
+}

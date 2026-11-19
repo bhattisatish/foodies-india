@@ -1,0 +1,121 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Delhi",
+ "summary": "Mark Wiens eats his way through Old Delhi with a local food guide. Stops include kachori, chicken curry at a Sadar Bazar dhaba, chole bhature, palak paneer and rajma, and a nihari that sells out in 30 minutes.",
+ "restaurants": [
+  {
+   "name": "Old Fateh Chand ki Kachori",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/jFHspcpsbW2ScDZM7",
+   "verdict": "Highlight",
+   "quote": "one of the greatest Indian street foods on earth, kachori filled with seasoned chickpeas, tamarind and mint chutney and ginger, wow amazing",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kachori",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "one of the greatest Indian street foods on earth",
+     "t": null,
+     "notes": "Filled with seasoned chickpeas, with tamarind and mint chutney and ginger"
+    }
+   ]
+  },
+  {
+   "name": "Ashok And Ashok Meat Dhaba",
+   "area": "Sadar Bazar, Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/UdTXRYDUnKNuuBh87",
+   "verdict": "Highlight",
+   "quote": "probably the best chicken curry I’ve had in my life",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chicken curry",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "probably the best chicken curry I’ve had in my life",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Nand Di Hatti",
+   "area": "Sadar Bazar, Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/7NsvD277NSuRkp686",
+   "verdict": "Highlight",
+   "quote": "Delhi’s best chole bhature, which is one of the national dishes",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chole bhature",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "Delhi’s best chole bhature, which is one of the national dishes",
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Shivram's 232",
+   "area": null,
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/JozuxpVWio9QDLxm9",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Palak paneer",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Rajma with rice",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Kallu Nihari",
+   "area": "Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": "https://maps.app.goo.gl/ji4NoDZ2eV9fi4ue7",
+   "verdict": "Highlight",
+   "quote": "you have to fight to get a plate, and it’s completely worth it",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Nihari",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "Nihari is one of the world’s greatest meat dishes, a slow cooked stew that melts in your mouth with ginger",
+     "t": null,
+     "notes": "Opens 5:30 pm, sells out in about 30 minutes"
+    }
+   ]
+  }
+ ]
+}

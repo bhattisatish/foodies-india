@@ -1,0 +1,29 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Delhi",
+ "summary": "Mark Wiens tries kulle (fruit) chaat at Hira Lal Chaat Wala, a stall near Chawri Bazar in Old Delhi. Fruit and vegetable cups are filled with spices, lime juice, chickpeas and pomegranate seeds.",
+ "restaurants": [
+  {
+   "name": "Hira Lal Chaat Wala",
+   "area": "Chawri Bazar, Old Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Highlight",
+   "quote": "Kulle fruit chaat was easily one of the most amazing Delhi street food snacks that I ate during my entire visit to the city.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kulle chaat (fruit chaat)",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "Kulle fruit chaat was easily one of the most amazing Delhi street food snacks that I ate during my entire visit to the city.",
+     "t": null,
+     "notes": "Tomato, cucumber, mandarin orange and potato cups; the tomato and mandarin were particularly delicious"
+    }
+   ]
+  }
+ ]
+}

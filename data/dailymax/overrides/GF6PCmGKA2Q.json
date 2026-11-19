@@ -1,0 +1,193 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Chennai",
+  "summary": "Max spends his last day in Chennai eating his way across the city, from a back-alley dosa breakfast and old-school rose milk to red bananas, jigarthanda, karupatti coffee and capsicum puffs. He also tries Buhari biryani, which disappoints him, and ends with paniyaram that he calls one of the best things he ate in Chennai.",
+  "restaurants": [
+    {
+      "name": "Back-alley South Indian breakfast stall",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Good breakfast place!",
+      "t": "04:31",
+      "dishes": [
+        {"name": "Dosa", "price": "₹80", "verdict": "Good", "quote": "Beautiful, thin, crispy...", "t": "01:29", "notes": "₹80 was the total for dosa and vada"},
+        {"name": "Vada", "price": null, "verdict": "Good", "quote": "Nicely done", "t": "03:49", "notes": "Slightly cold because he arrived late for breakfast"}
+      ]
+    },
+    {
+      "name": "The Grand Sweets and Snacks",
+      "area": "Adyar",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "It's really nice-",
+      "t": "08:19",
+      "dishes": [
+        {"name": "Potato boonda", "price": null, "verdict": "Good", "quote": "It's really nice-", "t": "08:19", "notes": "Potato filling with long beans and fennel"},
+        {"name": "Fried dal kachori", "price": null, "verdict": "Mixed", "quote": "But because I'm having it kinda room temperature... It's all right!", "t": "09:17", "notes": null},
+        {"name": "Jalebi", "price": null, "verdict": "Good", "quote": "Beautifully done- It's not too sweet", "t": "09:37", "notes": null}
+      ]
+    },
+    {
+      "name": "Old-school rose milk shop",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "You have the best rose milk!",
+      "t": "11:59",
+      "dishes": [
+        {"name": "Rose milk", "price": null, "verdict": "Highlight", "quote": "Okay, it's beautiful- I love it- I come all the way to Chennai to drink!", "t": "12:35", "notes": "The shop says it has sold rose milk since 1926; he had three"}
+      ]
+    },
+    {
+      "name": "Red banana stall (Lakshmi) in the market",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "Honestly, this red banana- Is probably the top tier worldwide- In bananas",
+      "t": "17:05",
+      "dishes": [
+        {"name": "Red banana", "price": null, "verdict": "Highlight", "quote": "Honestly, this red banana- Is probably the top tier worldwide- In bananas", "t": "17:05", "notes": null}
+      ]
+    },
+    {
+      "name": "Jigarthanda shop (new building)",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "It's too good! It's too good- And it's too sweet to be healthy for me",
+      "t": "20:18",
+      "dishes": [
+        {"name": "Jigarthanda with nuts", "price": null, "verdict": "Loved it", "quote": "And if you don't order it with nuts- You're completely wrong", "t": "20:43", "notes": null}
+      ]
+    },
+    {
+      "name": "Sweet shop near the jigarthanda stall",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "I liked it more than I thought I would",
+      "t": "24:06",
+      "dishes": [
+        {"name": "Orange fried sweet soaked in sugar syrup", "price": null, "verdict": "Good", "quote": "I liked it more than I thought I would", "t": "24:06", "notes": "Looks like fried bread soaked in syrup; he found it heavier than expected"}
+      ]
+    },
+    {
+      "name": "Orange coconut vendor",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Mixed",
+      "quote": "I feel a lil’ ripped off...",
+      "t": "27:33",
+      "dishes": [
+        {"name": "Orange coconut water", "price": "₹70", "verdict": "Mixed", "quote": "Anyways- Orange still tastes better!", "t": "26:59", "notes": "He liked the flavour more than green coconut but felt ripped off because this one had no coconut meat"}
+      ]
+    },
+    {
+      "name": "Buhari Biryani",
+      "area": "Mount Road",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Not for me",
+      "quote": "It’s too dry!",
+      "t": "33:04",
+      "dishes": [
+        {"name": "Chicken biryani with raita and mango chutney", "price": "₹425", "verdict": "Not for me", "quote": "The chicken's inedible :(", "t": "32:43", "notes": "Lamb was sold out; he called it his least favourite biryani in India so far. Price stated as 'I think they said this was ₹425'"}
+      ]
+    },
+    {
+      "name": "Karupatti filter coffee shop",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "Oh, that is delicious! This is my favorite one!",
+      "t": "40:45",
+      "dishes": [
+        {"name": "Karupatti filter coffee", "price": "₹25", "verdict": "Highlight", "quote": "Oh, that is delicious! This is my favorite one!", "t": "40:45", "notes": "Strong coffee sweetened with palm sugar"}
+      ]
+    },
+    {
+      "name": "Puff and milk snack corner",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "These are like some of the best puffs- You're ever gonna eat, though...",
+      "t": "46:34",
+      "dishes": [
+        {"name": "Capsicum puff", "price": null, "verdict": "Highlight", "quote": "Come and get some of the best puffs", "t": "46:56", "notes": "He also had chocolate milk; the total paid was ₹100"}
+      ]
+    },
+    {
+      "name": "Coffee shop near Blue Window",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "Really nice coffee!",
+      "t": "51:35",
+      "dishes": [
+        {"name": "Coffee", "price": null, "verdict": "Good", "quote": "Really nice coffee!", "t": "51:35", "notes": null}
+      ]
+    },
+    {
+      "name": "Blue Window",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "It's so simple, but it’s so good!",
+      "t": "53:46",
+      "dishes": [
+        {"name": "Bhaji with coconut chutney", "price": "₹70", "verdict": "Good", "quote": "It's so simple, but it’s so good!", "t": "53:46", "notes": "₹70 covered one bhaji plus two bonda to take away, which he gave to someone else"}
+      ]
+    },
+    {
+      "name": "Paniyaram shop",
+      "area": null,
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "That was absolutely delicious- I did not have room in my stomach for it- But I ate it all!",
+      "t": "60:29",
+      "dishes": [
+        {"name": "Paniyaram", "price": null, "verdict": "Highlight", "quote": "Something like this, that is- Like the best thing I've eaten", "t": "59:34", "notes": "Fresh-fried, served with sambar and spicy chutney"}
+      ]
+    }
+  ]
+}

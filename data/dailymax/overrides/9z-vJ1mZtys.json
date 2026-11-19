@@ -1,0 +1,50 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "Max and Chris Lewis walk a Mumbai food street near a mosque, where Max pays for a chicken pulao for poor people, tries a fire paan, drinks a special falooda at Baba Falooda and buys dress shoes. They finish with banana Oreo McFlurries at a McDonald's.",
+  "restaurants": [
+    {
+      "name": "Fire paan stall",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": null,
+      "t": null,
+      "dishes": [
+        {"name": "Fire paan", "price": "40", "verdict": null, "quote": null, "t": null, "notes": "Host gave no clear opinion; price from transcript (40 rupees)."}
+      ]
+    },
+    {
+      "name": "Baba Falooda",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "beautiful man I'll try it thank you so much it's so good",
+      "t": "08:43",
+      "dishes": [
+        {"name": "Special falooda", "price": null, "verdict": "Loved it", "quote": "oh so floral so much rose water", "t": "09:16", "notes": "Saffron and rose water; he called it very delicious."}
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "that was like the nicest McDonald's",
+      "t": "16:09",
+      "dishes": [
+        {"name": "Banana Oreo McFlurry", "price": null, "verdict": "Good", "quote": "that's really good wild it kind of tastes like a banana like snow cone", "t": "15:39", "notes": null}
+      ]
+    }
+  ]
+}

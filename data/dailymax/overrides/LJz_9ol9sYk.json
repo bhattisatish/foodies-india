@@ -1,0 +1,22 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "After shopping at Chor Bazaar, Max and Chris Lewis eat pav bhaji at Sardar, one of Mumbai's two famously buttery pav bhaji places, and compare it with Cannon. They then haggle for a taxi to the St Regis hotel and tour the room.",
+  "restaurants": [
+    {
+      "name": "Sardar Pav Bhaji",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "the flavor is so much more intense it's so much more deep there's so much more going on here",
+      "t": "03:16",
+      "dishes": [
+        {"name": "Pav bhaji", "price": "252", "verdict": "Loved it", "quote": "the flavor is so much more intense it's so much more deep there's so much more going on here", "t": "03:16", "notes": "252 was the bill for the table; made with Amul butter, with a lot of red chili heat and a masala flavour"}
+      ]
+    }
+  ]
+}

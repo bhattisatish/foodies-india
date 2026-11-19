@@ -1,7 +1,7 @@
 name: Refresh data
 
-# Pulls new Food Lovers TV videos, parses ratings, looks up open/closed status for new
-# places, commits the updated data to the default branch and publishes site/ to gh-pages.
+# Pulls new videos for every channel in scripts/channels.py, parses them, looks up open/closed
+# status for new places, commits the updated data and publishes site/ to gh-pages.
 #
 # Repository secrets:
 #   YOUTUBE_API_KEY      YouTube Data API v3 key (recommended: YouTube often blocks yt-dlp
@@ -42,13 +42,24 @@ jobs:
         run: |
           {
             echo "## Refresh summary"
-            jq -r '"\(.restaurants | length) eateries from \(.videos | length) episodes; built \(.generated)"' data/site_data.json
-            if compgen -G "data/review/batch_*.json" > /dev/null; then
-              echo
-              echo "### Videos the parser is unsure about"
-              echo "Add corrections as data/overrides/<video_id>.json (see README), then re-run this workflow."
-              jq -r '.[] | "- [\(.title)](https://www.youtube.com/watch?v=\(.id)) (`\(.id)`): \(.why | join(", "))"' data/review/batch_*.json
+            for f in data/*/site_data.json; do
+              jq -r '"- \(.channel_name): \(.restaurants | length) eateries from \(.videos | length) episodes"' "$f"
+            done
+            if compgen -G "data/*/review/batch_*.json" > /dev/null; then
+              echo; echo "### Food Lovers TV videos the parser is unsure about"
+              jq -r '.[] | "- [\(.title)](https://www.youtube.com/watch?v=\(.id)) (`\(.id)`): \(.why | join(", "))"' data/*/review/batch_*.json
             fi
+            if compgen -G "data/*/review/extract_*.json" > /dev/null; then
+              echo; echo "### Videos waiting for the reading pass (docs/extraction.md)"
+              for f in data/*/review/extract_*.json; do
+                jq -r --arg f "$f" '.[] | "- \($f | split("/")[1]): [\(.title)](https://www.youtube.com/watch?v=\(.id))"' "$f"
+              done
+            fi
+            for f in data/*/review/unclassified.json; do
+              n=$(jq length "$f"); [ "$n" -gt 0 ] || continue
+              echo; echo "### $(echo "$f" | cut -d/ -f2): $n new video(s) need a country in country.json"
+              jq -r '.[] | "- [\(.title)](https://www.youtube.com/watch?v=\(.id)) (`\(.id)`)"' "$f"
+            done
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit updated data

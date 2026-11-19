@@ -1,0 +1,37 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Ponmudi",
+ "summary": "Mark visits an indigenous tribal community in the mountains of Ponmudi, Kerala, and watches them cook cassava in a hot-stone leaf basket steamer. They also cook fish in a banana leaf packet in the fire.",
+ "restaurants": [
+  {
+   "name": "Tribal community cooking in Ponmudi",
+   "area": null,
+   "city": "Ponmudi",
+   "state": "Kerala",
+   "address": null,
+   "maps_link": null,
+   "verdict": "Loved it",
+   "quote": "It was an honor to have this opportunity to meet, hang out, and learn from this Tribal community in Kerala, India.",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Cassava steamed in a leaf basket",
+     "price": null,
+     "verdict": "Highlight",
+     "quote": "the highlight was the amazingly unique leaf basket steamer",
+     "t": null,
+     "notes": "Steamed over white-hot rocks with a smoky flavor"
+    },
+    {
+     "name": "Fish in banana leaf packet",
+     "price": null,
+     "verdict": "Good",
+     "quote": "That was cool too, and also delicious.",
+     "t": null,
+     "notes": "Seasoned with chilies and tossed into the fire"
+    }
+   ]
+  }
+ ]
+}

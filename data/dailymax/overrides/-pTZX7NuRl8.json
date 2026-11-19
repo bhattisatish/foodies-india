@@ -1,0 +1,36 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kolkata",
+  "summary": "Max drinks saffron milk tea from a clay cup at a Kolkata street tea stall, chatting with locals. He then tries sattu, a roasted-gram ball eaten with onion and chili, at a roadside stall and pays the vendor's day's earnings after being given it free.",
+  "restaurants": [
+    {
+      "name": "Clay cup kesar chai stall",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh man that's so nice dude so floral the saffron man perfect time quality tea I like it because it's got a little bit of bitterness to it",
+      "t": "05:59",
+      "dishes": [
+        {"name": "Kesar (saffron) milk chai in clay cup", "price": null, "verdict": "Loved it", "quote": "it's good it's not so sweet that's what I'm saying it's nice perfect perfect", "t": "06:30", "notes": null}
+      ]
+    },
+    {
+      "name": "Sattu stall (roadside)",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "it really is like peanut butter though",
+      "t": "18:40",
+      "dishes": [
+        {"name": "Sattu (solid form, with onion and chili)", "price": null, "verdict": "Good", "quote": "I actually like the solid form more than a drink yeah it's almost like a big block of peanut butter", "t": "17:38", "notes": "Vendor gave it free; Max paid for the vendor's day afterwards."}
+      ]
+    }
+  ]
+}

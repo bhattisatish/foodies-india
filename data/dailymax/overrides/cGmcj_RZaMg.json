@@ -1,0 +1,39 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Delhi",
+  "summary": "Max compares two burger spots in Delhi's Defence Colony: the family-run, old-school Kent's Fast Food (since 1985) and the newer, loaded-up Aku's The Burger Co. He picks Kent's for the classic mutton burger and Aku's for a new-age, juicy burger.",
+  "restaurants": [
+    {
+      "name": "Kent's Fast Food",
+      "area": "Defence Colony",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "that is delicious it's not all what I thought it would be like",
+      "t": "07:00",
+      "dishes": [
+        {"name": "Famous mutton burger", "price": null, "verdict": "Good", "quote": "that is delicious it's not all what I thought it would be like", "t": "07:00", "notes": "Fried patty, more like a fried chicken or fish patty; eaten with whole grain mustard."},
+        {"name": "Masala fries", "price": null, "verdict": "Good", "quote": "very fragrant red chili small thin crispy it's how I like it", "t": "04:55", "notes": null}
+      ]
+    },
+    {
+      "name": "Aku's The Burger Co.",
+      "area": "Defence Colony",
+      "city": "Delhi",
+      "state": "Delhi",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "if you want new age stuff you go to aku's",
+      "t": "17:41",
+      "dishes": [
+        {"name": "Mutton Meister burger (lamb, bacon, fried egg)", "price": null, "verdict": "Loved it", "quote": "it's juicy it's leaking out with them juices that cheese ooey gooey stringing", "t": "16:32", "notes": "Host thought the egg was a little overcooked."},
+        {"name": "Truffle parmesan parsley fries", "price": null, "verdict": "Mixed", "quote": "I think it is kind of gimmicky like you don't really need it", "t": "14:24", "notes": null},
+        {"name": "Peanut butter and chocolate shake", "price": null, "verdict": "Mixed", "quote": "the shake was okay I ain't gonna recommend the shape", "t": "17:21", "notes": null}
+      ]
+    }
+  ]
+}

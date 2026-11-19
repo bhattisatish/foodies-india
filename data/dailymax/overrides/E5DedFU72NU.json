@@ -1,0 +1,51 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Kolkata",
+  "summary": "Max spends a late night in Kolkata with a friend, trying a small kulfi and a cold coffee for 10 rupees each and buying cookbooks at a street book sale. He then fights through the crowd at a Bengali sweet shop for sandesh and chum chum.",
+  "restaurants": [
+    {
+      "name": "Mango kulfi stall",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": null,
+      "quote": "okay okay I will try it how much for one 10 Rupees why not",
+      "t": "00:00",
+      "dishes": [
+        {"name": "Mango kulfi", "price": "10 Rupees", "verdict": null, "quote": "okay okay I will try it how much for one 10 Rupees why not", "t": "00:00", "notes": "Transcript is garbled; the stall sells a mango frozen treat, kulfi per the video chapters"}
+      ]
+    },
+    {
+      "name": "Cold coffee stall",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "cool good nice very nice for 10 Rupees it's amazing",
+      "t": "00:44",
+      "dishes": [
+        {"name": "Cold coffee", "price": "10 Rupees", "verdict": "Good", "quote": "cool good nice very nice for 10 Rupees it's amazing", "t": "00:44", "notes": null}
+      ]
+    },
+    {
+      "name": "Bengali sweet shop (sandesh and chum chum)",
+      "area": null,
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "oh it's the softest I've ever had lots of pistachio",
+      "t": "15:51",
+      "dishes": [
+        {"name": "Sandesh", "price": null, "verdict": "Loved it", "quote": "oh it's the softest I've ever had lots of pistachio", "t": "15:51", "notes": "A soft, whipped-cream-like sandesh; one was shaped like a mango"},
+        {"name": "Chum chum", "price": null, "verdict": "Good", "quote": "oh bro whoa good", "t": "17:20", "notes": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Indore",
+  "summary": "Max stops at a long-running Indore shop famous for kesar pista doodh and milk cake, watching the milk cooked low and slow in big pans. He then eats the very large Madhuram sandwich for 150 rupees, and misses the giant golgappa stall, which was closed.",
+  "restaurants": [
+    {
+      "name": "Doodh and milk cake shop (owner Ashok, family-run for 72 years)",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "come support this spot",
+      "t": "11:34",
+      "dishes": [
+        {"name": "Kesar pista doodh", "price": "35 for a cup", "verdict": "Loved it", "quote": "that's some good dude that's a really good dude", "t": "01:13", "notes": "Price said as \"I think it's 35 for a cup\"."},
+        {"name": "Milk cake (brown and white)", "price": null, "verdict": "Highlight", "quote": "bam milk egg brother do you like it I love it", "t": "08:31", "notes": "Host bought half a kg of each and was given a big discount."}
+      ]
+    },
+    {
+      "name": "Madhuram Sandwich",
+      "area": null,
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "this sandwich is worth it",
+      "t": "18:35",
+      "dishes": [
+        {"name": "Big sandwich plate", "price": "150 rupees", "verdict": "Good", "quote": "that was delicious I was not expecting like this creamy potato mixture on the inside", "t": "15:52", "notes": "Host found the corn in it silly."}
+      ]
+    }
+  ]
+}

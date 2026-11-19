@@ -1,0 +1,208 @@
+{
+ "source": "transcript",
+ "country": "India",
+ "place": "Lucknow",
+ "summary": "Day 2 of a Lucknow food tour with a local guide, covering breakfasts, thandai, malai gilori, chole bhature, Tunday Kababi's galouti kebab, kulfi falooda and a final kebab stop at Sakhawat.",
+ "restaurants": [
+  {
+   "name": "Ratti Lal's",
+   "area": "Aminabad",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "B-12, Sania Market, Rattilal Chauraha, Shivaji Marg, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ratti+Lal's+Aminabad+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Khasta kachori with aloo sabzi",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Netram Sweets",
+   "area": "Aminabad",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Shop 112/11, Shri Ram Road, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Netram+Sweets+Shri+Ram+Road+Aminabad+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Vegetarian thali with bhature",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Pandit Raja Thandai",
+   "area": "Gol Darwaza, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "10A, Kasturba Market, Gol Darwaza, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Pandit+Raja+Thandai+Gol+Darwaza+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Thandai",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": "Made the same way since 1936"
+    }
+   ]
+  },
+  {
+   "name": "Ram Asrey",
+   "area": "Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "315/87-88, Banwali Gali, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ram+Asrey+Banwali+Gali+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Malai gilori (malai paan)",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Shree Lassi Corner & Company",
+   "area": "Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Shop 5, 311/11/19, Kamla Nehru Marg, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shree+Lassi+Corner+and+Company+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Chole bhature",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Lassi",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Tunday Kababi",
+   "area": "Akbari Gate, Chowk",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Akbari Gate, Chowk, Lucknow, Uttar Pradesh 226003, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tunday+Kababi+Akbari+Gate+Chowk+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Galouti kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Lucknowi biryani",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Mughlai paratha",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Prakash ki Mashoor Kulfi",
+   "area": "Aminabad",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "Shop 12, Prakash Kulfi Chauraha, Mohan Market, Aminabad, Lucknow, Uttar Pradesh 226018, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Prakash+Kulfi+Aminabad+Lucknow",
+   "verdict": null,
+   "quote": null,
+   "t": null,
+   "dishes": [
+    {
+     "name": "Kulfi falooda",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  },
+  {
+   "name": "Sakhawat Restaurant",
+   "area": "Kaiserbagh",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "address": "2, behind Oudh Gymkhana Club, Kaiserbagh, Lucknow, Uttar Pradesh 226001, India",
+   "maps_link": "https://www.google.com/maps/search/?api=1&query=Sakhawat+Restaurant+Kaiserbagh+Lucknow",
+   "verdict": "Highlight",
+   "quote": "one more kebab that might have been my favorite bite of the whole day",
+   "t": null,
+   "dishes": [
+    {
+     "name": "Shami kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    },
+    {
+     "name": "Kakori kebab",
+     "price": null,
+     "verdict": null,
+     "quote": null,
+     "t": null,
+     "notes": null
+    }
+   ]
+  }
+ ]
+}

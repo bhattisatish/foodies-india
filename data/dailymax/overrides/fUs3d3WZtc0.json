@@ -1,0 +1,67 @@
+{
+  "source": "transcript",
+  "country": "India",
+  "place": "Mumbai",
+  "summary": "On his last day in Mumbai, Max buys traditional sweets and Bombay mix at a shop open since 1896 and a millionaire brownie at Theobroma, then buys dried snacks. Back in his hotel room he rates the snacks, praising the puffed rice mix and a hotel almond chocolate.",
+  "restaurants": [
+    {
+      "name": "Sweet shop since 1896 (dry fruit cake, Bombay mix)",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Loved it",
+      "quote": "such an intense This all good you're right it's all good",
+      "t": "02:52",
+      "dishes": [
+        {"name": "Dried fruit cake", "price": null, "verdict": "Good", "quote": "Kind of have the dryness to it it's nice", "t": "01:50", "notes": "Total bill for sweets and Bombay mix was 560."}
+      ]
+    },
+    {
+      "name": "Theobroma",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "that definitely tastes like a million bucks",
+      "t": "08:49",
+      "dishes": [
+        {"name": "Millionaire brownie", "price": "105 rupees", "verdict": "Good", "quote": "that definitely tastes like a million bucks", "t": "08:49", "notes": "Host found the brownie layer itself almost too dry."}
+      ]
+    },
+    {
+      "name": "Savory dried snack shop (soya sticks, puffed rice mix)",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Good",
+      "quote": "this is up there this is hard to beat right here",
+      "t": "17:04",
+      "dishes": [
+        {"name": "Puffed rice and nut mix", "price": null, "verdict": "Highlight", "quote": "puffed rice much greater than the Potato Sticks", "t": "18:24", "notes": "Eaten in the hotel room."},
+        {"name": "Sweet and salty sev snack", "price": null, "verdict": "Loved it", "quote": "this one's just easy to put down", "t": "13:15", "notes": null},
+        {"name": "Bombay mix", "price": null, "verdict": "Mixed", "quote": "that's snackable it's like a seven for me", "t": "11:43", "notes": null},
+        {"name": "Potato sticks", "price": null, "verdict": "Not for me", "quote": "I'm not a huge fan but the Potato Sticks too fatty too oily", "t": "17:41", "notes": null}
+      ]
+    },
+    {
+      "name": "La Patisserie, Taj hotel",
+      "area": null,
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": null,
+      "maps_link": null,
+      "verdict": "Highlight",
+      "quote": "this is gold this makes Hershey's almonds tastes like Child's Play",
+      "t": "20:01",
+      "dishes": [
+        {"name": "Almond chocolate clusters", "price": null, "verdict": "Highlight", "quote": "this is the real chocolate with almonds right here", "t": "20:01", "notes": "Given to the host by Taj staff."}
+      ]
+    }
+  ]
+}
