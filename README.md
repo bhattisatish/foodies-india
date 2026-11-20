@@ -13,6 +13,8 @@ to its video, with dishes, prices and whether the place is still open:
 Data for every country is kept in `data/<channel>/`; only the page is limited to India
 (`site_country` in `scripts/channels.py`). Each page is a single self-contained HTML file.
 
+**Current state, blockers and next steps: [`docs/STATUS.md`](docs/STATUS.md).**
+
 ### Verdict channels
 
 These channels don't score dishes, so each eatery and dish gets a verdict label (Highlight,
@@ -36,8 +38,12 @@ Ask Claude: "process the review queue". Then re-run `./scripts/refresh.sh`.
 ./scripts/refresh.sh
 ```
 
-Fetches new videos and rebuilds `site/index.html`. If it reports videos in `data/review/`, write
-corrections to `data/overrides/` (format below) and run `parse.py` + `build.py` again.
+Fetches new videos for every channel and rebuilds `site/`. Anything listed under
+`data/<channel>/review/` needs a review (see above); then run `parse.py` + `build.py` again.
+
+Caption downloads (`fetch_transcripts.py`) are rate-limited by YouTube per IP. If they fail with
+429, run that step on another machine and copy `data/<channel>/raw/transcripts/` back; pacing is
+set with `CAPTION_PAUSE` and `CAPTION_BACKOFF` (seconds).
 
 ## Pipeline
 
