@@ -1,4 +1,4 @@
-# Status (2026-11-20)
+# Status (2026-11-21)
 
 Read this first when picking the project up in a new session.
 
@@ -6,47 +6,38 @@ Read this first when picking the project up in a new session.
 
 | Channel | Videos (long-form) | Site-country videos | Published entries | State |
 |---|---|---|---|---|
-| foodloverstv | 1,038 (from 2019-04) | all | 753 eateries / 2,992 dishes from 620 videos | Done. 88 overrides. Status: 662 open, 41 closed, 8 temp. closed, 42 unknown |
+| foodloverstv | 1,039 (from 2019-04) | all | 755 eateries / 2,997 dishes from 621 videos | Done, refreshed 2026-11-21. 90 overrides. Status: 664 open, 41 closed, 8 temp. closed, 42 unknown |
 | markwiens | 1,422 | 57 India | 138 eateries from 50 videos | Done from **descriptions only** (no transcripts). 203/203 quotes verified. 1,371 non-India places kept in data |
-| dailymax | 267 | 109 India | 283 eateries from 70 videos | 73 videos done from transcripts. **36 India videos still have no transcript** |
-| chrislewis | 159 | 125 India | 25 eateries from 14 videos | **Placeholder** from the heuristic parser. Needs transcripts + reading pass |
+| dailymax | 267 | 109 India | 283 eateries from 70 videos | 73 videos done from transcripts. **36 India videos have no transcript** (24 are food videos) |
+| chrislewis | 159 | 125 India | 25 eateries from 14 videos | **Placeholder** from the heuristic parser. 5 of 125 transcripts. Needs captions + reading pass |
 
-All 4 `country.json` files are complete (every video classified).
+All 4 `country.json` files are complete (every video classified). The 2026-11-21 refresh found
+no new videos for markwiens, dailymax or chrislewis.
 
-## Blocker: YouTube caption downloads
+## Next step: captions downloaded by hand
 
-YouTube returns `429 Too Many Requests` on `/api/timedtext` from this machine's IP
-(`fetch_transcripts.py`, via yt-dlp). Slow pacing (`CAPTION_PAUSE=15 CAPTION_BACKOFF=120`)
-did not help: 0 of 125 Chris Lewis transcripts in several hours. The job was stopped.
+YouTube blocks automated caption downloads from this machine (see "Caption blocker" below), so
+the user is downloading them by hand from subtitle.to (DownSub) in their browser.
 
-Tried on 2026-11-21, all blocked from this IP (Chris Lewis now has 5 of 125; 5 came through in a
-brief window, then the block returned):
-- yt-dlp 2026.10.26 (latest stable) and the 2026-11-20 nightly: 429.
-- Signed-in Chrome cookies (`cookiesfrombrowser`, needs `secretstorage`): still 429.
-- `youtube-transcript-api` 1.2.5: lists tracks, but the download fails with `IpBlocked`.
-- YouTube Data API `captions.download`: needs OAuth *and* edit rights on the video, so it's no use for other channels.
-- Webshare rotating proxy (`CAPTION_PROXY` in `.env`): this network can't connect to
-  `p.webshare.io` on port 80 or 1080 (connection times out). It should work from the server or CI.
-- Seen on one Chris Lewis video: its only caption track is auto-generated Hindi; the "en" track
-  yt-dlp lists is YouTube's machine translation, so quotes will be rough.
+- **Checklist:** `data/manual_captions.md`. It lists the 156 India videos without a transcript,
+  sorted from title and description: **100 food** (76 chrislewis, 24 dailymax) with subtitle.to
+  links, **5 unsure** (no description), **51 skipped** as not about food (massages, hotels,
+  shopping, taxis). The user ticks items off as they go.
+- **Where files go:** `data/<channel>/raw/captions_manual/<video id>.srt`, English SRT
+  (YouTube's auto-translation from Hindi is fine). The folders exist but are empty.
+- **To do when files arrive:**
+  1. Write a small SRT → transcript converter (none exists yet). It writes
+     `data/<channel>/raw/transcripts/<id>.txt` in the same format as `json3_to_text` in
+     `scripts/fetch_transcripts.py`: `[mm:ss] text` paragraphs of about 300 characters, with
+     repeated lines and `[Music]` dropped. `fetch_transcripts.py` then treats them as cached.
+  2. Run the pipeline below for the videos that have transcripts.
+  3. Commit `data/manual_captions.md` with the first batch of captions.
+- Expect rough quotes: most Chris Lewis captions are auto-generated Hindi machine-translated into
+  English.
+- Skipped videos have no transcript file, so `fetch_transcripts.py` still counts them as missing.
+  That's harmless (it stops at the first 429); the food/not-food split exists only in the checklist.
 
-`fetch_transcripts.py` now stops at the first 429, waits 20–40 s between videos, caps each run at
-25 videos, and honours `CAPTION_PROXY`. Leave this IP alone for about a day before retrying here.
-
-Plan agreed with the user, in order:
-1. **Run the fetch on the user's own server** (host not given yet; ask for the SSH host,
-   default directory `~/foodlovers-tv`):
-   - rsync the repo without `.env`, `.venv/`, `data/_work/`; install `uv` there if missing;
-   - copy `.env` separately (user asked for the keys to go too), `chmod 600`;
-   - test one video first (data-centre IPs are often blocked too), then
-     `uv run scripts/fetch_transcripts.py --channel chrislewis` and `--channel dailymax`;
-   - rsync `data/<ch>/raw/transcripts/` back.
-   - Optional: offer to restrict the Places key to the server IP afterwards.
-2. Else retry from this machine (a one-day retry was scheduled in the old session; it does
-   not survive a restart).
-3. Else push to GitHub and let the Action fetch captions (refresh.sh already does this).
-
-## After transcripts arrive
+## Pipeline once transcripts are in
 
 ```sh
 uv run scripts/extract_queue.py --channel chrislewis --only-with-transcript --max-chars 200000
@@ -55,17 +46,56 @@ uv run scripts/extract_queue.py --channel chrislewis --only-with-transcript --ma
 uv run scripts/verify_quotes.py --channel chrislewis
 uv run scripts/parse.py --channel chrislewis
 uv run scripts/resolve_maps.py --channel chrislewis
+set -a; . ./.env; set +a
 uv run scripts/check_status.py --channel chrislewis --skip-osm   # OSM unreachable from here
 uv run scripts/build.py --channel chrislewis
 ```
-Same for dailymax (only the 36 new videos get queued). Then republish artifacts, commit, and
-rebuild `gh-pages` (see "Publishing" below).
+Same for dailymax (only videos without an override get queued). Then republish the artifacts,
+commit, and rebuild `gh-pages` (see "Publishing / git").
+
+## Caption blocker (why captions are manual)
+
+YouTube answers `429 Too Many Requests` (a "Sorry…" CAPTCHA page) on `/api/timedtext` from this
+machine. Video metadata and watching in a browser still work. On 2026-11-21, 5 Chris Lewis
+transcripts came through in a short window, then the block returned. All of these failed that day:
+
+| Tried | Result |
+|---|---|
+| yt-dlp 2026.10.26 (latest stable) and the 2026-11-20 nightly | 429 |
+| Signed-in Chrome cookies (`cookiesfrombrowser`, needs `secretstorage`) | 429 |
+| `youtube-transcript-api` 1.2.5 | lists tracks; download fails with `IpBlocked` |
+| Headless Chrome via Playwright, signed out and signed in, with the player's own `pot` token | 429 |
+| Original `hi-orig` track instead of the English translation | 429 |
+| Forced over IPv6 (`yt-dlp -6`) | 429 |
+| Full yt-dlp setup: `yt-dlp[default,curl-cffi]` (impersonation) + `--js-runtimes node` | 429 |
+| YouTube Data API `captions.download` | needs OAuth *and* edit rights on the video; no use for other channels |
+| Webshare rotating proxy (`CAPTION_PROXY` in `.env`) | this network can't connect to `p.webshare.io` on port 80 or 1080 |
+| subtitle.to / downsub.com from a script | Cloudflare bot check; don't try to get around it. Fine by hand in a browser |
+
+Conclusion: the limit is on this connection, for automated caption requests. Don't retry from
+here (it extends the block). Claude Code's auto mode also refuses rate-limit workarounds
+(IPv6, impersonation); the user ran those tests in their own shell.
+
+Automated routes that should still work, if manual download gets too slow:
+1. **The user's server** (ask for the SSH host; default directory `~/foodlovers-tv`). rsync the
+   repo without `.env`, `.venv/` and `data/_work/`, copy `.env` separately (`chmod 600`), and
+   install `uv`. Test one video first, then run `fetch_transcripts.py` per channel and rsync
+   `data/<ch>/raw/transcripts/` back.
+2. **The GitHub Action** once a repo exists (`refresh.sh` already runs the caption step).
+
+For either: install `yt-dlp[default,curl-cffi]` plus a JS runtime (deno, or `--js-runtimes node`);
+the project currently installs bare `yt-dlp`, which runs degraded. Set `CAPTION_PROXY` if the
+server's IP is blocked too.
+
+`fetch_transcripts.py` stops at the first 429 (exit 2), waits 20–40 s between videos
+(`CAPTION_PAUSE_MIN`/`MAX`), caps each run at 25 (`--max`, `CAPTION_MAX`), downloads through
+yt-dlp's own session, and honours `CAPTION_PROXY`.
 
 ## Published pages (claude.ai artifacts, private)
 
 | Channel | URL | Source file to republish |
 |---|---|---|
-| foodloverstv | https://claude.ai/code/artifact/5369a681-2330-4f43-90d9-523c237c8675 | `data/foodloverstv/artifact.html` |
+| foodloverstv | https://claude.ai/code/artifact/5369a681-2330-4f43-90d9-523c237c8675 | `data/foodloverstv/artifact.html` (republished 2026-11-21) |
 | markwiens | https://claude.ai/code/artifact/e75c72f6-e9a9-4434-b272-fa4c52abfb71 | `data/markwiens/artifact.html` |
 | dailymax | https://claude.ai/code/artifact/43b0e845-6c44-46d6-b48d-b9c78a4d4994 | `data/dailymax/artifact.html` |
 | chrislewis | not published yet ("Chris Lewis India Eats", icon `restaurant`) | `data/chrislewis/artifact.html` |
@@ -74,19 +104,25 @@ A new session must republish with `url` set to the link above (read it first), n
 
 ## Publishing / git
 
-- `main` is committed locally (latest: `bb5649f`). No remote yet; the user will pick the repo.
+- Everything is committed on `main` locally. No remote yet; the user will pick the repo.
 - `gh-pages` is built locally with git plumbing (temporary `GIT_INDEX_FILE`, `--work-tree=site`,
-  excluding `template.html`, adding `.nojekyll`). It holds all four pages; chrislewis is the placeholder.
+  excluding `template.html`, adding `.nojekyll`, then removing `site/.nojekyll` again). It holds
+  all four pages; chrislewis is the placeholder. Rebuilt 2026-11-21.
 - When a repo is chosen: push both branches, `gh secret set YOUTUBE_API_KEY` and
   `GOOGLE_MAPS_API_KEY` from `.env`, enable Pages from `gh-pages`, set Actions to read/write.
 
 ## Keys
 
-`.env` (gitignored, chmod 600): `YOUTUBE_API_KEY` and `GOOGLE_MAPS_API_KEY`, both in GCP project
-`the GCP project`, restricted by API (youtube.googleapis.com / places.googleapis.com), not by IP.
+`.env` (gitignored, chmod 600):
+- `YOUTUBE_API_KEY` and `GOOGLE_MAPS_API_KEY`, both in GCP project `the GCP project`, restricted by
+  API (youtube.googleapis.com / places.googleapis.com), not by IP.
+- `CAPTION_PROXY`: Webshare rotating residential proxy URL. Its password was pasted in chat on
+  2026-11-21; the user was advised to rotate it.
 
 ## Environment quirks on this machine
 
 - ISP DNS blocks `goo.gl`; `resolve_maps.py` resolves it via Google DNS-over-HTTPS + `curl --resolve`.
 - OSM Overpass is unreachable; use `check_status.py --skip-osm` locally (CI does OSM).
+- Outbound connections to Webshare's proxy ports time out.
+- YouTube caption downloads are blocked (above).
 - Python only through `uv`.

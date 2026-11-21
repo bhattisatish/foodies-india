@@ -46,8 +46,12 @@ limited keeps the block going. The script waits a random 20–40 s between video
 (`CAPTION_PAUSE_MIN`/`CAPTION_PAUSE_MAX`), requests at most 25 videos per run (`--max` or
 `CAPTION_MAX`), and stops at the first 429 with exit code 2; re-running continues from the cache.
 Set `CAPTION_PROXY` in `.env` to send the requests through a (rotating residential) proxy. If this
-machine stays blocked, run the step elsewhere and copy `data/<channel>/raw/transcripts/` back.
+machine stays blocked, run the step elsewhere and copy `data/<channel>/raw/transcripts/` back,
+or download captions by hand (checklist: `data/manual_captions.md`; SRT files go in
+`data/<channel>/raw/captions_manual/` and are converted into `raw/transcripts/`).
 The YouTube Data API can't help here: `captions.download` only works for the video's owner.
+For full-strength yt-dlp, install `yt-dlp[default,curl-cffi]` and a JS runtime (deno, or
+`--js-runtimes node`).
 
 ## Pipeline
 
