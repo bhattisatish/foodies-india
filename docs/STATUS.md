@@ -74,7 +74,7 @@ A new session must republish with `url` set to the link above (read it first), n
 
 ## Publishing / git
 
-- `main` is committed locally (latest: `48ca959`). No remote yet; the user will pick the repo.
+- `main` is committed locally (latest: `bb5649f`). No remote yet; the user will pick the repo.
 - `gh-pages` is built locally with git plumbing (temporary `GIT_INDEX_FILE`, `--work-tree=site`,
   excluding `template.html`, adding `.nojekyll`). It holds all four pages; chrislewis is the placeholder.
 - When a repo is chosen: push both branches, `gh secret set YOUTUBE_API_KEY` and
