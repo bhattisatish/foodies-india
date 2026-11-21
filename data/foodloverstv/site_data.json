@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20",
+ "generated": "2026-11-21",
  "slug": "foodloverstv",
  "mode": "score",
  "levels": null,
@@ -7,7 +7,7 @@
  "channel_name": "Food Lovers TV",
  "host": "Kripal Amanna",
  "country": null,
- "n_videos_scanned": 1038,
+ "n_videos_scanned": 1039,
  "restaurants": [
   {
    "id": "-O2-6LEptY0-0",
@@ -20294,6 +20294,57 @@
    "avg": 7.92
   },
   {
+   "id": "V7DqWaYW1kk-0",
+   "v": "V7DqWaYW1kk",
+   "name": "Samosa Centre",
+   "gname": null,
+   "address": "Samosa Centre, 2058 MIG/1A, Akbar Rd, Mandi Mohalla, Mysuru, Karnataka 570001",
+   "phone": "+91 90366 99344",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.3184554,
+   "lng": 76.651077,
+   "maps": "https://maps.app.goo.gl/Xjts1oWotut71UJ87",
+   "gmaps": "https://maps.google.com/?cid=9512057842573707273&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.5,
+   "gcount": 75,
+   "gtype": "Buffet Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Samosa and Chutney",
+     "r": 9.0,
+     "t": "What I ate:"
+    },
+    {
+     "n": "Kachori and Chutney",
+     "r": 8.8
+    },
+    {
+     "n": "Gulab Jamun",
+     "r": 10.0
+    },
+    {
+     "n": "Milk Peda",
+     "r": 8.5
+    },
+    {
+     "n": "Coconut Burfi",
+     "r": 7.5,
+     "p": "All items are priced at Rs. 28"
+    }
+   ],
+   "best": 10.0,
+   "avg": 8.76
+  },
+  {
    "id": "V7NBgvhA9Xk-0",
    "v": "V7NBgvhA9Xk",
    "name": "Treat",
@@ -29775,8 +29826,8 @@
   {
    "id": "lUFsDBDcJnM-0",
    "v": "lUFsDBDcJnM",
-   "name": "Hotel Taj Mahal - https://youtu.be/TidONmJT9J4",
-   "gname": "Hotel Taj Mahal",
+   "name": "Hotel Taj Mahal",
+   "gname": null,
    "address": "Taj Mahal Veg Restaurant, Mangalore Railway Station Road, opposite government wenlock, hospital, Hampankatta, Mangaluru 575 001",
    "phone": "+91 82424 23195",
    "city": "Mangaluru",
@@ -29806,10 +29857,10 @@
   {
    "id": "lUFsDBDcJnM-1",
    "v": "lUFsDBDcJnM",
-   "name": "Hotel Janatha Deluxe - https://youtu.be/Yb0aE_XGsSk",
+   "name": "Hotel Janatha Deluxe",
    "gname": "Hotel Janatha Deluxe Pathumudi Soudha",
-   "address": "Hotel Janatha Deluxe, Shan Plaza Building, K.S. RAO Road, Mangaluru 575 001; tel + 91 82424 26889",
-   "phone": null,
+   "address": "Shan Plaza Building, K.S. RAO Road, Mangaluru 575 001",
+   "phone": "+91 82424 26889",
    "city": "Mangaluru",
    "state": "Karnataka",
    "area": null,
@@ -29837,9 +29888,9 @@
   {
    "id": "lUFsDBDcJnM-2",
    "v": "lUFsDBDcJnM",
-   "name": "SHETTY LUNCH HOME(R) ESTD. 1957",
-   "gname": null,
-   "address": "Shetty Lunch Home, Don Bosco Hall Cross Road, Hampankatta, Mangaluru 575 001",
+   "name": "Shetty Lunch Home",
+   "gname": "SHETTY LUNCH HOME(R) ESTD. 1957",
+   "address": "Don Bosco Hall Cross Road, Hampankatta, Mangaluru 575 001",
    "phone": "+91 99456 18222",
    "city": "Mangaluru",
    "state": "Karnataka",
@@ -29869,9 +29920,9 @@
   {
    "id": "lUFsDBDcJnM-3",
    "v": "lUFsDBDcJnM",
-   "name": "Marybai's Takeaway",
-   "gname": null,
-   "address": "Marybai’s, 17-7-412, Silva Cross Road, Valencia, Kankanady, Mangalore 575 002",
+   "name": "Marybai's",
+   "gname": "Marybai's Takeaway",
+   "address": "17-7-412, Silva Cross Road, Valencia, Kankanady, Mangalore 575 002",
    "phone": "+91 99457 36146",
    "city": "Mangaluru",
    "state": "Karnataka",
@@ -29895,6 +29946,37 @@
    "avg": null,
    "also": [
     "owWb0J108Kg-0"
+   ]
+  },
+  {
+   "id": "lUFsDBDcJnM-4",
+   "v": "lUFsDBDcJnM",
+   "name": "Pabba's",
+   "gname": "PABBA'S",
+   "address": "Sri Krishna Prasad Building, Lalbagh, Mangaluru 575 003",
+   "phone": "+91 82424 57925",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.8864517,
+   "lng": 74.8383582,
+   "maps": null,
+   "gmaps": "https://maps.google.com/?cid=17279640627242695455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.6,
+   "gcount": 46536,
+   "gtype": "Ice Cream Shop",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [],
+   "best": null,
+   "avg": null,
+   "also": [
+    "nnfq_LNHX2M-0"
    ]
   },
   {
@@ -31914,7 +31996,10 @@
     }
    ],
    "best": 10,
-   "avg": 8.6
+   "avg": 8.6,
+   "also": [
+    "lUFsDBDcJnM-4"
+   ]
   },
   {
    "id": "oKnx2af7l9A-0",
@@ -38369,6 +38454,17 @@
   }
  ],
  "videos": {
+  "V7DqWaYW1kk": {
+   "t": "From Mathura to Mysuru! A Family's 60-Year Food Legacy: Samosas, Kachoris & Gulab Jamuns",
+   "d": "2026-11-21",
+   "views": 15459,
+   "dur": 2148,
+   "s": "Could these be some of the best samosas and gulab jamuns you'll ever taste? In the heart of Mysuru, a family has been carrying forward a delicious food legacy for generations.\n\nThe story begins in the 1960s, when Giradhari Lal arrived in Mysuru from Mathura and started selling samosas, kachoris and gulab jamuns at Devaraja Market for just ten paise apiece. He went on to work with several of Mysuru's popular restaurants of the time, sharing his expertise in making samosas, kachoris, gulab jamuns, pedas and other treats with their cooks.\n\nEventually, he started Samosa Centre from a humble little chest at a street corner in Mandi Mohalla. What began on that modest scale grew into the shop we know today, established at its present premises in 1980. His son, Naveen Lal, now carries the family tradition forward.\n\nWe step into their world to discover the story behind this much-loved Mysuru food destination, get a glimpse of the care and craft that goes into making these treats, and, of course, savour their signature samosas, kachoris and gulab jamuns.\n\nA story of family, food and a legacy that has found a home in Mysuru.\nThis is another delicious stop on Gourmet On The Road!",
+   "src": "description",
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
   "CBfVOTlHIQU": {
    "t": "Mysuru's Famous Mutton Khaima Vade! 36 Years, 3 Generations",
    "d": "2026-11-14",

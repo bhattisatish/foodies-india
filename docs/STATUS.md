@@ -19,6 +19,20 @@ YouTube returns `429 Too Many Requests` on `/api/timedtext` from this machine's 
 (`fetch_transcripts.py`, via yt-dlp). Slow pacing (`CAPTION_PAUSE=15 CAPTION_BACKOFF=120`)
 did not help: 0 of 125 Chris Lewis transcripts in several hours. The job was stopped.
 
+Tried on 2026-11-21, all blocked from this IP (Chris Lewis now has 5 of 125; 5 came through in a
+brief window, then the block returned):
+- yt-dlp 2026.10.26 (latest stable) and the 2026-11-20 nightly: 429.
+- Signed-in Chrome cookies (`cookiesfrombrowser`, needs `secretstorage`): still 429.
+- `youtube-transcript-api` 1.2.5: lists tracks, but the download fails with `IpBlocked`.
+- YouTube Data API `captions.download`: needs OAuth *and* edit rights on the video, so it's no use for other channels.
+- Webshare rotating proxy (`CAPTION_PROXY` in `.env`): this network can't connect to
+  `p.webshare.io` on port 80 or 1080 (connection times out). It should work from the server or CI.
+- Seen on one Chris Lewis video: its only caption track is auto-generated Hindi; the "en" track
+  yt-dlp lists is YouTube's machine translation, so quotes will be rough.
+
+`fetch_transcripts.py` now stops at the first 429, waits 20–40 s between videos, caps each run at
+25 videos, and honours `CAPTION_PROXY`. Leave this IP alone for about a day before retrying here.
+
 Plan agreed with the user, in order:
 1. **Run the fetch on the user's own server** (host not given yet; ask for the SSH host,
    default directory `~/foodlovers-tv`):

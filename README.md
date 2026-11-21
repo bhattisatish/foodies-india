@@ -41,9 +41,13 @@ Ask Claude: "process the review queue". Then re-run `./scripts/refresh.sh`.
 Fetches new videos for every channel and rebuilds `site/`. Anything listed under
 `data/<channel>/review/` needs a review (see above); then run `parse.py` + `build.py` again.
 
-Caption downloads (`fetch_transcripts.py`) are rate-limited by YouTube per IP. If they fail with
-429, run that step on another machine and copy `data/<channel>/raw/transcripts/` back; pacing is
-set with `CAPTION_PAUSE` and `CAPTION_BACKOFF` (seconds).
+Caption downloads (`fetch_transcripts.py`) are rate-limited by YouTube per IP, and retrying while
+limited keeps the block going. The script waits a random 20–40 s between videos
+(`CAPTION_PAUSE_MIN`/`CAPTION_PAUSE_MAX`), requests at most 25 videos per run (`--max` or
+`CAPTION_MAX`), and stops at the first 429 with exit code 2; re-running continues from the cache.
+Set `CAPTION_PROXY` in `.env` to send the requests through a (rotating residential) proxy. If this
+machine stays blocked, run the step elsewhere and copy `data/<channel>/raw/transcripts/` back.
+The YouTube Data API can't help here: `captions.download` only works for the video's owner.
 
 ## Pipeline
 

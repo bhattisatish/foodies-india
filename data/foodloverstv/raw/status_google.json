@@ -11085,5 +11085,39 @@
    "name_similarity": 1.0
   },
   "confidence": "high"
+ },
+ "https://maps.app.goo.gl/Xjts1oWotut71UJ87": {
+  "match": {
+   "place_id": "ChIJ6Z1425NxrzsRCQiT9TWeAYQ",
+   "name": "Samosa Centre",
+   "business_status": "OPERATIONAL",
+   "address": "2058 MIG/1A, Akbar Rd, Mandi Mohalla, Mysuru, Karnataka 570001, India",
+   "rating": 4.5,
+   "rating_count": 75,
+   "maps_uri": "https://maps.google.com/?cid=9512057842573707273&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Buffet Restaurant",
+   "distance_m": 0,
+   "lat": 12.318455400000001,
+   "lng": 76.651077,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "pabba's|sri krishna prasad building, lalbagh, mangaluru 575 003": {
+  "match": {
+   "place_id": "ChIJ99zmN11aozsRH3s1WZmdze8",
+   "name": "PABBA'S",
+   "business_status": "OPERATIONAL",
+   "address": "Lalbagh, Mangaluru, Karnataka 575003, India",
+   "rating": 4.6,
+   "rating_count": 46536,
+   "maps_uri": "https://maps.google.com/?cid=17279640627242695455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Ice Cream Shop",
+   "distance_m": null,
+   "lat": 12.8864517,
+   "lng": 74.8383582,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
  }
 }

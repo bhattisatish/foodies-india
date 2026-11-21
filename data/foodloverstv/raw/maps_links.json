@@ -4934,5 +4934,14 @@
   "resolved_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3bae15eec070476b:0x5ba563d289f39433?source=g.page.default",
   "ftid": "0x3bae15eec070476b:0x5ba563d289f39433",
   "cid": "6603794184517424179"
+ },
+ "https://maps.app.goo.gl/Xjts1oWotut71UJ87": {
+  "resolved_url": "https://www.google.com/maps/place/Samosa+Centre/@12.3151126,76.6121851,13z/data=!4m7!3m6!1s0x3baf7193db789de9:0x84019e35f5930809!8m2!3d12.3184554!4d76.651077!15sChRzYW1vc2EgY2VudHJlIG15c29yZVoWIhRzYW1vc2EgY2VudHJlIG15c29yZZIBDmRlc3NlcnRfYnVmZmV04AEA!16s%2Fg%2F11lv875bs_?entry=tts&g_ep=EgoyMDI2MTExNy4wIOC7DCoASAFQAw%3D%3D&skid=2f4a7ea0-beb0-457e-8d5b-376c5df26411",
+  "gmaps_name": "Samosa Centre",
+  "lat": 12.3184554,
+  "lng": 76.651077,
+  "ftid": "0x3baf7193db789de9:0x84019e35f5930809",
+  "cid": "9512057842573707273",
+  "kgid": "/g/11lv875bs_"
  }
 }

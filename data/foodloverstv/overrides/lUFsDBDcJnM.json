@@ -1,0 +1,45 @@
+{
+  "source": "review",
+  "restaurants": [
+    {
+      "name": "Hotel Taj Mahal",
+      "address": "Taj Mahal Veg Restaurant, Mangalore Railway Station Road, opposite government wenlock, hospital, Hampankatta, Mangaluru 575 001",
+      "phone": "+91 82424 23195",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/24YwTcG8qpEhM15FA",
+      "dishes": []
+    },
+    {
+      "name": "Hotel Janatha Deluxe",
+      "address": "Shan Plaza Building, K.S. RAO Road, Mangaluru 575 001",
+      "phone": "+91 82424 26889",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/LXvoGiHfuRv9zjB47",
+      "dishes": []
+    },
+    {
+      "name": "Shetty Lunch Home",
+      "address": "Don Bosco Hall Cross Road, Hampankatta, Mangaluru 575 001",
+      "phone": "+91 99456 18222",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/3sKkHUEFtfT8ENzr7",
+      "dishes": []
+    },
+    {
+      "name": "Marybai's",
+      "address": "17-7-412, Silva Cross Road, Valencia, Kankanady, Mangalore 575 002",
+      "phone": "+91 99457 36146",
+      "city": "Mangaluru",
+      "maps_link": "https://maps.app.goo.gl/mPbLcFErANKmEi5Q9",
+      "dishes": []
+    },
+    {
+      "name": "Pabba's",
+      "address": "Sri Krishna Prasad Building, Lalbagh, Mangaluru 575 003",
+      "phone": "+91 82424 57925",
+      "city": "Mangaluru",
+      "maps_link": null,
+      "dishes": []
+    }
+  ]
+}

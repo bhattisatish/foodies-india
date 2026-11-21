@@ -1,5 +1,22 @@
 [
  {
+  "id": "V7DqWaYW1kk",
+  "title": "From Mathura to Mysuru! A Family's 60-Year Food Legacy: Samosas, Kachoris & Gulab Jamuns",
+  "url": "https://www.youtube.com/watch?v=V7DqWaYW1kk",
+  "date": "2026-11-21",
+  "views": 15459,
+  "likes": 431,
+  "duration": 2148,
+  "thumbnail": "https://i.ytimg.com/vi/V7DqWaYW1kk/mqdefault.jpg",
+  "summary": "Could these be some of the best samosas and gulab jamuns you'll ever taste? In the heart of Mysuru, a family has been carrying forward a delicious food legacy for generations.\n\nThe story begins in the 1960s, when Giradhari Lal arrived in Mysuru from Mathura and started selling samosas, kachoris and gulab jamuns at Devaraja Market for just ten paise apiece. He went on to work with several of Mysuru's popular restaurants of the time, sharing his expertise in making samosas, kachoris, gulab jamuns, pedas and other treats with their cooks.\n\nEventually, he started Samosa Centre from a humble little chest at a street corner in Mandi Mohalla. What began on that modest scale grew into the shop we know today, established at its present premises in 1980. His son, Naveen Lal, now carries the family tradition forward.\n\nWe step into their world to discover the story behind this much-loved Mysuru food destination, get a glimpse of the care and craft that goes into making these treats, and, of course, savour their signature samosas, kachoris and gulab jamuns.\n\nA story of family, food and a legacy that has found a home in Mysuru.\nThis is another delicious stop on Gourmet On The Road!",
+  "rerun": false,
+  "filmed_year": null,
+  "ratings_source": "description",
+  "n_restaurants": 1,
+  "n_dishes": 5,
+  "unassigned_dishes": []
+ },
+ {
   "id": "CBfVOTlHIQU",
   "title": "Mysuru's Famous Mutton Khaima Vade! 36 Years, 3 Generations",
   "url": "https://www.youtube.com/watch?v=CBfVOTlHIQU",
@@ -11659,9 +11676,11 @@
   "rerun": false,
   "filmed_year": null,
   "ratings_source": null,
-  "n_restaurants": 4,
+  "n_restaurants": 5,
   "n_dishes": 0,
-  "unassigned_dishes": []
+  "unassigned_dishes": [],
+  "override": "review",
+  "note": null
  },
  {
   "id": "8zAKyRNbEW0",

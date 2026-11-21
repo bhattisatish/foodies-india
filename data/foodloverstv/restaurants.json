@@ -13742,6 +13742,47 @@
   ]
  },
  {
+  "id": "V7DqWaYW1kk-0",
+  "video_id": "V7DqWaYW1kk",
+  "name": "Samosa Centre",
+  "address": "Samosa Centre, 2058 MIG/1A, Akbar Rd, Mandi Mohalla, Mysuru, Karnataka 570001",
+  "phone": "+91 90366 99344",
+  "city": "Mysuru",
+  "maps_link": "https://maps.app.goo.gl/Xjts1oWotut71UJ87",
+  "dishes": [
+   {
+    "name": "Samosa and Chutney",
+    "rating": 9.0,
+    "price": null,
+    "notes": "What I ate:"
+   },
+   {
+    "name": "Kachori and Chutney",
+    "rating": 8.8,
+    "price": null,
+    "notes": null
+   },
+   {
+    "name": "Gulab Jamun",
+    "rating": 10.0,
+    "price": null,
+    "notes": null
+   },
+   {
+    "name": "Milk Peda",
+    "rating": 8.5,
+    "price": null,
+    "notes": null
+   },
+   {
+    "name": "Coconut Burfi",
+    "rating": 7.5,
+    "price": "All items are priced at Rs. 28",
+    "notes": null
+   }
+  ]
+ },
+ {
   "id": "V7NBgvhA9Xk-0",
   "video_id": "V7NBgvhA9Xk",
   "name": "Treat",
@@ -20280,41 +20321,51 @@
  {
   "id": "lUFsDBDcJnM-0",
   "video_id": "lUFsDBDcJnM",
-  "name": "Hotel Taj Mahal - https://youtu.be/TidONmJT9J4",
+  "name": "Hotel Taj Mahal",
   "address": "Taj Mahal Veg Restaurant, Mangalore Railway Station Road, opposite government wenlock, hospital, Hampankatta, Mangaluru 575 001",
   "phone": "+91 82424 23195",
-  "city": null,
+  "city": "Mangaluru",
   "maps_link": "https://maps.app.goo.gl/24YwTcG8qpEhM15FA",
   "dishes": []
  },
  {
   "id": "lUFsDBDcJnM-1",
   "video_id": "lUFsDBDcJnM",
-  "name": "Hotel Janatha Deluxe - https://youtu.be/Yb0aE_XGsSk",
-  "address": "Hotel Janatha Deluxe, Shan Plaza Building, K.S. RAO Road, Mangaluru 575 001; tel + 91 82424 26889",
-  "phone": null,
-  "city": null,
+  "name": "Hotel Janatha Deluxe",
+  "address": "Shan Plaza Building, K.S. RAO Road, Mangaluru 575 001",
+  "phone": "+91 82424 26889",
+  "city": "Mangaluru",
   "maps_link": "https://maps.app.goo.gl/LXvoGiHfuRv9zjB47",
   "dishes": []
  },
  {
   "id": "lUFsDBDcJnM-2",
   "video_id": "lUFsDBDcJnM",
-  "name": "Shetty Lunch Home  Seafood Thali - https://youtu.be/02vi-GJl74U",
-  "address": "Shetty Lunch Home, Don Bosco Hall Cross Road, Hampankatta, Mangaluru 575 001",
+  "name": "Shetty Lunch Home",
+  "address": "Don Bosco Hall Cross Road, Hampankatta, Mangaluru 575 001",
   "phone": "+91 99456 18222",
-  "city": null,
+  "city": "Mangaluru",
   "maps_link": "https://maps.app.goo.gl/3sKkHUEFtfT8ENzr7",
   "dishes": []
  },
  {
   "id": "lUFsDBDcJnM-3",
   "video_id": "lUFsDBDcJnM",
-  "name": "Marybai's - https://youtu.be/owWb0J108Kg",
-  "address": "Marybai’s, 17-7-412, Silva Cross Road, Valencia, Kankanady, Mangalore 575 002",
+  "name": "Marybai's",
+  "address": "17-7-412, Silva Cross Road, Valencia, Kankanady, Mangalore 575 002",
   "phone": "+91 99457 36146",
-  "city": null,
+  "city": "Mangaluru",
   "maps_link": "https://maps.app.goo.gl/mPbLcFErANKmEi5Q9",
+  "dishes": []
+ },
+ {
+  "id": "lUFsDBDcJnM-4",
+  "video_id": "lUFsDBDcJnM",
+  "name": "Pabba's",
+  "address": "Sri Krishna Prasad Building, Lalbagh, Mangaluru 575 003",
+  "phone": "+91 82424 57925",
+  "city": "Mangaluru",
+  "maps_link": null,
   "dishes": []
  },
  {
