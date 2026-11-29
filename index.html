@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Rated Eats Index</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -180,7 +181,7 @@ mark { background: var(--turmeric-soft); color: inherit; border-radius: 2px; }
 <body>
 <div class="wrap">
   <header class="top">
-    <nav class="chnav" aria-label="Channels"><a href="index.html" aria-current="page">Food Lovers TV</a> · <a href="markwiens/index.html">Mark Wiens</a> · <a href="dailymax/index.html">Daily Max</a> · <a href="chrislewis/index.html">Chris Lewis</a></nav>
+    <nav class="chnav" aria-label="Channels"><a href="index.html" aria-current="page">Food Lovers TV</a> · <a href="markwiens/index.html">Mark Wiens</a> · <a href="dailymax/index.html">Daily Max</a> · <a href="chrislewis/index.html">Chris Lewis</a> · <a href="near/index.html">Near me</a></nav>
     <div class="eyebrow" id="eyebrow"></div>
     <h1 id="h1"></h1>
     <p class="lede" id="lede"></p>
@@ -472,12 +473,16 @@ $("#out").addEventListener("click", (e) => {
   const th = e.target.closest("[data-dsort]");
   if (th) { const k = th.dataset.dsort; state.dsort = [k, state.dsort[0] === k ? -state.dsort[1] : (k === "r" || k === "d" ? -1 : 1)]; render(); return; }
   const g = e.target.closest("[data-goto]");
-  if (g) {
-    const r = R.find((x) => x.id === g.dataset.goto);
-    reset(); state.q = r.name || ""; $("#q").value = state.q; setView("eat");
-    const el = document.querySelector(`[data-id="${r.id}"]`); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); }
-  }
+  if (g) gotoId(g.dataset.goto);
 });
+function gotoId(id) {
+  const r = R.find((x) => x.id === id);
+  if (!r) return;
+  reset(); state.q = r.name || ""; $("#q").value = state.q;
+  if (!r.dishes.length) { state.rated = false; $("#rated").checked = false; }  // else the default filter hides it
+  setView("eat");
+  const el = document.querySelector(`[data-id="${r.id}"]`); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); }
+}
 $("#out").addEventListener("toggle", (e) => {
   const d = e.target; if (!d.matches?.("details.eat") || !d.open || d.querySelector(".body")) return;
   d.insertAdjacentHTML("beforeend", eateryBody(R.find((x) => x.id === d.dataset.id)));
@@ -486,6 +491,9 @@ $("#out").addEventListener("toggle", (e) => {
 initCopy();
 initControls();
 render();
+// deep link from the "Near me" page: index.html#id=<eatery id>
+const linkId = new URLSearchParams(location.hash.slice(1)).get("id");
+if (linkId) gotoId(linkId);
 </script>
 
 </body>
