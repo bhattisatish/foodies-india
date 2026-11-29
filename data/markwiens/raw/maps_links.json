@@ -10003,5 +10003,14 @@
  },
  "https://www.google.com/maps/search/?api=1&query=Wilensky%27s+Light+Lunch+34+Avenue+Fairmount+Ouest+Montreal": {
   "resolved_url": "https://www.google.com/maps/search/?api=1&query=Wilensky%27s+Light+Lunch+34+Avenue+Fairmount+Ouest+Montreal"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Halls+Harbour+Lobster+Pound+Nova+Scotia": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Halls+Harbour+Lobster+Pound+Nova+Scotia"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Rusty+Anchor+Restaurant+Pleasant+Bay+Nova+Scotia": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Rusty+Anchor+Restaurant+Pleasant+Bay+Nova+Scotia"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Tom%27s+Lobster+Shack+Peggy%27s+Cove+Nova+Scotia": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Tom%27s+Lobster+Shack+Peggy%27s+Cove+Nova+Scotia"
  }
 }

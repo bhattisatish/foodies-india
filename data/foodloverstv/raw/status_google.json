@@ -11119,5 +11119,22 @@
    "name_similarity": 1.0
   },
   "confidence": "high"
+ },
+ "https://maps.app.goo.gl/9a2sJm9KrgAVLzG7A": {
+  "match": {
+   "place_id": "ChIJw_pW-nwXrjsRiFXzmPzY320",
+   "name": "MANJANNA MILITARY HOTEL",
+   "business_status": "OPERATIONAL",
+   "address": "15, Bhoopasandra Main Rd, RMV, Stage 2, R.M.V. 2nd Stage, Bengaluru, Karnataka 560094, India",
+   "rating": 4.4,
+   "rating_count": 163,
+   "maps_uri": "https://maps.google.com/?cid=7917285249350063496&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 13.042449,
+   "lng": 77.57912259999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
  }
 }

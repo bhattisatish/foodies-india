@@ -1,0 +1,396 @@
+{
+ "https://goo.gl/maps/uorfzR2pG3X9PYEV7": {
+  "match": {
+   "place_id": "ChIJVXKV7Y7jDDkRRIRu2IXeFAA",
+   "name": "Afghani Burger Shop",
+   "business_status": "OPERATIONAL",
+   "address": "11/e/10/103, Block E, Lajpat Nagar II, Lajpat Nagar, New Delhi, Delhi 110024, India",
+   "rating": 4,
+   "rating_count": 247,
+   "maps_uri": "https://maps.google.com/?cid=5874165977351236&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 23,
+   "lat": 28.570852199999997,
+   "lng": 77.2424635,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "a 432|a 432, satanam marg, rajgarh, colony jheel khurenja,": {
+  "match": {
+   "place_id": "ChIJl5YN4ZD8DDkRkgc0C0qB5EE",
+   "name": "Gabbar Kadhi Chawal",
+   "business_status": "OPERATIONAL",
+   "address": "stella 1, jheel chowk, Rajgarh Colony, Seelampur, Delhi, 110051, India",
+   "rating": 4.1,
+   "rating_count": 1266,
+   "maps_uri": "https://maps.google.com/?cid=4748062062170867602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": null,
+   "lat": 28.6589728,
+   "lng": 77.27235329999999,
+   "name_similarity": 0.17
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/5BDaRkMdrCp8grde8": {
+  "match": {
+   "place_id": "ChIJZ5UpoVFlUjoRuPq8o3fJrZc",
+   "name": "A1 Biriyani Stall",
+   "business_status": "OPERATIONAL",
+   "address": "1st Ave, O Block, Annanagar East, Chennai, Tamil Nadu 600102, India",
+   "rating": 4.1,
+   "rating_count": 696,
+   "maps_uri": "https://maps.google.com/?cid=10929613386383424184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 0,
+   "lat": 13.093293,
+   "lng": 80.2249712,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/gxr9Ka2mt7iPYP8QA": {
+  "match": {
+   "place_id": "ChIJnfYyiLJlUjoR1HEkHNsGNbM",
+   "name": "Taj Tandoori Chicken & Biriyani Caterers",
+   "business_status": "OPERATIONAL",
+   "address": "84, Paper Mills Rd, Gopal Colony, Perambur, Chennai, Tamil Nadu 600011, India",
+   "rating": 4.3,
+   "rating_count": 94,
+   "maps_uri": "https://maps.google.com/?cid=12913235044694520276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Chicken Restaurant",
+   "distance_m": 707,
+   "lat": 13.114049,
+   "lng": 80.2350134,
+   "name_similarity": 0.55
+  },
+  "confidence": "low"
+ },
+ "https://goo.gl/maps/sm6tU3nppVK23Ghj8": {
+  "match": {
+   "place_id": "ChIJ0Y71sTbiDDkRiqpmZSbxB1A",
+   "name": "Brown Sugar",
+   "business_status": "OPERATIONAL",
+   "address": "Ground Floor, Gate No-1, M-73, Greater Kailash Rd, Greater Kailash-1, M Block, Greater Kailash I, Market, New Delhi, Delhi 110048, India",
+   "rating": 4.1,
+   "rating_count": 1379,
+   "maps_uri": "https://maps.google.com/?cid=5766842995083487882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Cafe",
+   "distance_m": 16,
+   "lat": 28.5507498,
+   "lng": 77.233886,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://goo.gl/maps/icQHWvnWvw9D4kkP8": {
+  "match": {
+   "place_id": "ChIJBVbPnwADDTkRObBRCT39FBU",
+   "name": "Street pizza",
+   "business_status": "OPERATIONAL",
+   "address": "Sector 3, Rohini, Delhi, 110085, India",
+   "rating": 3.9,
+   "rating_count": 14,
+   "maps_uri": "https://maps.google.com/?cid=1519117412921880633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Pizza Restaurant",
+   "distance_m": 90,
+   "lat": 28.7001348,
+   "lng": 77.1178418,
+   "name_similarity": 1.0
+  },
+  "confidence": "medium"
+ },
+ "https://maps.app.goo.gl/iqESNMivUszYd1KJ9": {
+  "match": {
+   "place_id": "ChIJq6rqbUDJ5zsRmpDEGKrPybY",
+   "name": "A-1 Stores & Bakery",
+   "business_status": "OPERATIONAL",
+   "address": "89 B, Hill Rd, near Holy Family Hospital, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+   "rating": 4.2,
+   "rating_count": 3492,
+   "maps_uri": "https://maps.google.com/?cid=13171286914688651418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Bakery",
+   "distance_m": 0,
+   "lat": 19.0546378,
+   "lng": 72.8263111,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/7sBMxRMWYtDoe9Rp8": {
+  "error": "Client error '400 Bad Request' for url 'https://places.googleapis.com/v1/places:searchText'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+ },
+ "https://maps.app.goo.gl/w1E3WMrcqJYrxdFD7": {
+  "match": {
+   "place_id": "ChIJ0_5RIbTJ5zsRGJOd2_eEO6w",
+   "name": "Vile Parle",
+   "business_status": null,
+   "address": "Vile Parle, Mumbai, Maharashtra, India",
+   "rating": null,
+   "rating_count": null,
+   "maps_uri": "https://maps.google.com/?cid=12410659398225859352&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": null,
+   "distance_m": 898,
+   "lat": 19.0967928,
+   "lng": 72.8516953,
+   "name_similarity": 0.95
+  },
+  "confidence": "low"
+ },
+ "https://maps.app.goo.gl/P2Sgn1hkT3rjLyaW8": {
+  "match": {
+   "place_id": "ChIJgb2Nf7TJ5zsRobuI2zn28G4",
+   "name": "Chaan Chavdaar Misal",
+   "business_status": "OPERATIONAL",
+   "address": "20, Park Rd, Park Road, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400057, India",
+   "rating": 4.5,
+   "rating_count": 336,
+   "maps_uri": "https://maps.google.com/?cid=7994160066939370401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Indian Restaurant",
+   "distance_m": 0,
+   "lat": 19.099663700000004,
+   "lng": 72.8484907,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/KwwuXzisVxRa19d2A": {
+  "match": {
+   "place_id": "ChIJB7qNPwDJ5zsRao7URoXA3v8",
+   "name": "Savariya Sabudana Khichdi",
+   "business_status": "OPERATIONAL",
+   "address": "4VC2+H29, Old Nagardas Rd, Sai Baba Wadi, Natwar Nagar, Andheri East, Mumbai, Maharashtra 400069, India",
+   "rating": 5,
+   "rating_count": 5,
+   "maps_uri": "https://maps.google.com/?cid=18437385603152907882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Coffee Shop",
+   "distance_m": 0,
+   "lat": 19.1214172,
+   "lng": 72.85010489999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/2E28wPgMEMpAAbp37": {
+  "match": {
+   "place_id": "ChIJmZA9cbXJ5zsRacxy5Tmy93o",
+   "name": "Balaji wada pav Asha Parekh Vada Pav",
+   "business_status": "OPERATIONAL",
+   "address": "Tilak Rd, Santacruz (West), Mumbai, Maharashtra 400054, India",
+   "rating": 4.4,
+   "rating_count": 687,
+   "maps_uri": "https://maps.google.com/?cid=8860746753607126121&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 0,
+   "lat": 19.082570099999998,
+   "lng": 72.8378595,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/ZgdNjKLNkxtfCgLv6": {
+  "match": {
+   "place_id": "ChIJHaC5STXI5zsRuDIdhVRVVbg",
+   "name": "Sandwizzaa - Santacruz West",
+   "business_status": "OPERATIONAL",
+   "address": "Sandwizzaa, Arun Bazaar, Santacruz Railway Station Rd, next to Friendship Sarees, Willingdon, Santacruz (West), Mumbai, Maharashtra 400054, India",
+   "rating": 4.3,
+   "rating_count": 3476,
+   "maps_uri": "https://maps.google.com/?cid=13282616497498043064&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Sandwich Shop",
+   "distance_m": 0,
+   "lat": 19.0806187,
+   "lng": 72.8401942,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/cGsKi15h8njKQkd79": {
+  "match": {
+   "place_id": "ChIJuWvXO4RdUjoRVD2qOyAt82o",
+   "name": "Andhikkadai",
+   "business_status": "OPERATIONAL",
+   "address": "20, Dandeeshwaram Main Rd, Dhandeeswaram, Velachery, Chennai, Tamil Nadu 600042, India",
+   "rating": 4.4,
+   "rating_count": 6935,
+   "maps_uri": "https://maps.google.com/?cid=7706553003824266580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "South Indian Restaurant",
+   "distance_m": 0,
+   "lat": 12.982489699999999,
+   "lng": 80.2246514,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/zEZsUDZ1P7cYXxZPA": {
+  "match": {
+   "place_id": "ChIJpa3XMqZvUjoRtV1LcYJ9Sps",
+   "name": "Ibrahim Atho shop",
+   "business_status": "OPERATIONAL",
+   "address": "No 11 2nd lane beach, back side, General Post Office, opposite to tea topia shop, Mannadi, George Town, Chennai, Tamil Nadu 600001, India",
+   "rating": 4.2,
+   "rating_count": 59,
+   "maps_uri": "https://maps.google.com/?cid=11189894223355403701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Burmese Restaurant",
+   "distance_m": 0,
+   "lat": 13.092421000000002,
+   "lng": 80.290951,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/5UXx2wTVcJfApqPu6": {
+  "match": {
+   "place_id": "ChIJC6V9eeBnUjoRNbnMOiu48yQ",
+   "name": "OG THE BURGER COMPANY Teynampet",
+   "business_status": "OPERATIONAL",
+   "address": "Chokkalingam Nagar, Teynampet, Chennai, Tamil Nadu 600006, India",
+   "rating": 3.5,
+   "rating_count": 24,
+   "maps_uri": "https://maps.google.com/?cid=2662674300515694901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "American Restaurant",
+   "distance_m": 6606,
+   "lat": 13.048500400000002,
+   "lng": 80.2497446,
+   "name_similarity": 0.63
+  },
+  "confidence": "low"
+ },
+ "https://g.page/OmShaktiNagarchowk": {
+  "match": {
+   "place_id": "ChIJ5w1sVI9SUkYRe9V9DD-EOZ0",
+   "name": "Restaurant Address",
+   "business_status": "OPERATIONAL",
+   "address": "Tuborg Havnepark 15, 2900 Gentofte, Denmark",
+   "rating": 4.3,
+   "rating_count": 498,
+   "maps_uri": "https://maps.google.com/?cid=11329231743954572667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": null,
+   "lat": 55.7259446,
+   "lng": 12.5866253,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/LPg2s8kCTAXfxy9N9": {
+  "match": {
+   "place_id": "ChIJaZ35dIO0bTkRRh6AqJrj-cc",
+   "name": "Khangana Lal Mass",
+   "business_status": "CLOSED_PERMANENTLY",
+   "address": "Rathore Nagar Rd, Vaishali Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302021, India",
+   "rating": 4.6,
+   "rating_count": 19,
+   "maps_uri": "https://maps.google.com/?cid=14409798736140049990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 26.9094826,
+   "lng": 75.75265180000001,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/W6ZufCT35YUkPeKL8": {
+  "match": {
+   "place_id": "ChIJnQWsCEfP5zsRXGU1p_7WsNM",
+   "name": "Mast Chamchamit",
+   "business_status": "OPERATIONAL",
+   "address": "Ahuja Towers, Century Bazaar, Prabhadevi, Mumbai, Maharashtra 400025, India",
+   "rating": 4.7,
+   "rating_count": 237,
+   "maps_uri": "https://maps.google.com/?cid=15253928327119201628&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Restaurant",
+   "distance_m": 0,
+   "lat": 19.0124642,
+   "lng": 72.82612379999999,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://goo.gl/maps/bbv2ftPnBgx7rS42A": {
+  "match": {
+   "place_id": "ChIJp8vPIIn9DDkR3OsEzso3gxI",
+   "name": "Sharma ji Kachori Wale",
+   "business_status": "OPERATIONAL",
+   "address": "Shop No, 38/A, Satyawati Marg, near Shakti Nagar, Block A, Kamla Nagar, Delhi, 110007, India",
+   "rating": 4.3,
+   "rating_count": 4589,
+   "maps_uri": "https://maps.google.com/?cid=1333971258811149276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 12,
+   "lat": 28.681988499999996,
+   "lng": 77.19928689999999,
+   "name_similarity": 0.93
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/kMVHkRcaa7owjzMj7": {
+  "match": {
+   "place_id": "ChIJHySiNkkFDTkRh6g0xba0OHI",
+   "name": "Milan Dhaba",
+   "business_status": "OPERATIONAL",
+   "address": "46, KG - 3 Rd, Block KG 3, Vikaspuri, Delhi, 110018, India",
+   "rating": 4.5,
+   "rating_count": 110,
+   "maps_uri": "https://maps.google.com/?cid=8230527016105191559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "North Indian Restaurant",
+   "distance_m": 0,
+   "lat": 28.6339971,
+   "lng": 77.0767906,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/igRf13sPj3humDKb6": {
+  "match": {
+   "place_id": "ChIJ1frShAIDDTkRLipCuDGQtck",
+   "name": "Spicy.com",
+   "business_status": "OPERATIONAL",
+   "address": "B-171, New Moti Nagar, Moti Nagar, New Delhi, Delhi, 110015, India",
+   "rating": 4.5,
+   "rating_count": 751,
+   "maps_uri": "https://maps.google.com/?cid=14534681915627285038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Fast Food Restaurant",
+   "distance_m": 18,
+   "lat": 28.665493,
+   "lng": 77.1430043,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/cfxQirCjeVWHjfrw6": {
+  "match": {
+   "place_id": "ChIJWYloyxcbDTkRhrI7yehY2I8",
+   "name": "KC Restaurant",
+   "business_status": "OPERATIONAL",
+   "address": "near, Ramphal Chowk Rd, opp. to vandana printers, Block C, Palam Extension, Sector 7 Dwarka, Dwarka, New Delhi, Delhi, 110077, India",
+   "rating": 4.2,
+   "rating_count": 11327,
+   "maps_uri": "https://maps.google.com/?cid=10365132299224986246&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Chinese Restaurant",
+   "distance_m": 0,
+   "lat": 28.5852321,
+   "lng": 77.0705875,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ },
+ "https://maps.app.goo.gl/hW1VmEAuoBKhWxnh6": {
+  "match": {
+   "place_id": "ChIJD48KrlTSD4gRpE7vcYG6zco",
+   "name": "Time Keepers",
+   "business_status": "OPERATIONAL",
+   "address": "1148 W Belmont Ave, Chicago, IL 60657, USA",
+   "rating": 4.3,
+   "rating_count": 175,
+   "maps_uri": "https://maps.google.com/?cid=14613541431012183716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Services",
+   "distance_m": null,
+   "lat": 41.939955,
+   "lng": -87.6583984,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
+ }
+}

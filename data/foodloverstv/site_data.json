@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21",
+ "generated": "2026-11-29",
  "slug": "foodloverstv",
  "mode": "score",
  "levels": null,
@@ -7,7 +7,7 @@
  "channel_name": "Food Lovers TV",
  "host": "Kripal Amanna",
  "country": null,
- "n_videos_scanned": 1039,
+ "n_videos_scanned": 1040,
  "restaurants": [
   {
    "id": "-O2-6LEptY0-0",
@@ -7846,6 +7846,37 @@
    ]
   },
   {
+   "id": "ARar2HQZ-NE-0",
+   "v": "ARar2HQZ-NE",
+   "name": "Manjanna Military Hotel",
+   "gname": "MANJANNA MILITARY HOTEL",
+   "address": "Manjanna Military Hotel, 15, Bhoopasandra Main Rd, RMV, Stage 2, R.M.V. 2nd Stage, Bengaluru, Karnataka 560094",
+   "phone": "+91 98800 23530",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 13.042449,
+   "lng": 77.5791226,
+   "maps": "https://maps.app.goo.gl/9a2sJm9KrgAVLzG7A",
+   "gmaps": "https://maps.google.com/?cid=7917285249350063496&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.4,
+   "gcount": 163,
+   "gtype": "Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [],
+   "best": null,
+   "avg": null,
+   "also": [
+    "HTC8jx-mXAA-2"
+   ]
+  },
+  {
    "id": "AeWKUylFr68-0",
    "v": "AeWKUylFr68",
    "name": "Nisarga Grand",
@@ -11839,7 +11870,10 @@
     }
    ],
    "best": 9,
-   "avg": 8.0
+   "avg": 8.0,
+   "also": [
+    "ARar2HQZ-NE-0"
+   ]
   },
   {
    "id": "HY5UZR31Wus-0",
@@ -38454,6 +38488,17 @@
   }
  ],
  "videos": {
+  "ARar2HQZ-NE": {
+   "t": "Just ₹130! Making Bengaluru's Delicious & Honestly Priced Chicken Biryani! | Manjanna Military Hotel",
+   "d": "2026-11-28",
+   "views": 147226,
+   "dur": 1617,
+   "s": "In the bylane of Bhoopasandra Main Road in North Bengaluru is a small family-run eatery serving a rather special chicken biryani for just ₹130!\nAt Manjanna Military Hotel, Manjanna, his wife Ashwini and his mother Ashwathamma carry forward a recipe that goes back nearly 40 years, passed down by Manjanna's father.\n\nWhat makes this little establishment special is not just its delicious, honestly priced chicken biryani, but also the care that goes into preparing it. From the freshly assembled ingredients and carefully blended spices to the cooking of the chicken and rice, we get an inside look at the entire process in their remarkably clean and spotless kitchen.\n\nBehind this humble enterprise is a family story shaped by years of hard work, struggle and sacrifice. And at the heart of it all is a family determined to build a better future for their children.\n\nJoin me on this visit to Manjanna Military Hotel as we discover how their signature chicken biryani comes together.\n\nThis is Part 1 of our visit, featuring the making of the biryani. In Part 2, we'll return to the table to taste the biryani and explore the other dishes on their menu.\n\nSubscribe to Food Lovers TV for more food journeys, local discoveries and stories from the people behind the food.",
+   "src": null,
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
   "V7DqWaYW1kk": {
    "t": "From Mathura to Mysuru! A Family's 60-Year Food Legacy: Samosas, Kachoris & Gulab Jamuns",
    "d": "2026-11-21",

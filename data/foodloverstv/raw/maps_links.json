@@ -4943,5 +4943,14 @@
   "ftid": "0x3baf7193db789de9:0x84019e35f5930809",
   "cid": "9512057842573707273",
   "kgid": "/g/11lv875bs_"
+ },
+ "https://maps.app.goo.gl/9a2sJm9KrgAVLzG7A": {
+  "resolved_url": "https://www.google.com/maps/place/MANJANNA+MILITARY+HOTEL/@13.042449,77.5765477,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae177cfa56fac3:0x6ddfd8fc98f35588!8m2!3d13.042449!4d77.5791226!16s%2Fg%2F11qprgyvmk?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=9d3e956e-9943-4b1a-b85f-b775eb74767c",
+  "gmaps_name": "MANJANNA MILITARY HOTEL",
+  "lat": 13.042449,
+  "lng": 77.5791226,
+  "ftid": "0x3bae177cfa56fac3:0x6ddfd8fc98f35588",
+  "cid": "7917285249350063496",
+  "kgid": "/g/11qprgyvmk"
  }
 }
