@@ -29,6 +29,29 @@ pages accept `#id=<eatery id>` and open that entry. Map is Leaflet 1.9.4 from un
 loaded only when "Show map" is tapped. Not published as a claude.ai artifact (artifacts block
 geolocation). Mobile tests: scratchpad `near_test.py` (Playwright, phone viewport, fake GPS).
 
+## Open place data as a status source (evaluated 2026-11-29, not adopted)
+
+- **Overture Maps places** (release 2026-11-18.0, S3, no account; DuckDB pulled 698,825 places
+  within ~1 km of our 1,016 India places in 56 s). `operating_status` is empty for 99.8% of them,
+  so it can't say "closed". Matching (food category, name ≥ 90 or ≥ 82 within 60 m, ~95% precise
+  by eye) found 56% of our places: 58% of Google-open, 16% of Google-closed. Present → 98% open;
+  absent says nothing (42% of open places are absent). Gain: ~12 of the 37 Google-unknown places
+  with coordinates confirmed as listed; of the 176 places without coordinates (mostly unnamed
+  stalls) only 4 got coordinates (Usman Dry Gobi, Swad-n-Swad, Pandit Raja Thandai, Shree Lassi
+  Corner). Famous places like Britannia & Co. are missing. Not worth wiring in.
+- **Foursquare OS Places** (Apache 2.0, has `date_closed`): S3 bucket is now empty; data is a
+  gated Hugging Face dataset (`foursquare/fsq-os-places`, needs an HF account, accepting the
+  terms and a read token). Not tested yet. Overture's Foursquare-sourced records matched only 6
+  of our places, so coverage may be thin.
+- **Public Overpass mirrors** (Kumi, private.coffee, openstreetmap.ru: timeout; mail.ru: 504).
+  For OSM data use Geofabrik India zone extracts (105-535 MB each) + osmium, matched offline.
+- Found on the way: Daily Max "The Boss Cafe" (Delhi, `kYvzVZiG7tY-0`, `pwZMufxv50g-19`) has
+  Google-fallback coordinates of a Boss Cafe in **Karachi** (no country check on Google matches);
+  Food Lovers TV parser junk entries `cYKbOWpPEeo-0` ("Note: Closed on Mondays…"),
+  `k5VZhQF3hqs-0` ("UG 70A N FF 69A"), `vezw2q2fMbY-0` ("No. 43").
+- Prototype scripts were in the session scratchpad (`geo/code/`: pull_overture.py, match.py,
+  geocode_nocoord.py); not kept in the repo.
+
 ## Transcripts are local only
 
 `data/*/raw/transcripts/`, `data/*/raw/captions_manual/` and `data/*/raw/quote_check.json` are
