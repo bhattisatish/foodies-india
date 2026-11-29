@@ -18,6 +18,10 @@ nothing new for dailymax or chrislewis.
 
 ## Near me page (added 2026-11-29)
 
+Live: https://blog.satishbhat.com/foodies-india/near/ (1 / 2 / 3 / 5 km). CI run 46235236125 on
+2026-11-29: all steps green in ~40 s, no Node 20 warnings, "No changes" (CI output byte-identical
+to the local build).
+
 `site/near/index.html` from `site/near_template.html` via `scripts/build_near.py` (run after
 `build.py`; `refresh.sh` does). 812 places (1,026 entries with coordinates; 214 repeat visits merged:
 same Google place when Google calls it a food business, else same name within ~100 m). Channel
