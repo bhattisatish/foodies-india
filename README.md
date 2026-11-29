@@ -10,6 +10,12 @@ to its video, with dishes, prices and whether the place is still open:
 | [Daily Max](https://www.youtube.com/@dailymax24) | `site/dailymax/` | India only | verdict labels quoted from captions, linked to the second |
 | [Chris Lewis](https://www.youtube.com/@chrismixxlewis) | `site/chrislewis/` | India only | verdict labels quoted from captions |
 
+**Near me** (`site/near/`, built by `scripts/build_near.py` from every channel's `site_data.json`):
+uses the phone's location, typed coordinates or a pasted Google Maps link, and lists the places
+within 1, 2 or 3 km, nearest first, with directions, the video and a link to the full entry
+(`<channel page>#id=<eatery id>`). Repeat visits to one place are merged into one card. Location
+needs HTTPS (GitHub Pages has it); it never leaves the browser.
+
 Data for every country is kept in `data/<channel>/`; only the page is limited to India
 (`site_country` in `scripts/channels.py`). Each page is a single self-contained HTML file.
 

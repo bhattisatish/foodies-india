@@ -16,6 +16,15 @@ TV +1 eatery (Manjanna Military Hotel, `ARar2HQZ-NE`; the other new upload, `blG
 77 s Short and correctly skipped), Mark Wiens +2 videos (France, Canada; nothing for the India page),
 nothing new for dailymax or chrislewis.
 
+## Near me page (added 2026-11-29)
+
+`site/near/index.html` from `site/near_template.html` via `scripts/build_near.py` (run after
+`build.py`; `refresh.sh` does). 812 places (1,026 entries with coordinates; 214 repeat visits merged:
+same Google place when Google calls it a food business, else same name within ~100 m). Channel
+pages accept `#id=<eatery id>` and open that entry. Map is Leaflet 1.9.4 from unpkg + OSM tiles,
+loaded only when "Show map" is tapped. Not published as a claude.ai artifact (artifacts block
+geolocation). Mobile tests: scratchpad `near_test.py` (Playwright, phone viewport, fake GPS).
+
 ## Transcripts are local only
 
 `data/*/raw/transcripts/`, `data/*/raw/captions_manual/` and `data/*/raw/quote_check.json` are

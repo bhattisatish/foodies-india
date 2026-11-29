@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Near Me · Food Vlog Eats</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Eateries from Food Lovers TV, Mark Wiens, Daily Max and Chris Lewis videos within 1-3 km of you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Same palette as the channel pages. Mobile first: one column, big tap targets,
+   distance is the loud element on each card. */
+:root {
+  --leaf: #2d6a3e; --leaf-soft: #e3eee4;
+  --turmeric: #c98a12; --turmeric-soft: #fbf0d6;
+  --chilli: #b5352a; --amber: #a86b00;
+  --bg: #f4f6f2; --surface: #ffffff; --ink: #18211b; --ink-2: #4d5a51; --ink-3: #7b877f; --line: #dbe2dc;
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 12px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --leaf: #82c493; --leaf-soft: #1f3226; --turmeric: #e9b44c; --turmeric-soft: #3a2e14;
+    --chilli: #f08a7e; --amber: #e6b04f;
+    --bg: #111612; --surface: #18201a; --ink: #e7ede8; --ink-2: #aab7ad; --ink-3: #7d8a81; --line: #2a352d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --leaf: #82c493; --leaf-soft: #1f3226; --turmeric: #e9b44c; --turmeric-soft: #3a2e14;
+  --chilli: #f08a7e; --amber: #e6b04f;
+  --bg: #111612; --surface: #18201a; --ink: #e7ede8; --ink-2: #aab7ad; --ink-3: #7d8a81; --line: #2a352d;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--f-body);
+  padding: env(safe-area-inset-top, 0px) max(16px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(16px, env(safe-area-inset-left, 0px));
+}
+[hidden] { display: none !important; }
+.wrap { max-width: 760px; margin: 0 auto; }
+a { color: var(--leaf); text-underline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; border-radius: 6px; }
+button { font: inherit; color: inherit; }
+
+header { padding-block: 20px 16px; display: grid; gap: 10px; }
+.chnav { font-size: 13px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 2px 10px; }
+.chnav a { text-decoration: none; padding-block: 4px; }
+.chnav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.eyebrow { font: 600 12px/1.2 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+h1 { font: 800 clamp(28px, 8vw, 44px)/1.04 var(--f-display); letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--leaf); }
+.lede { margin: 0; color: var(--ink-2); max-width: 60ch; }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.locate {
+  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 50px;
+  border: 0; border-radius: 10px; background: var(--leaf); color: var(--bg); font-weight: 600; font-size: 16px; cursor: pointer;
+}
+.locate:disabled { opacity: .7; cursor: progress; }
+.or { display: flex; align-items: center; gap: 10px; color: var(--ink-3); font-size: 13px; }
+.or::before, .or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+form.manual { display: flex; gap: 8px; }
+form.manual input {
+  flex: 1; min-width: 0; min-height: 46px; font: 500 16px var(--f-body); /* 16px: no iOS zoom on focus */
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+}
+form.manual button { min-height: 46px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--leaf); background: none; color: var(--leaf); font-weight: 600; cursor: pointer; }
+.hint { font-size: 12.5px; color: var(--ink-3); margin: -4px 0 0; }
+.msg { font-size: 14px; color: var(--ink-2); margin: 0; }
+.msg.err { color: var(--chilli); }
+.msg b { font: 600 13px var(--f-data); color: var(--ink); }
+
+.controls { display: grid; gap: 10px; padding-block: 14px 4px; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.seg button { min-height: 44px; border: 0; background: none; color: var(--ink-2); font-weight: 600; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--leaf); color: var(--bg); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface);
+  color: var(--ink-2); font-size: 13px; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+}
+.chip[aria-pressed="true"] { border-color: var(--leaf); color: var(--leaf); background: var(--leaf-soft); }
+.chip .num { font: 500 12px var(--f-data); opacity: .8; }
+.rowline { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.count { font-size: 14px; color: var(--ink-2); }
+.count b { color: var(--ink); }
+.linkbtn { background: none; border: 0; color: var(--leaf); font-weight: 600; font-size: 14px; cursor: pointer; padding: 8px 0; text-decoration: underline; text-underline-offset: 2px; }
+
+#map { height: min(55vh, 380px); border-radius: var(--r); border: 1px solid var(--line); margin-top: 10px; background: var(--surface); z-index: 0; }
+
+.list { display: grid; gap: 10px; padding-block: 10px 28px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 12px; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; }
+.dist { text-align: center; align-self: start; padding-top: 2px; }
+.dist b { display: block; font: 600 17px/1.1 var(--f-data); color: var(--turmeric); font-variant-numeric: tabular-nums; }
+.dist small { display: block; font-size: 11.5px; color: var(--ink-3); margin-top: 3px; }
+.card h2 { font: 700 18px/1.2 var(--f-display); margin: 0; overflow-wrap: anywhere; }
+.card h2 a { color: inherit; text-decoration: none; }
+.card h2 a::after { content: " ↗"; font: 500 13px var(--f-body); color: var(--ink-3); }
+.where { font-size: 13px; color: var(--ink-2); margin-top: 2px; overflow-wrap: anywhere; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.tag { font: 600 11.5px var(--f-body); border-radius: 999px; padding: 2px 8px; white-space: nowrap; border: 1px solid var(--line); color: var(--ink-2); }
+.tag.rt { color: var(--turmeric); background: var(--turmeric-soft); border-color: transparent; }
+.tag.ch { color: var(--leaf); border-color: transparent; background: var(--leaf-soft); }
+.tag.st-CLOSED_PERMANENTLY { color: var(--chilli); border-color: currentColor; }
+.tag.st-CLOSED_TEMPORARILY { color: var(--amber); border-color: currentColor; }
+.tag.st-UNKNOWN { border-style: dashed; color: var(--ink-3); }
+.dishes { font-size: 13px; color: var(--ink-2); margin-top: 6px; overflow-wrap: anywhere; }
+.dishes span { color: var(--turmeric); font-weight: 600; }
+.quote { font-size: 13px; color: var(--ink-2); font-style: italic; margin-top: 4px; overflow-wrap: anywhere; }
+.acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.acts a {
+  flex: 1 1 auto; justify-content: center;
+  min-height: 40px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 9px;
+  border: 1px solid var(--line); font-size: 13.5px; font-weight: 600; text-decoration: none;
+}
+.acts a.go { background: var(--leaf); border-color: var(--leaf); color: var(--bg); }
+.visits { margin-top: 10px; font-size: 13px; color: var(--ink-2); }
+.visits b { font: 600 11.5px var(--f-body); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.visits ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.visits li { padding-block: 3px; }
+.visits a { display: inline-block; padding-block: 4px; }
+.visits span { color: var(--turmeric); font-weight: 600; }
+.sub { font: 600 12px var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 8px 0 0; }
+.empty { text-align: center; color: var(--ink-2); padding: 28px 8px 8px; }
+footer { color: var(--ink-3); font-size: 12.5px; padding-block: 16px 28px; border-top: 1px solid var(--line); }
+.spin { width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
+@media (min-width: 640px) { .card { grid-template-columns: 76px minmax(0, 1fr); padding: 14px 16px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="chnav" aria-label="Pages" id="nav"></nav>
+    <div class="eyebrow">Near me · all channels</div>
+    <h1>What's good <em>near you</em>?</h1>
+    <p class="lede" id="lede"></p>
+  </header>
+
+  <section class="panel" aria-label="Your location">
+    <button class="locate" id="locate" type="button">
+      <span id="loc-ico" aria-hidden="true" style="display:inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg></span>
+      <span id="loc-txt">Use my location</span>
+    </button>
+    <div class="or">or</div>
+    <form class="manual" id="manual">
+      <label for="coords" style="position:absolute;left:-9999px">Coordinates or Google Maps link</label>
+      <input id="coords" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="12.9716, 77.5946">
+      <button type="submit">Search</button>
+    </form>
+    <p class="hint">Type latitude, longitude, or paste a full Google Maps link (one with <code>@lat,lng</code> in it).</p>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <div class="seg" role="group" aria-label="Distance">
+      <button data-r="1" aria-pressed="false">1 km</button>
+      <button data-r="2" aria-pressed="true">2 km</button>
+      <button data-r="3" aria-pressed="false">3 km</button>
+    </div>
+    <div class="chips" id="chans" role="group" aria-label="Channels"></div>
+    <div class="chips">
+      <button class="chip" id="openonly" aria-pressed="true">Hide closed</button>
+    </div>
+  </section>
+
+  <div class="rowline" id="sumrow" hidden>
+    <span class="count" id="count"></span>
+    <button class="linkbtn" id="maptoggle" type="button">Show map</button>
+  </div>
+  <div id="map" hidden></div>
+  <main class="list" id="out"></main>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const CH = DATA.channels, P = DATA.places, V = DATA.videos;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const STATUS = { OPERATIONAL: "Open", CLOSED_TEMPORARILY: "Temporarily closed", CLOSED_PERMANENTLY: "Closed for good", UNKNOWN: "Status unknown" };
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+
+const state = { here: null, src: "", r: 2, off: new Set(), openOnly: true, map: false };
+
+// ---------- static bits
+$("#nav").innerHTML = CH.map((c) => `<a href="${c.page}index.html">${esc(c.name)}</a>`).join(" · ")
+  + ` · <a href="./" aria-current="page">Near me</a>`;
+$("#lede").textContent = `${P.length.toLocaleString("en-IN")} eateries from ${CH.map((c) => c.name).join(", ")} videos, `
+  + `searched by distance. Your location stays in your browser.`;
+$("#foot").innerHTML = `Unofficial, not affiliated with the channels. Distances are straight-line; walking time assumes about 5 km/h.
+  Places without map coordinates aren't listed here. Data ${esc(DATA.generated)}. Map © OpenStreetMap contributors.`;
+for (const p of P) p.cs = [...new Set(p.eps.map((e) => e.c))];  // channels that visited this place
+const counts = CH.map((_, i) => P.filter((p) => p.cs.includes(i)).length);
+$("#chans").innerHTML = CH.map((c, i) => `<button class="chip" data-c="${i}" aria-pressed="true">${esc(c.name)} <span class="num">${counts[i]}</span></button>`).join("");
+
+// ---------- geometry
+const toRad = (d) => d * Math.PI / 180;
+function km(a, b) {
+  const dLa = toRad(b[0] - a[0]), dLo = toRad(b[1] - a[1]);
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(toRad(a[0])) * Math.cos(toRad(b[0])) * Math.sin(dLo / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+const fmtDist = (d) => d < 1 ? `${Math.max(10, Math.round(d * 100) * 10)} m` : `${d.toFixed(1)} km`;
+const walk = (d) => { const m = Math.round(d / 5 * 60); return m < 60 ? `${Math.max(1, m)} min walk` : `${(m / 60).toFixed(1)} h walk`; };
+
+// ---------- parsing typed input
+function parseCoords(s) {
+  s = (s || "").trim();
+  if (!s) return null;
+  const pats = [
+    /!3d(-?\d+(?:\.\d+)?)!4d(-?\d+(?:\.\d+)?)/,                 // place URL data blob
+    /@(-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)/,                  // .../@12.97,77.59,17z
+    /[?&](?:q|query|ll|destination|center)=(-?\d+(?:\.\d+)?)(?:,|%2C)\s*(-?\d+(?:\.\d+)?)/i,
+    /^(-?\d+(?:\.\d+)?)\s*[,;\s]\s*(-?\d+(?:\.\d+)?)$/,            // 12.97, 77.59
+  ];
+  for (const re of pats) {
+    const m = s.match(re);
+    if (m) {
+      const la = +m[1], lo = +m[2];
+      if (Math.abs(la) <= 90 && Math.abs(lo) <= 180) return [la, lo];
+    }
+  }
+  // 12°58'17.8"N 77°35'40.6"E
+  const dms = [...s.matchAll(/(\d+(?:\.\d+)?)\s*°\s*(?:(\d+(?:\.\d+)?)\s*['′])?\s*(?:(\d+(?:\.\d+)?)\s*["″])?\s*([NSEW])/gi)];
+  if (dms.length === 2) {
+    const v = dms.map((m) => (+m[1] + (+m[2] || 0) / 60 + (+m[3] || 0) / 3600) * (/[SW]/i.test(m[4]) ? -1 : 1));
+    const latFirst = /[NS]/i.test(dms[0][4]);
+    return latFirst ? v : [v[1], v[0]];
+  }
+  return null;
+}
+
+// ---------- location
+function setHere(ll, src, acc, quiet) {
+  state.here = ll; state.src = src;
+  const accTxt = acc ? ` (±${acc < 1000 ? Math.round(acc) + " m" : (acc / 1000).toFixed(1) + " km"})` : "";
+  msg(`${src === "gps" ? "Using your location" : "Searching around"} <b>${ll[0].toFixed(5)}, ${ll[1].toFixed(5)}</b>${accTxt}`);
+  if (acc && acc > 1500) msg($("#msg").innerHTML + `. That's a rough fix; results near the edge may be off.`);
+  store.set("near.ll", ll.join(","));
+  syncHash();
+  render();
+  if (!quiet) $("#sumrow").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+}
+function msg(html, err) { const m = $("#msg"); m.innerHTML = html; m.classList.toggle("err", !!err); }
+
+$("#locate").addEventListener("click", () => {
+  if (!("geolocation" in navigator)) return msg("This browser can't share its location. Type coordinates instead.", true);
+  if (!window.isSecureContext) return msg("Location needs a secure (https) page. Type coordinates instead.", true);
+  const b = $("#locate"), ico = $("#loc-ico"), icon = ico.innerHTML;
+  b.disabled = true; $("#loc-txt").textContent = "Finding you…"; ico.innerHTML = '<span class="spin"></span>';
+  const done = () => { b.disabled = false; ico.innerHTML = icon; $("#loc-txt").textContent = "Use my location again"; };
+  navigator.geolocation.getCurrentPosition(
+    (p) => { done(); setHere([p.coords.latitude, p.coords.longitude], "gps", p.coords.accuracy); },
+    (e) => {
+      done();
+      msg(e.code === 1 ? "Location permission was denied. Allow it in the browser's site settings, or type coordinates."
+        : e.code === 3 ? "Finding your location took too long. Try again outdoors, or type coordinates."
+        : "Couldn't get your location. Type coordinates instead.", true);
+    },
+    { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 },
+  );
+});
+$("#manual").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const s = $("#coords").value;
+  const ll = parseCoords(s);
+  if (ll) { $("#coords").blur(); return setHere(ll, "typed"); }
+  if (/goo\.gl|maps\.app/i.test(s)) return msg("Short links (maps.app.goo.gl) can't be read here. Open it, then copy the long link from the address bar, or long-press the spot and copy its coordinates.", true);
+  msg("Couldn't read that. Use “12.9716, 77.5946” or a Google Maps link with @lat,lng in it.", true);
+});
+
+// ---------- filters
+document.querySelectorAll("[data-r]").forEach((b) => b.addEventListener("click", () => {
+  state.r = +b.dataset.r;
+  document.querySelectorAll("[data-r]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  syncHash(); render();
+}));
+$("#chans").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-c]"); if (!b) return;
+  const i = +b.dataset.c;
+  state.off.has(i) ? state.off.delete(i) : state.off.add(i);
+  if (state.off.size === CH.length) state.off.clear();  // never filter everything away
+  document.querySelectorAll("[data-c]").forEach((x) => x.setAttribute("aria-pressed", String(!state.off.has(+x.dataset.c))));
+  render();
+});
+$("#openonly").addEventListener("click", (e) => {
+  state.openOnly = !state.openOnly; e.currentTarget.setAttribute("aria-pressed", String(state.openOnly)); render();
+});
+
+function syncHash() {
+  if (!state.here) return;
+  const h = `ll=${state.here[0].toFixed(5)},${state.here[1].toFixed(5)}&r=${state.r}`;
+  try { history.replaceState(null, "", "#" + h); } catch {}
+}
+
+// ---------- results
+const LV = { 5: "Highlight", 4: "Loved it", 3: "Good", 2: "Mixed", 1: "Not for me" };
+const ytLink = (e) => {
+  let u = "https://www.youtube.com/watch?v=" + e.v;
+  if (e.ts) u += "&t=" + String(e.ts).split(":").map(Number).reduce((a, x) => a * 60 + x, 0) + "s";
+  return u;
+};
+const detailsLink = (e) => `${CH[e.c].page}index.html#id=${encodeURIComponent(e.id)}`;
+const year = (e) => (e.d || "").slice(0, 4);
+// best score out of 10 across visits (Food Lovers TV), plus the latest verdict word (other channels)
+function ratingTags(p) {
+  const scored = p.eps.filter((x) => CH[x.c].mode === "score" && x.rs != null).sort((a, b) => b.rs - a.rs)[0];
+  const verdict = p.eps.find((x) => CH[x.c].mode !== "score" && x.rt);
+  return [scored && scored.rt + (p.eps.length > 1 ? " best" : ""), verdict && verdict.rt]
+    .filter(Boolean).map((t) => `<span class="tag rt">${esc(t)}</span>`).join("");
+}
+function card(p) {
+  const e = p.eps[0], c = CH[e.c], vid = V[e.v] || [];
+  const dishes = e.top.length ? `<div class="dishes">${e.top.map(([n, r]) => esc(n) + (r != null ? ` <span>${esc(c.mode === "score" ? r : LV[r] || r)}</span>` : "")).join(" · ")}</div>` : "";
+  const dir = `https://www.google.com/maps/dir/?api=1&destination=${p.la},${p.lo}`;
+  const name = p.gm ? `<a href="${esc(p.gm)}" target="_blank" rel="noopener">${esc(p.n)}</a>` : esc(p.n);
+  const more = p.eps.slice(1).map((x) => `<li><a href="${ytLink(x)}" target="_blank" rel="noopener">${esc(year(x) || "Video")}</a>
+      · ${esc(CH[x.c].name)}${x.rt ? ` · <span>${esc(x.rt)}</span>` : ""} · <a href="${detailsLink(x)}">details</a></li>`).join("");
+  return `<article class="card">
+    <div class="dist"><b>${fmtDist(p.d)}</b><small>${walk(p.d)}</small></div>
+    <div>
+      <h2>${name}</h2>
+      ${p.w ? `<div class="where">${esc(p.w)}</div>` : ""}
+      <div class="tags">
+        ${ratingTags(p)}
+        ${p.cs.map((i) => `<span class="tag ch">${esc(CH[i].name)}</span>`).join("")}
+        ${p.s !== "OPERATIONAL" ? `<span class="tag st-${esc(p.s)}">${esc(STATUS[p.s] || p.s)}</span>` : ""}
+      </div>
+      ${dishes}
+      ${e.q && c.mode !== "score" ? `<div class="quote">“${esc(e.q)}”</div>` : ""}
+      <div class="acts">
+        <a class="go" href="${dir}" target="_blank" rel="noopener">Directions</a>
+        <a href="${ytLink(e)}" target="_blank" rel="noopener" title="${esc(vid[0])}">Video${p.eps.length > 1 && year(e) ? " " + esc(year(e)) : ""}</a>
+        <a href="${detailsLink(e)}">Details</a>
+      </div>
+      ${more ? `<div class="visits"><b>Earlier ${p.eps.length > 2 ? "visits" : "visit"}</b><ul>${more}</ul></div>` : ""}
+    </div>
+  </article>`;
+}
+
+let shown = [];
+function render() {
+  const out = $("#out");
+  if (!state.here) {
+    $("#sumrow").hidden = true; $("#map").hidden = true;
+    out.innerHTML = `<div class="empty">Share your location or type coordinates to see eateries within ${state.r} km.</div>`;
+    return;
+  }
+  const pool = P.filter((p) => p.cs.some((i) => !state.off.has(i)) && (!state.openOnly || p.s !== "CLOSED_PERMANENTLY"))
+    .map((p) => ({ ...p, d: km(state.here, [p.la, p.lo]) }))
+    .sort((a, b) => a.d - b.d);
+  const near = pool.filter((p) => p.d <= state.r);
+  $("#sumrow").hidden = false;
+  if (near.length) {
+    shown = near;
+    $("#count").innerHTML = `<b>${near.length}</b> ${near.length === 1 ? "place" : "places"} within ${state.r} km`;
+    out.innerHTML = near.map(card).join("");
+  } else {
+    shown = pool.slice(0, 5);
+    $("#count").innerHTML = `Nothing within ${state.r} km`;
+    out.innerHTML = shown.length
+      ? `<p class="sub">Closest ones</p>` + shown.map(card).join("")
+      : `<div class="empty">No places match these filters.</div>`;
+  }
+  if (state.map) drawMap();
+}
+
+// ---------- map (Leaflet, loaded only when asked for)
+let L_ = null, map = null, layer = null;
+function loadLeaflet() {
+  if (L_) return Promise.resolve(L_);
+  return new Promise((ok, fail) => {
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+    document.head.appendChild(css);
+    const s = document.createElement("script");
+    s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+    s.onload = () => ok((L_ = window.L)); s.onerror = fail;
+    document.head.appendChild(s);
+  });
+}
+async function drawMap() {
+  const el = $("#map"); el.hidden = false;
+  try { await loadLeaflet(); } catch { el.hidden = true; state.map = false; $("#maptoggle").textContent = "Show map"; return msg("The map couldn't load (offline?). The list still works.", true); }
+  const L = L_;
+  if (!map) {
+    map = L.map(el, { scrollWheelZoom: false, tap: true });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(map);
+  }
+  if (layer) layer.remove();
+  layer = L.layerGroup().addTo(map);
+  const leaf = getComputedStyle(document.documentElement).getPropertyValue("--leaf").trim() || "#2d6a3e";
+  const tur = getComputedStyle(document.documentElement).getPropertyValue("--turmeric").trim() || "#c98a12";
+  L.circle(state.here, { radius: state.r * 1000, color: leaf, weight: 1, fillOpacity: .06 }).addTo(layer);
+  L.circleMarker(state.here, { radius: 7, color: "#fff", weight: 2, fillColor: leaf, fillOpacity: 1 }).addTo(layer).bindPopup("You are here");
+  for (const p of shown) {
+    L.circleMarker([p.la, p.lo], { radius: 7, color: tur, weight: 2, fillColor: tur, fillOpacity: .55 })
+      .addTo(layer)
+      .bindPopup(`<b>${esc(p.n)}</b><br>${fmtDist(p.d)} · ${esc(p.cs.map((i) => CH[i].name).join(", "))}<br><a href="https://www.google.com/maps/dir/?api=1&destination=${p.la},${p.lo}" target="_blank" rel="noopener">Directions</a>`);
+  }
+  map.invalidateSize();
+  const pts = [state.here, ...shown.map((p) => [p.la, p.lo])];
+  if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.15), { maxZoom: 16 });
+  else map.setView(state.here, 15);
+}
+$("#maptoggle").addEventListener("click", () => {
+  state.map = !state.map;
+  $("#maptoggle").textContent = state.map ? "Hide map" : "Show map";
+  if (state.map) drawMap(); else $("#map").hidden = true;
+});
+
+// ---------- start: link (#ll=..&r=..) > last used > ask
+function init() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  const r = +h.get("r");
+  if ([1, 2, 3].includes(r)) { state.r = r; document.querySelectorAll("[data-r]").forEach((x) => x.setAttribute("aria-pressed", String(+x.dataset.r === r))); }
+  const ll = parseCoords(h.get("ll") || "") || parseCoords(store.get("near.ll") || "");
+  if (ll) { $("#coords").value = `${ll[0].toFixed(5)}, ${ll[1].toFixed(5)}`; setHere(ll, "typed", null, true); }
+  else render();
+}
+init();
+// a pasted link in the same tab only changes the hash; ignore our own replaceState updates
+addEventListener("hashchange", init);
+</script>
+</body>
+</html>

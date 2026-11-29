@@ -22,6 +22,7 @@ for ch in foodloverstv markwiens dailymax chrislewis; do
   uv run scripts/check_status.py --channel "$ch"
   uv run scripts/build.py --channel "$ch"
 done
+uv run scripts/build_near.py   # site/near/: places from every channel by distance
 
 pending=$(ls data/*/review/batch_*.json data/*/review/extract_*.json 2>/dev/null | wc -l)
 unclassified=$(jq -s 'map(length) | add // 0' data/*/review/unclassified.json 2>/dev/null || echo 0)

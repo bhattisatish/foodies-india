@@ -237,6 +237,7 @@ def main() -> None:
     head = (
         '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+        '<link rel="icon" href="data:,">\n'
         '<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
         'body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n'
     )
@@ -249,7 +250,7 @@ def main() -> None:
         f'<a href="{rel}{"" if s2 == "foodloverstv" else s2 + "/"}index.html"'
         + (' aria-current="page"' if s2 == slug else "") + f">{c2['name']}</a>"
         for s2, c2 in CHANNELS.items()
-    )
+    ) + f' · <a href="{rel}near/index.html">Near me</a>'
     static = page.replace("<!--NAV-->", f'<nav class="chnav" aria-label="Channels">{nav}</nav>')
     out_path.write_text(head + static[:i] + "</head>\n<body>\n" + static[i:] + "\n</body>\n</html>\n")
     # fragment for hosts that supply their own document skeleton (claude.ai artifact)

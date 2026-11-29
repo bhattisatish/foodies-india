@@ -464,12 +464,16 @@ $("#out").addEventListener("click", (e) => {
   const th = e.target.closest("[data-dsort]");
   if (th) { const k = th.dataset.dsort; state.dsort = [k, state.dsort[0] === k ? -state.dsort[1] : (k === "r" || k === "d" ? -1 : 1)]; render(); return; }
   const g = e.target.closest("[data-goto]");
-  if (g) {
-    const r = R.find((x) => x.id === g.dataset.goto);
-    reset(); state.q = r.name || ""; $("#q").value = state.q; setView("eat");
-    const el = document.querySelector(`[data-id="${r.id}"]`); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); }
-  }
+  if (g) gotoId(g.dataset.goto);
 });
+function gotoId(id) {
+  const r = R.find((x) => x.id === id);
+  if (!r) return;
+  reset(); state.q = r.name || ""; $("#q").value = state.q;
+  if (!r.dishes.length) { state.rated = false; $("#rated").checked = false; }  // else the default filter hides it
+  setView("eat");
+  const el = document.querySelector(`[data-id="${r.id}"]`); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); }
+}
 $("#out").addEventListener("toggle", (e) => {
   const d = e.target; if (!d.matches?.("details.eat") || !d.open || d.querySelector(".body")) return;
   d.insertAdjacentHTML("beforeend", eateryBody(R.find((x) => x.id === d.dataset.id)));
@@ -478,4 +482,7 @@ $("#out").addEventListener("toggle", (e) => {
 initCopy();
 initControls();
 render();
+// deep link from the "Near me" page: index.html#id=<eatery id>
+const linkId = new URLSearchParams(location.hash.slice(1)).get("id");
+if (linkId) gotoId(linkId);
 </script>
