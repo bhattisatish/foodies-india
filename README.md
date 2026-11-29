@@ -49,6 +49,8 @@ Set `CAPTION_PROXY` in `.env` to send the requests through a (rotating residenti
 machine stays blocked, run the step elsewhere and copy `data/<channel>/raw/transcripts/` back,
 or download captions by hand (checklist: `data/manual_captions.md`; SRT files go in
 `data/<channel>/raw/captions_manual/` and are converted into `raw/transcripts/`).
+Transcripts are a local cache and are never committed (gitignored): the repo is public and they
+are the creators' full text. Everything else works without them (see `docs/STATUS.md`).
 The YouTube Data API can't help here: `captions.download` only works for the video's owner.
 For full-strength yt-dlp, install `yt-dlp[default,curl-cffi]` and a JS runtime (deno, or
 `--js-runtimes node`).
@@ -70,7 +72,7 @@ uv run scripts/build.py                    # 6. merge -> data/site_data.json, si
 
 Every step caches, so re-running only fetches new videos and looks up new places.
 
-* `.env` holds `GOOGLE_MAPS_API_KEY` (Places API (New) key, project `the GCP project`,
+* `.env` holds `GOOGLE_MAPS_API_KEY` (Places API (New) key,
   restricted to `places.googleapis.com`). Without it step 5 runs OSM only.
 * `goo.gl` short links are resolved through Google's DNS-over-HTTPS because some ISPs
   answer `goo.gl` with a block page.

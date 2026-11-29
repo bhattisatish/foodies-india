@@ -1,4 +1,4 @@
-# Status (2026-11-21)
+# Status (2026-11-29)
 
 Read this first when picking the project up in a new session.
 
@@ -11,8 +11,23 @@ Read this first when picking the project up in a new session.
 | dailymax | 267 | 109 India | 283 eateries from 70 videos | 73 videos done from transcripts. **36 India videos have no transcript** (24 are food videos) |
 | chrislewis | 159 | 125 India | 25 eateries from 14 videos | **Placeholder** from the heuristic parser. 5 of 125 transcripts. Needs captions + reading pass |
 
-All 4 `country.json` files are complete (every video classified). The 2026-11-21 refresh found
-no new videos for markwiens, dailymax or chrislewis.
+All 4 `country.json` files are complete (every video classified). Refresh 2026-11-29: Food Lovers
+TV +1 eatery (Manjanna Military Hotel, `ARar2HQZ-NE`; the other new upload, `blGjBnfxzG8`, is a
+77 s Short and correctly skipped), Mark Wiens +2 videos (France, Canada; nothing for the India page),
+nothing new for dailymax or chrislewis.
+
+## Transcripts are local only
+
+`data/*/raw/transcripts/`, `data/*/raw/captions_manual/` and `data/*/raw/quote_check.json` are
+gitignored and were stripped from history before the first push (2026-11-29): the repo is public
+and the transcripts are the creators' full text. The 78 files live only on this machine
+(73 dailymax, 5 chrislewis); back them up yourself. A pre-strip bundle was made in a session
+scratchpad, which is not durable.
+
+Scripts work with or without them: `extract_queue.py` includes a transcript when present;
+`verify_quotes.py` verifies and fixes overrides when the transcript is present, and when it isn't
+(CI, a fresh clone) only checks the description and reports, never editing an override. A fresh
+clone without transcripts builds byte-identical `site/` and data (tested 2026-11-29).
 
 ## Next step: captions downloaded by hand
 
@@ -104,17 +119,22 @@ A new session must republish with `url` set to the link above (read it first), n
 
 ## Publishing / git
 
-- Everything is committed on `main` locally. No remote yet; the user will pick the repo.
-- `gh-pages` is built locally with git plumbing (temporary `GIT_INDEX_FILE`, `--work-tree=site`,
-  excluding `template.html`, adding `.nojekyll`, then removing `site/.nojekyll` again). It holds
-  all four pages; chrislewis is the placeholder. Rebuilt 2026-11-21.
-- When a repo is chosen: push both branches, `gh secret set YOUTUBE_API_KEY` and
-  `GOOGLE_MAPS_API_KEY` from `.env`, enable Pages from `gh-pages`, set Actions to read/write.
+- Repo: `git@github.com:bhattisatish/foodies-india.git` (public), pushed over SSH: the gh
+  OAuth token lacks the `workflow` scope, so HTTPS pushes touching `.github/workflows/` fail.
+- GitHub Pages from `gh-pages` `/`: https://blog.satishbhat.com/foodies-india/ (account custom
+  domain; also bhattisatish.github.io/foodies-india/). Pages: `/`, `markwiens/`, `dailymax/`,
+  `chrislewis/` (placeholder).
+- Secrets `YOUTUBE_API_KEY`, `GOOGLE_MAPS_API_KEY` set; Actions default token is read/write.
+- The Action (`refresh.yml`, Mondays 03:30 UTC, or Run workflow) commits data to `main` and
+  publishes `site/` to `gh-pages` itself. Pull before working locally.
+- Manual `gh-pages` build (if needed): git plumbing with a temporary `GIT_INDEX_FILE`,
+  `--work-tree=site`, excluding `template.html`, adding `.nojekyll`, then removing
+  `site/.nojekyll` again.
 
 ## Keys
 
 `.env` (gitignored, chmod 600):
-- `YOUTUBE_API_KEY` and `GOOGLE_MAPS_API_KEY`, both in GCP project `the GCP project`, restricted by
+- `YOUTUBE_API_KEY` and `GOOGLE_MAPS_API_KEY`, both in the same GCP project, restricted by
   API (youtube.googleapis.com / places.googleapis.com), not by IP.
 - `CAPTION_PROXY`: Webshare rotating residential proxy URL. Its password was pasted in chat on
   2026-11-21; the user was advised to rotate it.

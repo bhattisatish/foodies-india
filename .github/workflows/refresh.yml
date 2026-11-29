@@ -24,7 +24,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # most runs take a few minutes; the first OSM backfill (~1,000 places, 1 s apart) can take ~1 h
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -36,6 +37,11 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+          # Transcripts are a local-only cache (gitignored, not in the repo), so CI would re-download
+          # and throw them away every run, at 20-40 s per video. Skip captions here; the reading pass
+          # that uses them happens locally.
+          CAPTION_MAX: "0"
+          PYTHONUNBUFFERED: "1"  # show progress lines live in the log
         run: ./scripts/refresh.sh
 
       - name: List videos that need a manual check
