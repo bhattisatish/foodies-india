@@ -5,7 +5,13 @@ differences) in the transcript or description. If a timestamp is given and the q
 the transcript, the stamp must be within 90 s of where it was found; otherwise the stamp is
 corrected. Quotes that can't be found are removed and their verdicts marked unverified.
 
-Writes data/<channel>/raw/quote_check.json (a report) and updates the override files in place.
+Transcripts are a local-only cache (gitignored, not in the repo). For a video without a local
+transcript file (always in CI or a fresh clone; also channels verified from descriptions, like
+markwiens), quotes are only checked against the description and reported, never edited: a quote
+not in the description goes to report["unverified_items"] instead of being removed.
+
+Writes data/<channel>/raw/quote_check.json (a report, gitignored) and updates the override files
+in place.
 """
 
 import argparse
@@ -72,14 +78,15 @@ def main() -> None:
     add_channel_arg(ap)
     args = ap.parse_args()
     data = data_dir(args.channel)
-    report = {"checked": 0, "ok": 0, "retimed": 0, "removed": 0, "removed_items": []}
+    report = {"checked": 0, "ok": 0, "retimed": 0, "removed": 0, "unverified": 0, "removed_items": [], "unverified_items": []}
     for f in sorted((data / "overrides").glob("*.json")):
         o = json.loads(f.read_text())
         if o.get("source") != "transcript":
             continue
         vid = f.stem
         tf = data / "raw" / "transcripts" / f"{vid}.txt"
-        tx = tf.read_text() if tf.exists() else ""
+        have_tx = tf.exists()  # local-only cache; without it, check and report but never edit
+        tx = tf.read_text() if have_tx else ""
         ws, times = index_transcript(tx)
         raw = json.loads((data / "raw" / "videos" / f"{vid}.json").read_text())
         dws = words(raw.get("description") or "")
@@ -107,17 +114,21 @@ def main() -> None:
                 t["t"] = None  # quote is from the description
                 report["ok"] += 1
                 changed = True
+            elif not have_tx:
+                report["unverified"] += 1  # may be in the transcript we don't have here
+                report["unverified_items"].append({"video": vid, "quote": q})
             else:
                 report["removed"] += 1
                 report["removed_items"].append({"video": vid, "quote": q})
                 t["quote"], t["t"] = None, None
                 t["verdict_unverified"] = True
                 changed = True
-        if changed:
+        if changed and have_tx:
             f.write_text(json.dumps(o, ensure_ascii=False, indent=1))
     (data / "raw" / "quote_check.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(f"{args.channel}: {report['checked']} quotes, {report['ok']} found, "
-          f"{report['retimed']} timestamps corrected, {report['removed']} removed (not in transcript)")
+          f"{report['retimed']} timestamps corrected, {report['removed']} removed (not in transcript), "
+          f"{report['unverified']} unverified (no local transcript, not in description)")
 
 
 if __name__ == "__main__":

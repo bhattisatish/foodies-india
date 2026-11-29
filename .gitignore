@@ -5,3 +5,7 @@ data/*.log
 data/_work/
 data/*/review/
 data/*/artifact.html
+# caption transcripts: local cache only (creators' full text; not published). Scripts work without them.
+data/*/raw/transcripts/
+data/*/raw/captions_manual/
+data/*/raw/quote_check.json
