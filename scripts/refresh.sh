@@ -24,8 +24,15 @@ for ch in foodloverstv markwiens dailymax chrislewis; do
 done
 uv run scripts/build_near.py   # site/near/: places from every channel by distance
 
-pending=$(ls data/*/review/batch_*.json data/*/review/extract_*.json 2>/dev/null | wc -l)
-unclassified=$(jq -s 'map(length) | add // 0' data/*/review/unclassified.json 2>/dev/null || echo 0)
+# count with nullglob, not `ls | wc -l`: ls exits 2 when a pattern matches nothing, which under
+# `set -o pipefail` would end the script with an error after all the work is done
+shopt -s nullglob
+batches=(data/*/review/batch_*.json data/*/review/extract_*.json)
+lists=(data/*/review/unclassified.json)
+shopt -u nullglob
+pending=${#batches[@]}
+unclassified=0
+if (( ${#lists[@]} )); then unclassified=$(jq -s 'map(length) | add // 0' "${lists[@]}"); fi
 if [[ "$pending" -gt 0 || "$unclassified" -gt 0 ]]; then
   echo
   echo "Manual follow-up: $pending review batch file(s), $unclassified new video(s) without a country."

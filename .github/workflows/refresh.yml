@@ -24,8 +24,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    # most runs take a few minutes; the first OSM backfill (~1,000 places, 1 s apart) can take ~1 h
-    timeout-minutes: 120
+    # a normal run takes a few minutes (OSM lookups are opt-in and time-boxed; see check_status.py)
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
 

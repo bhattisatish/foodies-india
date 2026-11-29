@@ -71,7 +71,7 @@ uv run scripts/verify_quotes.py --channel chrislewis
 uv run scripts/parse.py --channel chrislewis
 uv run scripts/resolve_maps.py --channel chrislewis
 set -a; . ./.env; set +a
-uv run scripts/check_status.py --channel chrislewis --skip-osm   # OSM unreachable from here
+uv run scripts/check_status.py --channel chrislewis   # Google only; OSM is opt-in (--osm)
 uv run scripts/build.py --channel chrislewis
 ```
 Same for dailymax (only videos without an override get queued). Then republish the artifacts,
@@ -151,7 +151,14 @@ A new session must republish with `url` set to the link above (read it first), n
 ## Environment quirks on this machine
 
 - ISP DNS blocks `goo.gl`; `resolve_maps.py` resolves it via Google DNS-over-HTTPS + `curl --resolve`.
-- OSM Overpass is unreachable; use `check_status.py --skip-osm` locally (CI does OSM).
+- OSM Overpass (checked 2026-11-29): reachable, but the public server is at capacity (25-40 s per
+  query, 502 "at capacity" on /api/status), answers 406 without a real User-Agent, and asks automated
+  users to run their own instance. So OSM lookups are off by default everywhere, CI included
+  (`check_status.py --osm` or `OSM_LOOKUPS=1` to turn on; stops after `--osm-budget` s, default 1200,
+  or 10 failures in a row). Open/closed status comes from Google Places. The 2026-11-29 CI run spent
+  47 min on Food Lovers TV's 730 OSM lookups without finishing 50; it was cancelled.
+- One chrislewis place (`maps.app.goo.gl/7sBMxRMWYtDoe9Rp8`) gets 400 from Places text search on
+  every run; harmless (one call), not yet fixed.
 - Outbound connections to Webshare's proxy ports time out.
 - YouTube caption downloads are blocked (above).
 - Python only through `uv`.

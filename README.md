@@ -79,7 +79,8 @@ uv run scripts/build.py                    # 6. merge -> data/site_data.json, si
 Every step caches, so re-running only fetches new videos and looks up new places.
 
 * `.env` holds `GOOGLE_MAPS_API_KEY` (Places API (New) key,
-  restricted to `places.googleapis.com`). Without it step 5 runs OSM only.
+  restricted to `places.googleapis.com`). Without it step 5 has no status source unless OSM is
+  turned on (`--osm`; off by default because the public Overpass server is at capacity).
 * `goo.gl` short links are resolved through Google's DNS-over-HTTPS because some ISPs
   answer `goo.gl` with a block page.
 
@@ -91,7 +92,7 @@ Every step caches, so re-running only fetches new videos and looks up new places
 | Dishes, ratings, prices, notes, address, phone | Video description (heuristic parser + reviewed overrides) |
 | Coordinates, Google place id | Redirect target of the Maps link in the description |
 | Open / closed, Google rating | Google Places API (New) Text Search, biased to those coordinates |
-| OSM id, closed tags | OpenStreetMap Overpass API, food places within 150 m |
+| OSM id, closed tags | OpenStreetMap Overpass API, food places within 150 m (opt-in, `--osm`) |
 
 Status shown on the site: Google `businessStatus` when the Google match is medium/high
 confidence; otherwise "Closed" if OSM marks the place disused; otherwise "Status unknown".

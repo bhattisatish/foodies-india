@@ -3,8 +3,11 @@
 * Google Places API (New) Text Search, biased to the coordinates from the
   video's Maps link -> businessStatus, Google rating, place id.
   Needs GOOGLE_MAPS_API_KEY (skipped otherwise).
-* OpenStreetMap Overpass: food amenities within 150 m with a similar name ->
-  OSM id, plus lifecycle tags (disused:/was:/closed) when present.
+* OpenStreetMap Overpass (opt-in: --osm or OSM_LOOKUPS=1): food amenities within 150 m with a
+  similar name -> OSM id, plus lifecycle tags (disused:/was:/closed) when present. Off by default:
+  the public Overpass server is at capacity (25-40 s per query in Nov 2026) and asks automated
+  users to run their own instance. When on, a run stops after --osm-budget seconds or after
+  10 failures in a row; the cache is kept and the next run continues.
 
 Results cached in data/raw/status_google.json and data/raw/status_osm.json.
 """
@@ -12,6 +15,7 @@ Results cached in data/raw/status_google.json and data/raw/status_osm.json.
 import argparse
 import json
 import os
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
@@ -173,12 +177,18 @@ out center tags;"""
     }
 
 
-def run(cache_path: Path, items: list[dict], fn, workers: int) -> None:
+def run(cache_path: Path, items: list[dict], fn, workers: int,
+        budget_s: float | None = None, max_fail_streak: int | None = None) -> None:
+    """Look up items not yet cached (or cached as errors). Optional time budget and failure
+    cut-off stop the run early; whatever was looked up is saved either way."""
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     todo = [r for r in items if key_of(r) not in cache or "error" in cache[key_of(r)]]
-    print(f"{cache_path.name}: {len(todo)} to look up")
+    print(f"{cache_path.name}: {len(todo)} to look up", flush=True)
+    start, streak, stop = time.monotonic(), 0, threading.Event()
 
     def job(r):
+        if stop.is_set():
+            return key_of(r), None
         try:
             return key_of(r), fn(r)
         except Exception as e:  # noqa: BLE001
@@ -186,7 +196,17 @@ def run(cache_path: Path, items: list[dict], fn, workers: int) -> None:
 
     with ThreadPoolExecutor(workers) as pool:
         for i, (k, v) in enumerate(pool.map(job, todo), 1):
+            if v is None:  # skipped after a stop
+                continue
             cache[k] = v
+            streak = streak + 1 if "error" in v else 0
+            if not stop.is_set():
+                if max_fail_streak and streak >= max_fail_streak:
+                    print(f"  {streak} failures in a row; stopping this run (last: {v['error'][:120]})", flush=True)
+                    stop.set()
+                elif budget_s and time.monotonic() - start > budget_s:
+                    print(f"  time budget ({budget_s:.0f} s) used after {i} lookups; the rest next run", flush=True)
+                    stop.set()
             if i % 50 == 0:
                 cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
                 print(f"  {i}/{len(todo)}", flush=True)
@@ -198,7 +218,11 @@ def run(cache_path: Path, items: list[dict], fn, workers: int) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--skip-google", action="store_true")
-    ap.add_argument("--skip-osm", action="store_true")
+    ap.add_argument("--osm", action="store_true", default=os.environ.get("OSM_LOOKUPS") == "1",
+                    help="also look up OpenStreetMap (off by default; env OSM_LOOKUPS=1)")
+    ap.add_argument("--skip-osm", action="store_true", help="no-op, OSM is off unless --osm (kept for old commands)")
+    ap.add_argument("--osm-budget", type=float, default=float(os.environ.get("OSM_BUDGET_S", "1200")),
+                    help="stop OSM lookups after this many seconds (default 1200, env OSM_BUDGET_S)")
     add_channel_arg(ap)
     args = ap.parse_args()
     global DATA, RAW, G_CACHE, O_CACHE
@@ -221,14 +245,15 @@ def main() -> None:
             run(G_CACHE, items, lambda r: google_lookup(client, key, r), workers=2)
         elif not args.skip_google:
             print("GOOGLE_MAPS_API_KEY not set; skipping Google Places")
-        if not args.skip_osm:
+        if args.osm and not args.skip_osm:
             goog = json.loads(G_CACHE.read_text()) if G_CACHE.exists() else {}
             for r in items:  # fall back to Google's coordinates when the video link didn't resolve
                 g = goog.get(key_of(r), {})
                 if r.get("lat") is None and g.get("confidence") in ("high", "medium") and g["match"].get("lat"):
                     r["lat"], r["lng"] = g["match"]["lat"], g["match"]["lng"]
             with_coords = [r for r in items if r.get("lat") is not None]
-            run(O_CACHE, with_coords, lambda r: osm_lookup(client, r), workers=1)
+            run(O_CACHE, with_coords, lambda r: osm_lookup(client, r), workers=1,
+                budget_s=args.osm_budget, max_fail_streak=10)
 
 
 if __name__ == "__main__":
