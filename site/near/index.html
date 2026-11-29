@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Near Me · Food Vlog Eats</title>
 <link rel="icon" href="data:,">
-<meta name="description" content="Eateries from Food Lovers TV, Mark Wiens, Daily Max and Chris Lewis videos within 1-3 km of you.">
+<meta name="description" content="Eateries from Food Lovers TV, Mark Wiens, Daily Max and Chris Lewis videos within 1-5 km of you.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
@@ -77,7 +77,7 @@ form.manual button { min-height: 46px; padding: 0 16px; border-radius: 10px; bor
 .msg b { font: 600 13px var(--f-data); color: var(--ink); }
 
 .controls { display: grid; gap: 10px; padding-block: 14px 4px; }
-.seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.seg { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
 .seg button { min-height: 44px; border: 0; background: none; color: var(--ink-2); font-weight: 600; cursor: pointer; }
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button[aria-pressed="true"] { background: var(--leaf); color: var(--bg); }
@@ -165,6 +165,7 @@ footer { color: var(--ink-3); font-size: 12.5px; padding-block: 16px 28px; borde
       <button data-r="1" aria-pressed="false">1 km</button>
       <button data-r="2" aria-pressed="true">2 km</button>
       <button data-r="3" aria-pressed="false">3 km</button>
+      <button data-r="5" aria-pressed="false">5 km</button>
     </div>
     <div class="chips" id="chans" role="group" aria-label="Channels"></div>
     <div class="chips">
@@ -423,7 +424,7 @@ $("#maptoggle").addEventListener("click", () => {
 function init() {
   const h = new URLSearchParams(location.hash.slice(1));
   const r = +h.get("r");
-  if ([1, 2, 3].includes(r)) { state.r = r; document.querySelectorAll("[data-r]").forEach((x) => x.setAttribute("aria-pressed", String(+x.dataset.r === r))); }
+  if ([1, 2, 3, 5].includes(r)) { state.r = r; document.querySelectorAll("[data-r]").forEach((x) => x.setAttribute("aria-pressed", String(+x.dataset.r === r))); }
   const ll = parseCoords(h.get("ll") || "") || parseCoords(store.get("near.ll") || "");
   if (ll) { $("#coords").value = `${ll[0].toFixed(5)}, ${ll[1].toFixed(5)}`; setHere(ll, "typed", null, true); }
   else render();

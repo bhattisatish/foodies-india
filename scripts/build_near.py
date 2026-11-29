@@ -3,7 +3,7 @@
 Reads data/<channel>/site_data.json (written by build.py, so run that first), keeps the places
 that have coordinates, and inlines a compact copy into site/near_template.html. The page finds
 the viewer's location (or takes typed coordinates / a pasted Google Maps link) and lists the
-places within 1-3 km, nearest first.
+places within 1-5 km, nearest first.
 """
 
 import json

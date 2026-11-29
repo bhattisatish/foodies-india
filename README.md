@@ -12,7 +12,7 @@ to its video, with dishes, prices and whether the place is still open:
 
 **Near me** (`site/near/`, built by `scripts/build_near.py` from every channel's `site_data.json`):
 uses the phone's location, typed coordinates or a pasted Google Maps link, and lists the places
-within 1, 2 or 3 km, nearest first, with directions, the video and a link to the full entry
+within 1, 2, 3 or 5 km, nearest first, with directions, the video and a link to the full entry
 (`<channel page>#id=<eatery id>`). Repeat visits to one place are merged into one card. Location
 needs HTTPS (GitHub Pages has it); it never leaves the browser.
 
