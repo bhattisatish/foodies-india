@@ -16,6 +16,24 @@ TV +1 eatery (Manjanna Military Hotel, `ARar2HQZ-NE`; the other new upload, `blG
 77 s Short and correctly skipped), Mark Wiens +2 videos (France, Canada; nothing for the India page),
 nothing new for dailymax or chrislewis.
 
+## Open items (session closed 2026-11-29; nothing in progress)
+
+Nothing is half-done: `main` and `gh-pages` are pushed, and CI is green. Candidates for later,
+not yet chosen:
+
+1. **Boss Cafe in Karachi**: add a country/city sanity check on Google-fallback coordinates
+   (`resolve_maps.py` / `check_status.py` / `build.py`), so a wrong-country match is dropped to
+   "no coordinates" instead of showing on Near me. Details below under Open place data.
+2. **3 Food Lovers TV parser-junk entries** (`cYKbOWpPEeo-0`, `k5VZhQF3hqs-0`, `vezw2q2fMbY-0`):
+   drop each via an override.
+3. **Foursquare OS Places test**: needs the user to accept the terms on Hugging Face and put a
+   read token in `.env` as `HF_TOKEN`; then rerun the Overture-style match test.
+4. **Captions by hand**: Chris Lewis (120 videos) and Daily Max (36), per
+   `data/manual_captions.md` and "Next step" below.
+5. **One Chris Lewis place** (`maps.app.goo.gl/7sBMxRMWYtDoe9Rp8`) gets 400 from Places on every
+   run; harmless, but it's retried each time.
+6. **Back up the transcripts**: the only copy is on this machine (see below).
+
 ## Near me page (added 2026-11-29)
 
 Live: https://blog.satishbhat.com/foodies-india/near/ (1 / 2 / 3 / 5 km). CI run 46235236125 on
