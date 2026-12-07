@@ -10012,5 +10012,14 @@
  },
  "https://www.google.com/maps/search/?api=1&query=Tom%27s+Lobster+Shack+Peggy%27s+Cove+Nova+Scotia": {
   "resolved_url": "https://www.google.com/maps/search/?api=1&query=Tom%27s+Lobster+Shack+Peggy%27s+Cove+Nova+Scotia"
+ },
+ "https://www.google.com/maps/search/?api=1&query=King+of+Donair+Quinpool+Road+Halifax": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=King+of+Donair+Quinpool+Road+Halifax"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Randy%27s+Pizza+and+Donair+2380+Agricola+Street+Halifax": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Randy%27s+Pizza+and+Donair+2380+Agricola+Street+Halifax"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Tony%27s+Donair+and+Pizza+2390+Robie+Street+Halifax": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Tony%27s+Donair+and+Pizza+2390+Robie+Street+Halifax"
  }
 }
