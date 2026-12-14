@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "slug": "foodloverstv",
  "mode": "score",
  "levels": null,
@@ -7,7 +7,7 @@
  "channel_name": "Food Lovers TV",
  "host": "Kripal Amanna",
  "country": null,
- "n_videos_scanned": 1040,
+ "n_videos_scanned": 1041,
  "restaurants": [
   {
    "id": "-O2-6LEptY0-0",
@@ -18013,6 +18013,39 @@
    "also": [
     "F0XUF5DMYPg-0"
    ]
+  },
+  {
+   "id": "S9uR8rbK9M8-0",
+   "v": "S9uR8rbK9M8",
+   "name": "Kusum Lunch Home",
+   "gname": null,
+   "address": "Kusum Lunch Home, Alake, Kodailbail, Mangaluru, Karnataka 575001",
+   "phone": "+91 824 249 6069",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "area": null,
+   "verdict": null,
+   "q": null,
+   "ts": null,
+   "lat": 12.8705116,
+   "lng": 74.8345827,
+   "maps": "https://maps.app.goo.gl/13DvJffqFjFgQDiW7",
+   "gmaps": "https://maps.google.com/?cid=15340935129678143959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "status": "OPERATIONAL",
+   "status_src": "google",
+   "grating": 4.3,
+   "gcount": 213,
+   "gtype": "Vegetarian Restaurant",
+   "osm": null,
+   "cuisine": null,
+   "dishes": [
+    {
+     "n": "Vegetarian Meal",
+     "r": 9.0
+    }
+   ],
+   "best": 9.0,
+   "avg": 9.0
   },
   {
    "id": "SJdxj8DH1_I-0",
@@ -38488,6 +38521,17 @@
   }
  ],
  "videos": {
+  "S9uR8rbK9M8": {
+   "t": "Mangaluru's Incredible Vegetarian Food Discovery! Kusum Lunch Home",
+   "d": "2026-12-11",
+   "views": 276933,
+   "dur": 2049,
+   "s": "A remarkable vegetarian food discovery in Mangaluru! At Kusum Lunch Home, I experienced one of the most exciting traditional vegetarian meals I've had in recent times - an extraordinary spread celebrating seasonal produce, family recipes and the culinary traditions of the Goud Saraswat Brahmin (GSB) community.\n\nI'd visited Kusum Lunch Home earlier this year and was so impressed that I made a note to return. This time, I met the family behind the restaurant, led by Mr Shailesh Bhatt, who named the establishment after his mother, Kusum.\n\nWhat makes this place special is its incredible variety of preparations using fresh, seasonal ingredients. From ash gourd, pumpkin and teasel gourd to bamboo shoots and breadfruit, much of the produce is carefully processed in-house and transformed into traditional preparations.\n\nWe explore dishes such as patrode, patrode gashi, alvathi, a special preparation traditionally made on auspicious occasions, and some delicious sweet treats, including doodh pak and Kashi halwa.\n\nThe family's food journey began with traditional vegetarian catering, and subsequently a podi shop, before evolving into the Kusum Lunch Home we know today. I also get a glimpse into their kitchen, the preparation of ingredients and the traditions that continue to inspire their food.\n\nWhile rooted in GSB cuisine, I believe Kusum Lunch Home is a must-visit destination for anyone who appreciates exceptional vegetarian food.\nIf you're visiting Mangaluru, put this one on your food trail!\n\nI thoroughly enjoyed my meal as you would have seen in the episode, my top picks were the podis, alvathi, patrode gassi, doodh pak and the Kashi halwa, too many to list. I paid Rs. 300 for the meal.",
+   "src": "description",
+   "rerun": null,
+   "filmed": null,
+   "note": null
+  },
   "ARar2HQZ-NE": {
    "t": "Just ₹130! Making Bengaluru's Delicious & Honestly Priced Chicken Biryani! | Manjanna Military Hotel",
    "d": "2026-11-28",

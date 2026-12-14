@@ -4952,5 +4952,14 @@
   "ftid": "0x3bae177cfa56fac3:0x6ddfd8fc98f35588",
   "cid": "7917285249350063496",
   "kgid": "/g/11qprgyvmk"
+ },
+ "https://maps.app.goo.gl/13DvJffqFjFgQDiW7": {
+  "resolved_url": "https://www.google.com/maps/place/Kusum+Lunch+Home/@12.8705116,74.8345827,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba35bb1461a9553:0xd4e5f3387ec6e1d7!8m2!3d12.8705116!4d74.8345827!16s%2Fg%2F11l6kxlfzp?entry=tts&g_ep=EgoyMDI2MTIwOC4wIOC7DCoASAFQAw%3D%3D&skid=c6111c35-361a-410a-8dee-dcd197e3007a",
+  "gmaps_name": "Kusum Lunch Home",
+  "lat": 12.8705116,
+  "lng": 74.8345827,
+  "ftid": "0x3ba35bb1461a9553:0xd4e5f3387ec6e1d7",
+  "cid": "15340935129678143959",
+  "kgid": "/g/11l6kxlfzp"
  }
 }

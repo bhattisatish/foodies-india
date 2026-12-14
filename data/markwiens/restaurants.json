@@ -10479,6 +10479,56 @@
   "dishes": []
  },
  {
+  "id": "eVHFB4V2vuo-0",
+  "video_id": "eVHFB4V2vuo",
+  "name": "🏠 Corso Tukory",
+  "address": "🏠 Corso Tukory, Palermo, Sicily, Italy",
+  "phone": null,
+  "city": null,
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Il+Rosticciere+Corso+Tukory+Palermo",
+  "dishes": []
+ },
+ {
+  "id": "eVHFB4V2vuo-1",
+  "video_id": "eVHFB4V2vuo",
+  "name": "🏠 Via Ballarò",
+  "address": "🏠 Via Ballarò, Albergheria, Palermo, Sicily, Italy",
+  "phone": null,
+  "city": null,
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Mercato+di+Ballaro+Palermo",
+  "dishes": []
+ },
+ {
+  "id": "eVHFB4V2vuo-2",
+  "video_id": "eVHFB4V2vuo",
+  "name": "🏠 Piazza Bellini 33",
+  "address": "🏠 Piazza Bellini 33, 90133 Palermo, Sicily, Italy",
+  "phone": null,
+  "city": null,
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=I+Segreti+del+Chiostro+Piazza+Bellini+Palermo",
+  "dishes": []
+ },
+ {
+  "id": "eVHFB4V2vuo-3",
+  "video_id": "eVHFB4V2vuo",
+  "name": "🏠 Corso Camillo Finocchiaro Aprile 76/78",
+  "address": "🏠 Corso Camillo Finocchiaro Aprile 76/78, Palermo, Sicily, Italy",
+  "phone": null,
+  "city": null,
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Nino+u+Ballerino+Corso+Finocchiaro+Aprile+Palermo",
+  "dishes": []
+ },
+ {
+  "id": "eVHFB4V2vuo-4",
+  "video_id": "eVHFB4V2vuo",
+  "name": "🏠 Via Venezia 20",
+  "address": "🏠 Via Venezia 20, Palermo, Sicily, Italy",
+  "phone": null,
+  "city": null,
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Trattoria+Al+Ferro+di+Cavallo+Via+Venezia+20+Palermo",
+  "dishes": []
+ },
+ {
   "id": "eW_A1d2GJo8-0",
   "video_id": "eW_A1d2GJo8",
   "name": "Smokeez by the sea",

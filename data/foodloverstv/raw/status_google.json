@@ -11136,5 +11136,22 @@
    "name_similarity": 1.0
   },
   "confidence": "high"
+ },
+ "https://maps.app.goo.gl/13DvJffqFjFgQDiW7": {
+  "match": {
+   "place_id": "ChIJU5UaRrFbozsR1-HGfjjz5dQ",
+   "name": "Kusum Lunch Home",
+   "business_status": "OPERATIONAL",
+   "address": "Alake, Kodailbail, Mangaluru, Karnataka 575001, India",
+   "rating": 4.3,
+   "rating_count": 213,
+   "maps_uri": "https://maps.google.com/?cid=15340935129678143959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "type": "Vegetarian Restaurant",
+   "distance_m": 0,
+   "lat": 12.870511599999999,
+   "lng": 74.8345827,
+   "name_similarity": 1.0
+  },
+  "confidence": "high"
  }
 }

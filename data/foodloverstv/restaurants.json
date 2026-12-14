@@ -12197,6 +12197,23 @@
   "dishes": []
  },
  {
+  "id": "S9uR8rbK9M8-0",
+  "video_id": "S9uR8rbK9M8",
+  "name": "Kusum Lunch Home",
+  "address": "Kusum Lunch Home, Alake, Kodailbail, Mangaluru, Karnataka 575001",
+  "phone": "+91 824 249 6069",
+  "city": "Mangaluru",
+  "maps_link": "https://maps.app.goo.gl/13DvJffqFjFgQDiW7",
+  "dishes": [
+   {
+    "name": "Vegetarian Meal",
+    "rating": 9.0,
+    "price": null,
+    "notes": null
+   }
+  ]
+ },
+ {
   "id": "SJdxj8DH1_I-0",
   "video_id": "SJdxj8DH1_I",
   "name": "Nakod Savaji Khanavali",

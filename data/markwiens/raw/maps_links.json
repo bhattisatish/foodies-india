@@ -10021,5 +10021,20 @@
  },
  "https://www.google.com/maps/search/?api=1&query=Tony%27s+Donair+and+Pizza+2390+Robie+Street+Halifax": {
   "resolved_url": "https://www.google.com/maps/search/?api=1&query=Tony%27s+Donair+and+Pizza+2390+Robie+Street+Halifax"
+ },
+ "https://www.google.com/maps/search/?api=1&query=I+Segreti+del+Chiostro+Piazza+Bellini+Palermo": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=I+Segreti+del+Chiostro+Piazza+Bellini+Palermo"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Il+Rosticciere+Corso+Tukory+Palermo": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Il+Rosticciere+Corso+Tukory+Palermo"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Mercato+di+Ballaro+Palermo": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Mercato+di+Ballaro+Palermo"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Nino+u+Ballerino+Corso+Finocchiaro+Aprile+Palermo": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Nino+u+Ballerino+Corso+Finocchiaro+Aprile+Palermo"
+ },
+ "https://www.google.com/maps/search/?api=1&query=Trattoria+Al+Ferro+di+Cavallo+Via+Venezia+20+Palermo": {
+  "resolved_url": "https://www.google.com/maps/search/?api=1&query=Trattoria+Al+Ferro+di+Cavallo+Via+Venezia+20+Palermo"
  }
 }
